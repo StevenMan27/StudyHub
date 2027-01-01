@@ -1,0 +1,9 @@
+﻿Instruksi Kerja
+- Studi kasus aplikasi Generasi Sehat, melanjutkan tugas pada Praktikum Minggu 7.
+- Berdasarkan kebutuhan user group ibu di aplikasi mobile dan bidan desa di aplikasi web Generasi Sehat, kembangkan prototipe fitur untuk Pemantauan Kehamilan Ibu pada Trimester 1 s/d Trimester 3, dan pencatatan tanda bahaya di tiap trimester. Fitur pemantauan ini dikembangkan pada user group ibu (mobile) dan bidan desa (web).
+- Laporan melanjutkan slide pada Praktikum Minggu 7 Sesi 3, dalam 1 file.
+- Laporan dituliskan dalam Microsoft PowerPoint dengan isi:- Slide 1 Cover berisi Judul, NIM, Nama, Kelas, Minggu
+- Slide 2: menjelaskan beberapa kebutuhan dari user bidan desa dalam layanan aplikasi Generasi Sehat untuk fitur pemantauan kehamilan
+- Slide 3: menjelaskan fitur layanan yang akan diimplementasikan
+- Slide 4 - dst: menampilkan dan menjelaskan beberapa halaman prototipe User Interface aplikasi web dan mobile. Satu slide berisi 1 gambar halaman prototipe dan penjelasan.
+- Nama file: PAP_W09S03_Prototipe4_NIM_Nama.pdf. Ukuran file maksimal 20 MB.
