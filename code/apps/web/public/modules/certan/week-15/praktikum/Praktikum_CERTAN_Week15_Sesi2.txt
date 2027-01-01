@@ -1,0 +1,2 @@
+﻿Submisi: File Jupyter Notebook (.ipynb) yang telah dijalankan secara lengkap, mencakup kode program, hasil eksekusi, grafik pelatihan, perhitungan manual, dan jawaban pertanyaan analisis A–D.
+Format nama file: NIM_Nama_Praktikum15.ipynb

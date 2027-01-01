@@ -1,0 +1,7 @@
+﻿Pada praktikum ini, kalian akan melatih satu perceptron untuk mengenali pola logika AND. Bayangkan sebuah lampu yang hanya menyala jika kedua sakelarnya aktif. Kalian akan menghitung prediksi model dengan tangan, lalu memeriksanya menggunakan Python.
+- Unduh kedua file terlampir. Baca Modul_Praktikum_Perceptron.docx dan buka Praktikum_Perceptron.ipynb di Jupyter Notebook atau Google Colab.
+- Hitung putaran pertama dengan tangan. Ikuti contoh baris pertama di bagian B modul, lalu lengkapi tiga baris berikutnya. Gunakan bobot akhir dari setiap baris sebagai bobot awal untuk baris selanjutnya.
+- Periksa hitungan kalian. Jalankan sel notebook secara berurutan dari atas ke bawah dengan Shift + Enter. Bandingkan hasil Python dengan tabel kalian. Jika berbeda, cari baris pertama yang berbeda dan periksa kembali perhitungannya.
+- Amati kapan model berhenti belajar. Isi tabel ringkasan untuk epoch ke-1, 2, 9, dan 10. Satu epoch berarti satu putaran melewati keempat contoh. Perhatikan apa yang terjadi pada bobot ketika semua prediksi dalam satu putaran sudah benar.
+- Coba balik urutan data. Jalankan percobaan terakhir, lalu bandingkan bobot akhir, jumlah epoch, dan prediksi model. Jawab pertanyaan di akhir notebook dengan merujuk pada hasil yang kalian peroleh.
+Yang dikumpulkan: Notebook .ipynb yang sudah dijalankan dan menampilkan hasilnya, beserta tabel perhitungan dan jawaban singkat. Tabel dan jawaban boleh ditulis langsung di notebook atau di modul Word. Jika menggunakan Word, kumpulkan juga modul yang sudah diisi.
