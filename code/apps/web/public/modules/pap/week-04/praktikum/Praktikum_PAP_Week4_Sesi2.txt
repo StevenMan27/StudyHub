@@ -1,0 +1,18 @@
+﻿INSTRUKSI
+- Obyek kaji adalah: aplikasi mobile Generasi Sehat pada fitur Imunisasi. Link aplikasi: https://drive.google.com/drive/folders/1WnDBbWCEMN...
+- Mahasiswa bekerja perorangan, tidak berdiskusi.
+PRAKTIKUM
+Setiap mahasiswa diwajibkan untuk membaca materi mengenai Safety yang dapat diakses melalui CIS yang diberikan pada sesi teori. Setelah itu, lakukanlah tugas berikut:
+- Berilah 15 contoh aspek safety yang terdapat pada UI aplikasi web atau mobile yang ditentukan di atas. Cara menemukannya adalah gunakan aplikasi, lalu coba untuk membuat kesalahan dan lihat apakah ada aksi untuk error prevention atau ada menampilkan error message atau tidak ada sama sekali. Perhatikan aksi yang muncul (error prevention / error message / tidak ada), lalu klasifikasikan menjadi Baik atau Buruk. Buatlah jawaban dalam satu tabel dengan kolom:- No
+- Kategori Error (Slips: Capture / Description / Mode; Lapses; Mistake) dipilih salah satu, misalnya Capture Slips
+- Berikan screenshot error-nya
+- Berikan screenshot jika terdapat error prevention
+- Berikan screenshot error message yang muncul
+- Breadcrumb menu dan submenu yang diakses
+- Penjelasan tentang error yang terjadi, error prevention yang dilakukan sistem dan error message yang muncul. Jelaskan pendapat Anda.
+- Klasifikasi (Baik / Buruk) dan alasannya.
+- PENGUMPULAN HASIL PRAKTIKUM- Tuliskan NIM, Nama, Kelas pada bagian awal laporan.
+- Submit hasil praktikum Anda di ecourse.del.ac.id.
+- Laporan dituliskan di Microsoft PowerPoint atau Canva, tetap disimpan dalam bentuk .pdf
+- Format nama file: PAP_W04S02_Safety_NIM_Nama.pdf. untuk sesi 2, dan PAP_W04S03_Safety_NIM_Nama.pdf. untuk sesi 3.
+- Ukuran file maksimal 10 MB.
