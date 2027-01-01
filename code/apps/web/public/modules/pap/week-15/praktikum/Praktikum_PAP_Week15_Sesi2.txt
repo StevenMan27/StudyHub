@@ -1,0 +1,10 @@
+﻿Instruksi Kerja
+- Setiap kelompok menyerahkan hasil Heuristic Evaluation kepada kelompok yang prototipenya dievaluasi.
+- Setiap kelompok kemudian melakukan kompilasi semua temuan user testing dan heuristic evaluation.
+- Lakukan perankingan atau pembuatan urutan prioritas temuan untuk perbaikan dari yang paling prioritas.
+- Setiap kelompok lalu melakukan perbaikan protitipe menjadi versi setelah user testing dan heuristic evaluation (versi 2/ v2).
+- Pengembangan protitipe perbaikan ini dilakukan pada Sesi 1, Sesi 2, Sesi 3 di Minggu 14 dan Minggu 15. Hari Minggu pada Minggu 15 adalah batas pengumpulan laporan akhir proyek.
+- Pada perbaikan ini kelompok mahasiswa harus melakukan perbaikan pada:- Persona user
+- UI Style Guide
+- Prototipe
+- Laporan dituliskan menggunakan template yang dilampirkan pada modul ini. Tidak diperbolehkan mengganti style dan format slide presentasi. Anda dapat menambahkan halaman sesuai kebutuhan. 1 Slide diisi dengan informasi yang sesuai, jangan dipadatkan.
