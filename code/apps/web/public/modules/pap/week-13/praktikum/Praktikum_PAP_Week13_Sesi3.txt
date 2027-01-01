@@ -1,0 +1,13 @@
+﻿Instruksi Kerja
+- Mahasiswa melakukan inspeksi dengan Heuristic Evaluation terhadap aplikasi salah satu mahasiswa lainnya.- Mahasiswa pemilik produk mendeskripsikan produk yang sudah dibangun.
+- Mahasiswa evaluator melakukan screening, mengeksplorasi prototipe aplikasi.
+- Mahasiswa evaluator menuliskan deskripsi produk di laporan.
+- Mahasiswa menentukan usability guidelines yang akan digunakan selama inspeksi, kombinasikan prinsip-prinsip dari berbagai pakar, minimum 10 prinsip. Ubah di template dengan prinsip yang dipilih.
+- Lakukan inspeksi untuk menemukan temuan positif dan negatif.
+- Lakukan perankingan temuan negatif.
+- Pembagian pemilik produk dan evaluation:- NIM 1 mengevaluasi NIM 60 dan sebaliknya.
+- NIM 2 mengevaluasi NIM 59 dan sebaliknya.
+- Dan seterusnya.
+- Hasil pelaksanaan Heuristic Evaluation dituliskan dalam laporan Heuristic Evaluation yang telah diberikan pada modul teori Heuristic Evaluation.
+- Tugas dikumpulkan pada Minggu, 29 Nov 2026, jam 21:30 WIB
+- Nama file: PAP_W013S03_UserTesting_2DigitNoKel.pdf. Ukuran file maksimal 20 MB.
