@@ -1,0 +1,17 @@
+﻿Instruksi Kerja
+A. EKSPLORASI: VIDEO PEMBUATAN SHOPPING CART
+Mahasiswa melakukan eksplorasi tentang proses desain dengan menonton video: https://www.youtube.com/watch?v=2Dtrkrz0yoU. Berikan deskripsi pada pertanyaan berikut secara rinci berdasarkan video yang sudah Anda lihat:
+- Jelaskan apakah masalah-masalah yang ditemukan sehingga perlu membuat shopping cart?
+- Jelaskan tahapan proses pembuatan shopping cart (termasuk metode/ teknik yang digunakan, aturan dalam eksplorasi masalahan dan generating ideas di IDEO)
+- Sebutkan keahlian atau latar belakang keilmuan setiap anggota yang terlibat dalam proses pembuata shopping cart
+- Jelaskan tiga Iterasi yang dilakukan dalam pembuatan shopping cart, apa sajakah hal yang dilakukan dan yang dihasilkan?
+- Jelaskan mengapa membuat prototipe penting?
+- Jelaskan aspek-aspek user-centered design dalam proses pembuatan shopping cart oleh IDEO.
+- Laporan adalah tulisan mahasiswa, tidak menggunakan Generative AI seperti Chatgpt dan sejenisnya dalam mengeksplorasi video dan membuat laporan.
+B. LAPORAN PRAKTIKUM
+- Tuliskan NIM, Nama, Kelas pada bagian awal laporan.
+- Submit hasil praktikum Anda di ecourse.del.ac.id.
+- Laporan dituliskan di Microsoft PowerPoint atau Canva, tetap disimpan dalam bentuk .pdf
+- Format nama file: PAP_W05S02_UCD_NIM_Nama.pdf. 
+- 
+- Ukuran file maksimal 10 MB.

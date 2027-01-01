@@ -1,0 +1,9 @@
+﻿Instruksi Kerja
+- Lakukan eksplorasi bagaimana perusahaan Airbnb mengembangkan produk aplikasi dan bisnisnya dengan pendekatan User-Centered Design:- Jelaskan bisnis yang dijalankan oleh Airbnb.
+- Jelaskan tahapan-tahapan User-Centered Design yang dilakukan dan metode yang digunakan
+- Jelaskan hasil dari aplikasi yang dikembangkan dari aspek: kemudahan penggunaan, kepuasan pelanggan, jumlah user yang menggunakan aplikasi, jumlah transaksi per hari/ minggu/ bulan di aplikasi Airbnb.
+- Gunakan sumber referensi terkhusus web resmi Airbnb untuk mengeksplorasi informasi.
+- Deskripsi harus menyebutkan sumber jelas. Mahasiswa membaca dan menjelaskan dengan bahasa sendiri.
+- Setiap tahapan dijelaskan dan ditambahkan gambar.
+- Laporan dituliskan dalam sebuah file Ms PowerPoint. Berikan NIM, Nama, Kelas, Minggu dan Sesi di bagian awal dokumen laporan.
+- Nama file: PAP_W05S03_NIM_Nama.pdf
