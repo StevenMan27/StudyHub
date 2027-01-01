@@ -1,0 +1,8 @@
+﻿Tujuan: Mahasiswa mampu menjelaskan dan memahami konsep multithreading, thread lifecycle, dan menerapkan sinkronisasi antar-thread menggunakan synchronized, wait(), dan notify().
+Sesi Teori (50’) - Materi:
+- Pengertian thread dan perbedaan process vs thread.
+- Lifecycle thread: new, runnable, running, waiting, terminated.
+- Membuat thread dengan Thread dan Runnable.
+- Konsep race condition dan pentingnya sinkronisasi.
+Aktivitas Singkat: Simulasi cepat di kelas, dimana mahasiswa mengamati output program tanpa synchronized, lalu diskusikan mengapa hasilnya acak melalui forum ECourse.
+Slide Teori: https://canva.link/ttmlyzij27r1zzq

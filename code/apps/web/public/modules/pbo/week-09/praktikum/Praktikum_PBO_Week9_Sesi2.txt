@@ -1,0 +1,8 @@
+﻿Dear, Cool Students..
+Untuk meningkatkan kemampuan pemecahan masalah dan pemahaman konsep String Manipulation dan Stream I/O yang telah dipelajari, silakan kerjakan excercise programming yang terdapat pada slide teori File: W9S1_String_&_IO_Stream.pdf, pada CIS.
+- Submit ke ecourse dengan format: Nama_Nim
+Pada forum, sertakan bukti pengerjaan exercise tersebut:
+1. Screenshot: report atau hasil pengerjaan exercise setelah menyelesaikan case di Netbeans Anda.
+2. Refleksi: hal apa yang akhirnya mengubah atau menambah pemahaman kamu, misalnya:
+- Saya menjawab exercise x salah... karena ... dst (Jika salah, tambahkan perbaikan pemahaman yang kamu dapatkan)
+- Saya menjawab exercise y dengan benar dan pemahaman saya bertambah tentang ... karna ... dst

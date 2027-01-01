@@ -1,0 +1,6 @@
+﻿Arsitektur Penyimpanan Data (Data Persistance) 
+- ArsitekturJDBC (Java Database Connectivity) & Driver; 
+- Koneksi ke Basis Data Relasional (PostgreSQL / MySQL); 
+- Eksekusi Kueri Data Dasar (CRUD); 
+- Keamanan kueri & solusi PreparedStatement.
+Slide : W12S1_JDBC
