@@ -1,0 +1,36 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": [
+      "/modules/*",
+      "/assets/*",
+      "/locales/*",
+      "/images/*",
+      "/search-index.json",
+      "/*.{css,js,svg,png,jpg,jpeg,webp,ico,json,woff2}"
+    ]
+  },
+  "mimeTypes": {
+    ".pdf": "application/pdf",
+    ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+    ".xlsx": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    ".zip": "application/zip",
+    ".rar": "application/vnd.rar",
+    ".txt": "text/plain; charset=utf-8",
+    ".pka": "application/octet-stream",
+    ".ipynb": "application/x-ipynb+json",
+    ".java": "text/plain; charset=utf-8",
+    ".py": "text/plain; charset=utf-8",
+    ".h": "text/plain; charset=utf-8",
+    ".c": "text/plain; charset=utf-8",
+    ".sql": "text/plain; charset=utf-8",
+    ".md": "text/markdown; charset=utf-8"
+  },
+  "globalHeaders": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()"
+  }
+}

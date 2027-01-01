@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 920" width="1600" height="920" role="img" aria-label="State Error 03: Offline atau Chunk Load Failure dengan Animasi Gelombang Sinyal Kaca">
+  <title>Error State 03: Offline / Chunk Load Failure (Animasi SVG Gelombang Sinyal)</title>
+  <defs>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-body { font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .wave-1 { transform-origin: 180px 150px; animation: signalWave 3.2s ease-out infinite; }
+      .wave-2 { transform-origin: 180px 150px; animation: signalWave 3.2s ease-out 1.05s infinite; }
+      .wave-3 { transform-origin: 180px 150px; animation: signalWave 3.2s ease-out 2.1s infinite; }
+      .cloud-drift { animation: cloudDrift 4.8s ease-in-out infinite; }
+      @keyframes signalWave {
+        0% { transform: scale(0.75); opacity: 0.72; }
+        100% { transform: scale(1.45); opacity: 0; }
+      }
+      @keyframes cloudDrift {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave-1, .wave-2, .wave-3, .cloud-drift { animation: none; opacity: 0.45; }
+      }
+    </style>
+    <radialGradient id="meshOff" cx="50%" cy="15%" r="70%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glassDropOff" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#B45309" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="920" fill="#EDF2F7"/>
+  <rect x="0" y="0" width="1600" height="54" fill="#0F172A"/>
+  <text x="28" y="33" class="f-disp" font-size="16" font-weight="700" fill="#FFFFFF">STATE ERROR 03 / 04 : OFFLINE / CHUNK LOAD FAILURE (ANIMASI AWAN &amp; GELOMBANG SINYAL)</text>
+  <text x="1080" y="33" class="f-mono" font-size="11" fill="#FDE68A">VITE PRELOAD ERROR + AUTO-ONLINE RECOVERY</text>
+
+  <!-- DESKTOP FRAME -->
+  <g transform="translate(28, 76)">
+    <rect width="1120" height="812" rx="20" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="1120" height="812" rx="20" fill="url(#meshOff)"/>
+
+    <g transform="translate(140, 86)" filter="url(#glassDropOff)">
+      <rect width="840" height="636" rx="28" fill="#FFFFFF" fill-opacity="0.84" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect width="840" height="636" rx="28" fill="none" stroke="#B45309" stroke-opacity="0.24" stroke-width="1"/>
+
+      <!-- UNIQUE ANIMATED SVG: GLASS CLOUD + CONCENTRIC FADING SIGNAL WAVES -->
+      <g transform="translate(240, 20)">
+        <circle class="wave-1" cx="180" cy="150" r="68" fill="none" stroke="#B45309" stroke-width="2"/>
+        <circle class="wave-2" cx="180" cy="150" r="68" fill="none" stroke="#2563EB" stroke-width="2"/>
+        <circle class="wave-3" cx="180" cy="150" r="68" fill="none" stroke="#38BDF8" stroke-width="2"/>
+        <g class="cloud-drift">
+          <!-- Frosted Liquid Glass Cloud Shape -->
+          <path d="M 118 176 H 246 C 266 176 280 162 280 144 C 280 127 268 114 252 112 C 246 88 224 72 198 72 C 174 72 154 86 146 106 C 142 105 138 104 134 104 C 110 104 92 122 92 144 C 92 162 104 176 118 176 Z" fill="#FFFFFF" fill-opacity="0.94" stroke="#CBD5E1" stroke-width="2"/>
+          <!-- Clean Disconnected Slash Signal Icon inside Cloud -->
+          <path d="M 158 134 A 32 32 0 0 1 202 134" fill="none" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+          <path d="M 168 148 A 18 18 0 0 1 192 148" fill="none" stroke="#B45309" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="180" cy="160" r="4" fill="#B45309"/>
+          <line x1="154" y1="164" x2="208" y2="112" stroke="#B45309" stroke-width="3" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <rect x="292" y="294" width="256" height="28" rx="14" fill="#FFFBEB"/>
+      <text x="420" y="313" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#B45309">KONEKSI TERPUTUS / CHUNK GAGAL</text>
+      <text x="420" y="360" text-anchor="middle" class="f-disp" font-size="28" font-weight="800" fill="#0F172A">Gagal Memuat Bagian Halaman Terbaru</text>
+      <text x="420" y="392" text-anchor="middle" class="f-body" font-size="14" fill="#475569">Periksa koneksi internet Anda atau muat ulang chunk statis. Halaman otomatis pulih saat online.</text>
+
+      <!-- Live Network Status Pill -->
+      <rect x="276" y="420" width="288" height="36" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <circle cx="300" cy="438" r="5" fill="#B45309"/>
+      <text x="316" y="443" class="f-mono" font-size="12" fill="#334155">Status jaringan: Offline (memantau...)</text>
+
+      <!-- Recovery Actions -->
+      <rect x="174" y="486" width="234" height="50" rx="12" fill="#111827"/>
+      <text x="291" y="516" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Coba Muat Ulang Chunk</text>
+      <rect x="426" y="486" width="240" height="50" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+      <text x="546" y="516" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Buka Progres Lokal</text>
+      <text x="420" y="586" text-anchor="middle" class="f-mono" font-size="11" fill="#64748B">Animasi SVG unik: 3 gelombang sinyal staggered (3.2s) + cloudDrift (4.8s)</text>
+    </g>
+  </g>
+
+  <!-- MOBILE 390px PREVIEW -->
+  <g transform="translate(1180, 76)">
+    <rect width="390" height="812" rx="30" fill="#FFFDF7" stroke="#FDE68A" stroke-width="1.5"/>
+    <rect x="20" y="84" width="350" height="632" rx="24" fill="#FFFFFF" stroke="#F59E0B" stroke-opacity="0.3"/>
+    <text x="195" y="122" text-anchor="middle" class="f-mono" font-size="10" fill="#92400E">ADAPTASI AMBER SUNLIGHT</text>
+    <circle cx="195" cy="212" r="58" fill="#FEF3C7" fill-opacity="0.7"/>
+    <path d="M 152 226 H 238 C 250 226 258 218 258 206 C 258 194 248 186 236 186 C 232 170 216 160 198 160 C 180 160 166 172 162 186 C 148 186 138 196 138 208 C 138 218 144 226 152 226 Z" fill="#FFFFFF" stroke="#B45309" stroke-width="1.6"/>
+    <text x="195" y="314" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#B45309">OFFLINE / CHUNK ERROR</text>
+    <text x="195" y="348" text-anchor="middle" class="f-disp" font-size="20" font-weight="800" fill="#291B07">Koneksi Terputus</text>
+    <text x="195" y="376" text-anchor="middle" class="f-body" font-size="12" fill="#6B4E23">Data kuis lokal tetap bisa dibuka.</text>
+    <rect x="38" y="420" width="314" height="48" rx="12" fill="#451A03"/>
+    <text x="195" y="449" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Coba Muat Ulang</text>
+    <rect x="38" y="480" width="314" height="48" rx="12" fill="#FFFFFF" stroke="#8A6D3B"/>
+    <text x="195" y="509" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#291B07">Lihat Progres Lokal</text>
+  </g>
+</svg>

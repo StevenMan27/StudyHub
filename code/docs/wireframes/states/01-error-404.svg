@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 920" width="1600" height="920" role="img" aria-label="State Error 01: Halaman 404 Not Found dengan Animasi SVG Kompas Orbital">
+  <title>Error State 01: 404 Not Found (Animasi SVG Kompas Orbital Unik)</title>
+  <defs>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-body { font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .orbit-cw { transform-origin: 180px 140px; animation: orbitCW 16s linear infinite; }
+      .needle-scan { transform-origin: 180px 140px; animation: needleScan 4.2s cubic-bezier(0.23, 1, 0.32, 1) infinite; }
+      .node-float-a { animation: nodeFloat 3.6s ease-in-out infinite; }
+      .node-float-b { animation: nodeFloat 4.4s ease-in-out 0.8s infinite; }
+      @keyframes orbitCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes needleScan { 0%, 100% { transform: rotate(-28deg); } 50% { transform: rotate(34deg); } }
+      @keyframes nodeFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .orbit-cw, .needle-scan, .node-float-a, .node-float-b { animation: none; }
+      }
+    </style>
+    <radialGradient id="mesh404" cx="78%" cy="18%" r="68%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glassDrop404" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#2563EB" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="920" fill="#EDF2F7"/>
+  <rect x="0" y="0" width="1600" height="54" fill="#0F172A"/>
+  <text x="28" y="33" class="f-disp" font-size="16" font-weight="700" fill="#FFFFFF">STATE ERROR 01 / 04 : HALAMAN 404 NOT FOUND (ANIMASI SVG KOMPAS ORBITAL)</text>
+  <text x="1040" y="33" class="f-mono" font-size="11" fill="#38BDF8">ADAPTIF 15 TEMA (--svg-*) | REDUCED-MOTION SAFE</text>
+
+  <!-- DESKTOP FRAME (1120px) -->
+  <g transform="translate(28, 76)">
+    <rect width="1120" height="812" rx="20" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="1120" height="812" rx="20" fill="url(#mesh404)"/>
+
+    <!-- Centered Liquid Glass 404 Panel -->
+    <g transform="translate(140, 86)" filter="url(#glassDrop404)">
+      <rect width="840" height="636" rx="28" fill="#FFFFFF" fill-opacity="0.82" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect width="840" height="636" rx="28" fill="none" stroke="#2563EB" stroke-opacity="0.22" stroke-width="1"/>
+
+      <!-- UNIQUE ANIMATED SVG ARTWORK: ORBITAL ROUTE COMPASS -->
+      <g transform="translate(240, 26)">
+        <circle cx="180" cy="140" r="108" fill="#EFF6FF" fill-opacity="0.72"/>
+        <g class="orbit-cw">
+          <circle cx="180" cy="140" r="96" fill="none" stroke="#2563EB" stroke-opacity="0.28" stroke-width="2" stroke-dasharray="14 10 4 10"/>
+          <circle cx="276" cy="140" r="6" fill="#38BDF8"/>
+          <circle cx="84" cy="140" r="5" fill="#2563EB"/>
+        </g>
+        <!-- Frosted Inner Compass Glass Dial -->
+        <circle cx="180" cy="140" r="64" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.5"/>
+        <circle cx="180" cy="140" r="52" fill="none" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 5"/>
+        <!-- Scanning Compass Needle -->
+        <g class="needle-scan">
+          <polygon points="180,90 190,140 180,150 170,140" fill="#2563EB"/>
+          <polygon points="180,190 190,140 180,130 170,140" fill="#94A3B8"/>
+          <circle cx="180" cy="140" r="7" fill="#0F172A" stroke="#FFFFFF" stroke-width="2"/>
+        </g>
+        <!-- Floating Disconnected Route Waypoints -->
+        <g class="node-float-a">
+          <rect x="26" y="72" width="66" height="28" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.35"/>
+          <text x="59" y="90" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">/week</text>
+        </g>
+        <g class="node-float-b">
+          <rect x="272" y="180" width="66" height="28" rx="14" fill="#FFFFFF" stroke="#38BDF8" stroke-opacity="0.6"/>
+          <text x="305" y="198" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">? 404</text>
+        </g>
+      </g>
+
+      <!-- Copy & Recovery Actions -->
+      <text x="420" y="330" text-anchor="middle" class="f-mono" font-size="13" font-weight="700" fill="#1D4ED8">STATUS 404 : RUTE TIDAK DITEMUKAN</text>
+      <text x="420" y="370" text-anchor="middle" class="f-disp" font-size="30" font-weight="800" fill="#0F172A">Halaman yang Anda Cari Tidak Tersedia</text>
+      <text x="420" y="400" text-anchor="middle" class="f-body" font-size="15" fill="#475569">Tautan mungkin berubah atau minggu belum memiliki berkas. Cari materi langsung di bawah ini.</text>
+
+      <!-- Pure CSS :focus-within Search Bar -->
+      <rect x="150" y="426" width="540" height="48" rx="24" fill="#FFFFFF" stroke="#64748B" stroke-width="1.4"/>
+      <text x="176" y="455" class="f-body" font-size="14" fill="#475569">Cari mata kuliah, week, atau topik (Pure CSS :focus-within)...</text>
+
+      <!-- Primary & Secondary Actions -->
+      <rect x="196" y="504" width="214" height="50" rx="12" fill="#111827"/>
+      <text x="303" y="534" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Kembali ke Beranda</text>
+      <rect x="428" y="504" width="216" height="50" rx="12" fill="#FFFFFF" stroke="#111827" stroke-width="1.4"/>
+      <text x="536" y="534" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Buka Katalog Matkul</text>
+      <text x="420" y="594" text-anchor="middle" class="f-mono" font-size="11" fill="#64748B">Animasi SVG unik: orbitCW (16s) + needleScan (4.2s) + nodeFloat (3.6s)</text>
+    </g>
+  </g>
+
+  <!-- MOBILE 390px PREVIEW -->
+  <g transform="translate(1180, 76)">
+    <rect width="390" height="812" rx="30" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect width="390" height="812" rx="30" fill="url(#mesh404)"/>
+    <rect x="20" y="84" width="350" height="632" rx="24" fill="#FFFFFF" fill-opacity="0.86" stroke="#2563EB" stroke-opacity="0.22"/>
+    <circle cx="195" cy="204" r="64" fill="#EFF6FF"/>
+    <circle cx="195" cy="204" r="46" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.5"/>
+    <polygon points="195,168 202,204 195,212 188,204" fill="#2563EB"/>
+    <text x="195" y="308" text-anchor="middle" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">ERROR 404</text>
+    <text x="195" y="342" text-anchor="middle" class="f-disp" font-size="21" font-weight="800" fill="#0F172A">Halaman Tidak Ditemukan</text>
+    <text x="195" y="370" text-anchor="middle" class="f-body" font-size="13" fill="#475569">Gunakan pencarian atau kembali ke beranda.</text>
+    <rect x="38" y="396" width="314" height="46" rx="23" fill="#FFFFFF" stroke="#64748B"/>
+    <text x="58" y="424" class="f-body" font-size="13" fill="#475569">Cari materi Semester 3...</text>
+    <rect x="38" y="464" width="314" height="48" rx="12" fill="#111827"/>
+    <text x="195" y="493" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Kembali ke Beranda</text>
+    <rect x="38" y="524" width="314" height="48" rx="12" fill="#FFFFFF" stroke="#111827"/>
+    <text x="195" y="553" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Buka Katalog Matkul</text>
+  </g>
+</svg>

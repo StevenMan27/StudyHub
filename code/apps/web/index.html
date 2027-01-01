@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="id" dir="ltr" data-theme="glacier-light" data-color-mode="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>StudyHub | Portal Materi &amp; Kuis Seluruh Semester</title>
+    <meta
+      name="description"
+      content="StudyHub adalah portal belajar lintas semester (Semester 1 sampai 8) dengan pemisahan tegas Teori dan Praktikum, unduhan modul asli langsung, kuis 5 level tanpa toleransi typo, 24 tema Liquid Glass, dan dukungan 100 bahasa dunia."
+    />
+    <meta name="author" content="Christian Steven Manurung" />
+    <meta name="theme-color" content="#F8FAFC" />
+
+    <!-- Favicon & App Icon -->
+    <link rel="icon" type="image/jpeg" href="%BASE_URL%images/logo-s3-primary.jpg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%images/logo-s3-primary.jpg" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="StudyHub" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="StudyHub | Portal Materi &amp; Kuis" />
+    <meta
+      property="og:description"
+      content="Portal belajar terstruktur Semester 1 sampai 8: modul Teori dan Praktikum, unduhan file asli, kuis 5 level anti-typo, Dashboard Admin, 24 tema Liquid Glass, dan 100 bahasa LTR/RTL."
+    />
+    <meta property="og:url" content="https://StevenMan27.github.io/StudyHub/" />
+    <meta property="og:image" content="https://StevenMan27.github.io/StudyHub/images/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="StudyHub: Portal Materi dan Kuis lintas semester dengan 24 tema Liquid Glass dan 100 bahasa"
+    />
+
+    <!-- Twitter / X Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="StudyHub | Portal Materi &amp; Kuis" />
+    <meta
+      name="twitter:description"
+      content="Portal belajar lintas semester dengan kuis 5 level anti-typo, direct download modul, Dashboard Admin, 24 tema Liquid Glass, dan 100 bahasa."
+    />
+    <meta name="twitter:image" content="https://StevenMan27.github.io/StudyHub/images/og-image.jpg" />
+
+    <!-- Non-blocking typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    />
+
+    <!-- Zero-FOUC Theme Initialization (24 Themes: 10 Light, 4 Sunset, 10 Dark) -->
+    <script>
+      (function () {
+        var DARK = {
+          'midnight-azure': 1,
+          'obsidian-noir': 1,
+          'deep-forest': 1,
+          'crimson-velvet': 1,
+          'indigo-dusk': 1,
+          'abyssal-teal': 1,
+          'espresso-roast': 1,
+          'plum-velvet': 1,
+          'moss-night': 1,
+          'steel-carbon': 1
+        };
+        var VALID = {
+          'glacier-light': '#F8FAFC',
+          'alabaster-pure': '#F7F7F8',
+          'emerald-botanical': '#F4FBF7',
+          'rose-quartz': '#FFF8FA',
+          'teal-ocean': '#F3FBFC',
+          'lavender-mist': '#FAF8FF',
+          'nordic-slate': '#F5F7FA',
+          'matcha-cream': '#F9FAF2',
+          'sky-mint': '#F2FCF9',
+          'pearl-lilac': '#FBF7FC',
+          'amber-sunlight': '#FFFDF7',
+          'terracotta-clay': '#FDF8F5',
+          'coral-dusk': '#FFF5F2',
+          'peach-horizon': '#FFF8F1',
+          'midnight-azure': '#070D19',
+          'obsidian-noir': '#09090B',
+          'deep-forest': '#06140F',
+          'crimson-velvet': '#14070B',
+          'indigo-dusk': '#0B0D1F',
+          'abyssal-teal': '#051618',
+          'espresso-roast': '#140E0A',
+          'plum-velvet': '#12091A',
+          'moss-night': '#0A120C',
+          'steel-carbon': '#0B0F14'
+        };
+        try {
+          var saved = localStorage.getItem('sem3_theme_v1');
+          var theme = saved && Object.prototype.hasOwnProperty.call(VALID, saved) ? saved : 'glacier-light';
+          var mode = DARK[theme] ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.setAttribute('data-color-mode', mode);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', VALID[theme]);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'glacier-light');
+          document.documentElement.setAttribute('data-color-mode', 'light');
+        }
+      })();
+    </script>
+
+    <!-- GitHub Pages SPA Redirect Decoder -->
+    <script>
+      (function (l) {
+        if (l.search && l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) { return s.replace(/~and~/g, '&'); })
+            .join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

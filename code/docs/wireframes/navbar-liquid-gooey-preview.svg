@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1540" width="1920" height="1540" role="img" aria-label="Preview Interaktif Floating Pill Navbar Desktop dan Bottom Gooey Liquid Droplet Bar Mobile">
+  <title>Preview Floating Pill Liquid Glass Navbar Desktop dan Bottom Gooey Liquid Droplet Bar Mobile (Adaptif 15 Tema)</title>
+  <defs>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-body { font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+
+      /* LIVE GOOEY LIQUID DROPLET ANIMATION (MOBILE BOTTOM BAR: UPWARD LAUNCH + PINCH-OFF + RE-MERGE) */
+      .goo-mob-drop {
+        animation: mobDropCycle 4.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+      .goo-mob-icon {
+        animation: mobIconCycle 4.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+      .goo-mob-dot {
+        animation: mobDotSlide 4.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+
+      /* LIVE GOOEY LIQUID DROPLET ANIMATION (DESKTOP TOP PILL: DOWNWARD MIRROR LAUNCH + RE-MERGE) */
+      .goo-desk-drop {
+        animation: deskDropCycle 4.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+      .goo-desk-icon {
+        animation: deskIconCycle 4.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+      .goo-desk-dot {
+        animation: deskDotSlide 4.8s cubic-bezier(0.23, 1, 0.32, 1) infinite;
+      }
+
+      @keyframes mobDropCycle {
+        0%, 10%   { transform: translate(0px, 0px) scale(0.85); }
+        18%       { transform: translate(0px, -36px) scale(1.0); }
+        28%, 34%  { transform: translate(0px, -68px) scale(1.04); }
+        42%       { transform: translate(0px, -30px) scale(0.98); }
+        50%, 60%  { transform: translate(0px, 0px) scale(0.85); }
+        60.1%     { transform: translate(70px, 0px) scale(0.85); }
+        68%       { transform: translate(70px, -36px) scale(1.0); }
+        78%, 84%  { transform: translate(70px, -68px) scale(1.04); }
+        92%       { transform: translate(70px, -30px) scale(0.98); }
+        100%      { transform: translate(70px, 0px) scale(0.85); }
+      }
+      @keyframes mobIconCycle {
+        0%, 10%   { transform: translate(0px, 0px); opacity: 0; }
+        15%       { transform: translate(0px, -28px); opacity: 1; }
+        28%, 34%  { transform: translate(0px, -68px); opacity: 1; }
+        44%       { transform: translate(0px, -24px); opacity: 1; }
+        50%, 60%  { transform: translate(0px, 0px); opacity: 0; }
+        60.1%     { transform: translate(70px, 0px); opacity: 0; }
+        65%       { transform: translate(70px, -28px); opacity: 1; }
+        78%, 84%  { transform: translate(70px, -68px); opacity: 1; }
+        94%       { transform: translate(70px, -24px); opacity: 1; }
+        100%      { transform: translate(70px, 0px); opacity: 0; }
+      }
+      @keyframes mobDotSlide {
+        0%, 24%   { transform: translateX(0px); }
+        34%, 74%  { transform: translateX(70px); }
+        84%, 100% { transform: translateX(140px); }
+      }
+
+      @keyframes deskDropCycle {
+        0%, 10%   { transform: translate(0px, 0px) scale(0.82); }
+        18%       { transform: translate(0px, 32px) scale(1.0); }
+        28%, 34%  { transform: translate(0px, 58px) scale(1.04); }
+        42%       { transform: translate(0px, 26px) scale(0.98); }
+        50%, 60%  { transform: translate(0px, 0px) scale(0.82); }
+        60.1%     { transform: translate(114px, 0px) scale(0.82); }
+        68%       { transform: translate(114px, 32px) scale(1.0); }
+        78%, 84%  { transform: translate(114px, 58px) scale(1.04); }
+        92%       { transform: translate(114px, 26px) scale(0.98); }
+        100%      { transform: translate(114px, 0px) scale(0.82); }
+      }
+      @keyframes deskIconCycle {
+        0%, 10%   { transform: translate(0px, 0px); opacity: 0; }
+        15%       { transform: translate(0px, 24px); opacity: 1; }
+        28%, 34%  { transform: translate(0px, 58px); opacity: 1; }
+        44%       { transform: translate(0px, 20px); opacity: 1; }
+        50%, 60%  { transform: translate(0px, 0px); opacity: 0; }
+        60.1%     { transform: translate(114px, 0px); opacity: 0; }
+        65%       { transform: translate(114px, 24px); opacity: 1; }
+        78%, 84%  { transform: translate(114px, 58px); opacity: 1; }
+        94%       { transform: translate(114px, 20px); opacity: 1; }
+        100%      { transform: translate(114px, 0px); opacity: 0; }
+      }
+      @keyframes deskDotSlide {
+        0%, 24%   { transform: translateX(0px); }
+        34%, 74%  { transform: translateX(114px); }
+        84%, 100% { transform: translateX(228px); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .goo-mob-drop, .goo-mob-icon, .goo-mob-dot,
+        .goo-desk-drop, .goo-desk-icon, .goo-desk-dot { animation: none; }
+      }
+    </style>
+
+    <!-- REAL SVG GOOEY METABALL FILTER (Surface Tension Liquid Neck + Pinch-Off) -->
+    <filter id="liquidGoo" x="-25%" y="-140%" width="150%" height="380%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
+      <feColorMatrix in="blur" mode="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 22 -9" result="goo"/>
+      <feComposite in="SourceGraphic" in2="goo" operator="atop"/>
+    </filter>
+
+    <filter id="liquidGooMini" x="-20%" y="-130%" width="140%" height="360%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6.5" result="blur"/>
+      <feColorMatrix in="blur" mode="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 21 -8.5" result="goo"/>
+      <feComposite in="SourceGraphic" in2="goo" operator="atop"/>
+    </filter>
+
+    <radialGradient id="bgMeshGlacier" cx="80%" cy="16%" r="72%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgMeshDark" cx="80%" cy="20%" r="75%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#070D19" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="pillFloatShadow" x="-8%" y="-20%" width="116%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2563EB" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1920" height="1540" fill="#EDF2F7"/>
+
+  <!-- TOP SPEC HEADER -->
+  <rect x="0" y="0" width="1920" height="58" fill="#0F172A"/>
+  <text x="32" y="36" class="f-disp" font-size="17" font-weight="800" fill="#FFFFFF">PREVIEW FLOATING PILL NAVBAR (DESKTOP) &amp; BOTTOM GOOEY LIQUID DROPLET BAR (MOBILE 390px)</text>
+  <text x="1220" y="36" class="f-mono" font-size="12" fill="#38BDF8">ANIMASI METABALL LIVE | ADAPTIF 15 TEMA | ZERO HAMBURGER</text>
+
+  <!-- ==================== 1. TOP LEFT: DESKTOP FLOATING PILL NAVBAR (LIVE ANIMATED) ==================== -->
+  <g transform="translate(28, 80)">
+    <text x="0" y="16" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">1. DESKTOP (1440px): FLOATING LIQUID GLASS PILL MELAYANG DI TENGAH ATAS (ANIMASI GOOEY DROPLET SIMETRIS KE BAWAH)</text>
+
+    <g transform="translate(0, 28)">
+      <rect width="1420" height="390" rx="22" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect width="1420" height="390" rx="22" fill="url(#bgMeshGlacier)"/>
+
+      <!-- Background Content Hint Underneath Floating Pill (proving transparent glass depth) -->
+      <text x="64" y="218" class="f-disp" font-size="42" font-weight="800" fill="#0F172A">Portal Materi &amp; Kuis</text>
+      <text x="64" y="268" class="f-disp" font-size="42" font-weight="800" fill="#2563EB">Semester 3 Lengkap</text>
+      <text x="64" y="306" class="f-body" font-size="15" fill="#475569">Konten dan gradasi atmospheric mesh mengalir di belakang Floating Pill transparan (alpha 0.64 + blur 22px).</text>
+      <rect x="64" y="324" width="212" height="44" rx="12" fill="#111827"/>
+      <text x="170" y="351" text-anchor="middle" class="f-disp" font-size="13" font-weight="700" fill="#FFFFFF">Jelajahi 8 Mata Kuliah</text>
+
+      <!-- Hero Liquid Glass Mini Panel Right -->
+      <rect x="940" y="176" width="416" height="184" rx="24" fill="#FFFFFF" fill-opacity="0.58" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="940" y="176" width="416" height="184" rx="24" fill="none" stroke="#2563EB" stroke-opacity="0.2"/>
+      <text x="968" y="214" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">LIQUID GLASS TRANSPARAN (ALPHA 0.56)</text>
+      <text x="968" y="252" class="f-disp" font-size="24" font-weight="800" fill="#0F172A">8 MK  |  105 Week  |  15 Tema</text>
+      <text x="968" y="282" class="f-body" font-size="13" fill="#475569">Warna pil navigasi dan tetesan gooey selalu sinkron</text>
+      <text x="968" y="302" class="f-body" font-size="13" fill="#475569">otomatis mengikuti 15 tema yang dipilih pengguna.</text>
+
+      <!-- ===== CENTERED FLOATING PILL NAVBAR (top: 18px, width: 1180px) ===== -->
+      <g transform="translate(120, 18)" filter="url(#pillFloatShadow)">
+        <!-- GOOEY LIQUID LAYER (Pill + Animated Downward Liquid Droplet) -->
+        <g filter="url(#liquidGoo)">
+          <rect x="0" y="0" width="1180" height="68" rx="34" fill="#FFFFFF" fill-opacity="0.72"/>
+          <!-- Launching Gooey Droplet Circle under Nav Items -->
+          <circle class="goo-desk-drop" cx="394" cy="34" r="24" fill="#FFFFFF" fill-opacity="0.88"/>
+        </g>
+
+        <!-- Crisp 1px Specular Glass Rim Over Pill -->
+        <rect x="0" y="0" width="1180" height="68" rx="34" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+        <rect x="0" y="0" width="1180" height="68" rx="34" fill="none" stroke="#2563EB" stroke-opacity="0.24" stroke-width="1"/>
+
+        <!-- Left: Brand Monogram -->
+        <rect x="14" y="14" width="40" height="40" rx="20" fill="#111827"/>
+        <text x="34" y="39" text-anchor="middle" class="f-disp" font-size="14" font-weight="800" fill="#38BDF8">S3</text>
+        <text x="66" y="39" class="f-disp" font-size="15" font-weight="800" fill="#0F172A">Semester 3</text>
+
+        <!-- Center: 5 Navigation Items (Crisp Icons + Labels + Sliding Active Dot) -->
+        <g transform="translate(230, 0)">
+          <text x="50" y="39" text-anchor="middle" class="f-body" font-size="14" font-weight="700" fill="#2563EB">Beranda</text>
+          <text x="164" y="39" text-anchor="middle" class="f-body" font-size="14" font-weight="600" fill="#334155">Mata Kuliah</text>
+          <text x="278" y="39" text-anchor="middle" class="f-body" font-size="14" font-weight="600" fill="#334155">Kuis</text>
+          <text x="392" y="39" text-anchor="middle" class="f-body" font-size="14" font-weight="600" fill="#334155">Unduhan</text>
+          <text x="506" y="39" text-anchor="middle" class="f-body" font-size="14" font-weight="600" fill="#334155">Progres</text>
+          <!-- Active Dot Sliding Beneath Active Nav -->
+          <circle class="goo-desk-dot" cx="50" cy="54" r="3.5" fill="#2563EB"/>
+        </g>
+
+        <!-- Crisp Icon Riding Inside Launching Desktop Droplet -->
+        <g class="goo-desk-icon">
+          <circle cx="394" cy="34" r="22" fill="none" stroke="#2563EB" stroke-opacity="0.35" stroke-width="1.2"/>
+          <rect x="385" y="25" width="18" height="18" rx="4" fill="none" stroke="#2563EB" stroke-width="2"/>
+          <line x1="389" y1="31" x2="399" y2="31" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+          <line x1="389" y1="37" x2="396" y2="37" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+        </g>
+
+        <!-- Right: Pure CSS :focus-within Search + Unified Settings (Tema + Bahasa) -->
+        <rect x="838" y="12" width="224" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.82" stroke="#64748B" stroke-width="1.2"/>
+        <circle cx="860" cy="34" r="6" fill="none" stroke="#334155" stroke-width="1.7"/><line x1="865" y1="39" x2="869" y2="43" stroke="#334155" stroke-width="1.7"/>
+        <text x="878" y="38" class="f-body" font-size="12" fill="#475569">Cari (:focus-within)...</text>
+
+        <!-- Settings Pill (Opens Theme 15 + Language 100 Popover) -->
+        <rect x="1072" y="12" width="94" height="44" rx="22" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.45"/>
+        <circle cx="1096" cy="34" r="6" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+        <circle cx="1096" cy="34" r="2" fill="#1D4ED8"/>
+        <text x="1110" y="38" class="f-body" font-size="12" font-weight="700" fill="#1D4ED8">Atur</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 2. MIDDLE LEFT: 4-PHASE FRAME-BY-FRAME MOTION BREAKDOWN ==================== -->
+  <g transform="translate(28, 526)">
+    <text x="0" y="16" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">2. BEDAH 4 FASE ANIMASI GOOEY LIQUID DROPLET (SESUAI VIDEO REFERENSI BAGIAN PALING BAWAH)</text>
+
+    <!-- Phase 1: Stretch & Liquid Neck (0 -> 130ms) -->
+    <g transform="translate(0, 30)">
+      <rect width="340" height="250" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="18" y="30" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">FASE 1 (0 - 130ms): TARIK LEHER CAIR</text>
+      <text x="18" y="50" class="f-body" font-size="12" fill="#475569">Bulatan ikon melesat naik, filter metaball</text>
+      <text x="18" y="66" class="f-body" font-size="12" fill="#475569">menarik leher cairan dari tepi atas pil.</text>
+      <g transform="translate(18, 146)" filter="url(#liquidGooMini)">
+        <rect x="0" y="18" width="304" height="58" rx="29" fill="#DBEAFE"/>
+        <circle cx="152" cy="-10" r="22" fill="#DBEAFE"/>
+      </g>
+      <circle cx="170" cy="136" r="10" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+      <text x="170" y="212" text-anchor="middle" class="f-body" font-size="10" font-weight="700" fill="#1D4ED8">Kuis</text>
+      <circle cx="110" cy="216" r="2.5" fill="#64748B"/>
+    </g>
+
+    <!-- Phase 2: Pinch-Off Apex (130 -> 260ms) -->
+    <g transform="translate(360, 30)">
+      <rect width="340" height="250" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="18" y="30" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">FASE 2 (130 - 260ms): PINCH-OFF PUNCAK</text>
+      <text x="18" y="50" class="f-body" font-size="12" fill="#475569">Leher cairan putus bersih di puncak, titik</text>
+      <text x="18" y="66" class="f-body" font-size="12" fill="#475569">aktif bawah mulai meluncur ke menu baru.</text>
+      <g transform="translate(18, 146)" filter="url(#liquidGooMini)">
+        <rect x="0" y="18" width="304" height="58" rx="29" fill="#DBEAFE"/>
+        <circle cx="152" cy="-36" r="23" fill="#DBEAFE"/>
+      </g>
+      <circle cx="170" cy="110" r="10" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+      <text x="170" y="212" text-anchor="middle" class="f-body" font-size="10" font-weight="700" fill="#1D4ED8">Kuis</text>
+      <circle cx="144" cy="216" r="3" fill="#2563EB"/>
+    </g>
+
+    <!-- Phase 3: Gravity Return & Re-Merge (260 -> 520ms) -->
+    <g transform="translate(720, 30)">
+      <rect width="340" height="250" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="18" y="30" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">FASE 3 (260 - 520ms): TURUN &amp; MENYATU</text>
+      <text x="18" y="50" class="f-body" font-size="12" fill="#475569">Bulatan kembali turun dengan pegas spring</text>
+      <text x="18" y="66" class="f-body" font-size="12" fill="#475569">dan menyambung lagi ke permukaan pil.</text>
+      <g transform="translate(18, 146)" filter="url(#liquidGooMini)">
+        <rect x="0" y="18" width="304" height="58" rx="29" fill="#DBEAFE"/>
+        <circle cx="152" cy="-4" r="21" fill="#DBEAFE"/>
+      </g>
+      <circle cx="170" cy="142" r="10" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+      <text x="170" y="212" text-anchor="middle" class="f-body" font-size="10" font-weight="700" fill="#1D4ED8">Kuis</text>
+      <circle cx="170" cy="216" r="3.5" fill="#2563EB"/>
+    </g>
+
+    <!-- Phase 4: Settled State (520 -> 660ms) -->
+    <g transform="translate(1080, 30)">
+      <rect width="340" height="250" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="18" y="30" class="f-mono" font-size="11" font-weight="700" fill="#15803D">FASE 4 (520 - 660ms): MENYATU RATA</text>
+      <text x="18" y="50" class="f-body" font-size="12" fill="#475569">Tepi pil kembali tenang, ikon aktif tegas,</text>
+      <text x="18" y="66" class="f-body" font-size="12" fill="#475569">titik indikator menetap tepat di bawahnya.</text>
+      <g transform="translate(18, 164)">
+        <rect x="0" y="0" width="304" height="58" rx="29" fill="#DBEAFE" stroke="#2563EB" stroke-opacity="0.28"/>
+        <circle cx="152" cy="22" r="10" fill="none" stroke="#1D4ED8" stroke-width="2.2"/>
+        <text x="152" y="45" text-anchor="middle" class="f-body" font-size="10" font-weight="700" fill="#1D4ED8">Kuis</text>
+        <circle cx="152" cy="52" r="3" fill="#2563EB"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== 3. BOTTOM LEFT: ADAPTASI WARNA OTOMATIS KE 15 TEMA ==================== -->
+  <g transform="translate(28, 836)">
+    <text x="0" y="16" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">3. ADAPTASI WARNA BOTTOM GOOEY BAR MENGIKUTI 15 TEMA (CONTOH 4 TEMA BERBEDA)</text>
+
+    <!-- Theme Sample 1: Glacier Light -->
+    <g transform="translate(0, 32)">
+      <rect width="698" height="194" rx="20" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <rect width="698" height="194" rx="20" fill="url(#bgMeshGlacier)"/>
+      <text x="24" y="34" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">TEMA 01 : GLACIER LIGHT (TRANSPARAN KACA BIRU ES)</text>
+      <g transform="translate(108, 92)" filter="url(#liquidGooMini)">
+        <rect x="0" y="18" width="482" height="62" rx="31" fill="#E0F2FE" fill-opacity="0.78"/>
+        <circle cx="241" cy="-20" r="24" fill="#E0F2FE" fill-opacity="0.88"/>
+      </g>
+      <rect x="108" y="110" width="482" height="62" rx="31" fill="none" stroke="#FFFFFF" stroke-width="1.3"/>
+      <text x="156" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#334155">Beranda</text>
+      <text x="252" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#334155">Matkul</text>
+      <text x="349" y="156" text-anchor="middle" class="f-body" font-size="11" font-weight="700" fill="#1D4ED8">Kuis</text>
+      <text x="446" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#334155">Unduhan</text>
+      <text x="542" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#334155">Progres</text>
+      <circle cx="349" cy="165" r="3" fill="#2563EB"/>
+      <circle cx="349" cy="72" r="9" fill="none" stroke="#1D4ED8" stroke-width="2.2"/>
+    </g>
+
+    <!-- Theme Sample 2: Midnight Azure (Dark) -->
+    <g transform="translate(722, 32)">
+      <rect width="698" height="194" rx="20" fill="#070D19" stroke="#1E293B"/>
+      <rect width="698" height="194" rx="20" fill="url(#bgMeshDark)"/>
+      <text x="24" y="34" class="f-mono" font-size="11" font-weight="700" fill="#38BDF8">TEMA 02 : MIDNIGHT AZURE (KACA SAFIR GELAP)</text>
+      <g transform="translate(108, 92)" filter="url(#liquidGooMini)">
+        <rect x="0" y="18" width="482" height="62" rx="31" fill="#1E293B" fill-opacity="0.82"/>
+        <circle cx="241" cy="-20" r="24" fill="#1E293B" fill-opacity="0.92"/>
+      </g>
+      <rect x="108" y="110" width="482" height="62" rx="31" fill="none" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+      <text x="156" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#CBD5E1">Beranda</text>
+      <text x="252" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#CBD5E1">Matkul</text>
+      <text x="349" y="156" text-anchor="middle" class="f-body" font-size="11" font-weight="700" fill="#38BDF8">Kuis</text>
+      <text x="446" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#CBD5E1">Unduhan</text>
+      <text x="542" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#CBD5E1">Progres</text>
+      <circle cx="349" cy="165" r="3" fill="#38BDF8"/>
+      <circle cx="349" cy="72" r="9" fill="none" stroke="#38BDF8" stroke-width="2.2"/>
+    </g>
+
+    <!-- Theme Sample 3: Obsidian Noir (Monochrome Dark) -->
+    <g transform="translate(0, 248)">
+      <rect width="698" height="194" rx="20" fill="#09090B" stroke="#27272A"/>
+      <text x="24" y="34" class="f-mono" font-size="11" font-weight="700" fill="#E4E4E7">TEMA 04 : OBSIDIAN NOIR (SMOKED GLASS PERAK)</text>
+      <g transform="translate(108, 92)" filter="url(#liquidGooMini)">
+        <rect x="0" y="18" width="482" height="62" rx="31" fill="#27272A" fill-opacity="0.86"/>
+        <circle cx="144" cy="-20" r="24" fill="#27272A" fill-opacity="0.94"/>
+      </g>
+      <rect x="108" y="110" width="482" height="62" rx="31" fill="none" stroke="#E4E4E7" stroke-opacity="0.28" stroke-width="1.2"/>
+      <text x="156" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#A1A1AA">Beranda</text>
+      <text x="252" y="156" text-anchor="middle" class="f-body" font-size="11" font-weight="700" fill="#FAFAFA">Matkul</text>
+      <text x="349" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#A1A1AA">Kuis</text>
+      <text x="446" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#A1A1AA">Unduhan</text>
+      <text x="542" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#A1A1AA">Progres</text>
+      <circle cx="252" cy="165" r="3" fill="#FAFAFA"/>
+      <circle cx="252" cy="72" r="9" fill="none" stroke="#FAFAFA" stroke-width="2.2"/>
+    </g>
+
+    <!-- Theme Sample 4: Emerald Botanical -->
+    <g transform="translate(722, 248)">
+      <rect width="698" height="194" rx="20" fill="#F4FBF7" stroke="#A7F3D0"/>
+      <text x="24" y="34" class="f-mono" font-size="11" font-weight="700" fill="#065F46">TEMA 05 : EMERALD BOTANICAL (KACA ZAMRUD SEGAR)</text>
+      <g transform="translate(108, 92)" filter="url(#liquidGooMini)">
+        <rect x="0" y="18" width="482" height="62" rx="31" fill="#D1FAE5" fill-opacity="0.82"/>
+        <circle cx="338" cy="-20" r="24" fill="#D1FAE5" fill-opacity="0.92"/>
+      </g>
+      <rect x="108" y="110" width="482" height="62" rx="31" fill="none" stroke="#047857" stroke-opacity="0.28" stroke-width="1.2"/>
+      <text x="156" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#2F5B4C">Beranda</text>
+      <text x="252" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#2F5B4C">Matkul</text>
+      <text x="349" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#2F5B4C">Kuis</text>
+      <text x="446" y="156" text-anchor="middle" class="f-body" font-size="11" font-weight="700" fill="#065F46">Unduhan</text>
+      <text x="542" y="156" text-anchor="middle" class="f-body" font-size="11" fill="#2F5B4C">Progres</text>
+      <circle cx="446" cy="165" r="3" fill="#047857"/>
+      <circle cx="446" cy="72" r="9" fill="none" stroke="#065F46" stroke-width="2.2"/>
+    </g>
+
+    <!-- Engineering Guarantee Footer Card -->
+    <rect x="0" y="468" width="1420" height="190" rx="20" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="28" y="502" class="f-mono" font-size="12" font-weight="700" fill="#0F172A">RINGKASAN TEKNIS IMPLEMENTASI DI WEB (TAHAP 4)</text>
+    <text x="28" y="534" class="f-body" font-size="14" fill="#334155">1. Menggunakan 1 komponen modular LiquidGooeyNav.tsx dengan SVG filter metaball nyata (feGaussianBlur + feColorMatrix) + Motion spring.</text>
+    <text x="28" y="562" class="f-body" font-size="14" fill="#334155">2. Warna pil, bulatan droplet, specular edge 1px, ikon, label, dan titik aktif membaca langsung CSS vars [data-theme="..."] di seluruh 15 tema.</text>
+    <text x="28" y="590" class="f-body" font-size="14" fill="#334155">3. Mobile Bottom Bar otomatis disembunyikan di Arena Kuis (/quiz/play) dan semua halaman diberi safe padding bawah agar kartu Unduh tidak ketutupan.</text>
+    <text x="28" y="618" class="f-body" font-size="14" fill="#334155">4. Pada prefers-reduced-motion: reduce, animasi droplet melesat otomatis diganti transisi fade lembut tanpa menghilangkan indikator aktif.</text>
+  </g>
+
+  <!-- ==================== 4. RIGHT COLUMN: MOBILE 390px FULL LIVE PREVIEW ==================== -->
+  <g transform="translate(1486, 80)">
+    <text x="0" y="16" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">4. MOBILE (390px): TOP PENGATURAN + BOTTOM GOOEY LIVE</text>
+
+    <!-- Mobile Phone Frame 1: Live Home + Bottom Gooey Bar -->
+    <g transform="translate(0, 28)">
+      <rect width="390" height="844" rx="34" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.8"/>
+      <rect width="390" height="844" rx="34" fill="url(#bgMeshGlacier)"/>
+
+      <!-- TOP COMPACT FLOATING BAR: ONLY Logo S3 + Pure CSS Search + 1 Settings Gear (Zero Hamburger!) -->
+      <g transform="translate(14, 14)" filter="url(#pillFloatShadow)">
+        <rect width="362" height="54" rx="27" fill="#FFFFFF" fill-opacity="0.72" stroke="#FFFFFF" stroke-width="1.4"/>
+        <rect width="362" height="54" rx="27" fill="none" stroke="#2563EB" stroke-opacity="0.22"/>
+        <!-- Logo S3 -->
+        <rect x="8" y="7" width="40" height="40" rx="20" fill="#111827"/>
+        <text x="28" y="32" text-anchor="middle" class="f-disp" font-size="13" font-weight="800" fill="#38BDF8">S3</text>
+        <!-- Spacious Pure CSS :focus-within Search Bar -->
+        <rect x="56" y="7" width="246" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.86" stroke="#64748B" stroke-width="1.2"/>
+        <circle cx="76" cy="27" r="5.5" fill="none" stroke="#334155" stroke-width="1.6"/><line x1="80" y1="31" x2="84" y2="35" stroke="#334155" stroke-width="1.6"/>
+        <text x="92" y="31" class="f-body" font-size="12" fill="#475569">Cari materi, week, kuis...</text>
+        <!-- Single Unified Settings Button (Tema + Bahasa) -->
+        <rect x="310" y="5" width="44" height="44" rx="22" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.45"/>
+        <circle cx="332" cy="27" r="7" fill="none" stroke="#1D4ED8" stroke-width="2" stroke-dasharray="4 2.5"/>
+        <circle cx="332" cy="27" r="2.8" fill="#1D4ED8"/>
+      </g>
+
+      <!-- Mobile Content Preview -->
+      <g transform="translate(18, 92)">
+        <text x="0" y="28" class="f-disp" font-size="25" font-weight="800" fill="#0F172A">Portal Semester 3</text>
+        <text x="0" y="52" class="f-body" font-size="13" fill="#475569">Header atas lega: cuma Logo, Search &amp; Pengaturan.</text>
+
+        <rect x="0" y="70" width="354" height="122" rx="20" fill="#FFFFFF" fill-opacity="0.62" stroke="#2563EB" stroke-opacity="0.22"/>
+        <text x="18" y="100" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">LIQUID GLASS TRANSPARAN (ALPHA 0.56)</text>
+        <text x="18" y="136" class="f-disp" font-size="22" font-weight="800" fill="#0F172A">8 MK  |  105 Week  |  100 Bahasa</text>
+        <text x="18" y="164" class="f-body" font-size="12" fill="#475569">5 menu utama langsung di jangkauan jempol bawah.</text>
+
+        <!-- Sample Course Card -->
+        <rect x="0" y="210" width="354" height="156" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="16" y="226" width="76" height="22" rx="11" fill="#EFF6FF"/><text x="54" y="241" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">4142103</text>
+        <text x="16" y="274" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Sistem Basis Data (SBD)</text>
+        <text x="16" y="296" class="f-body" font-size="12" fill="#475569">14/16 Week aktif | PostgreSQL 18, MVCC</text>
+        <rect x="16" y="312" width="156" height="40" rx="10" fill="#111827"/><text x="94" y="337" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Buka Materi</text>
+        <rect x="182" y="312" width="156" height="40" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="260" y="337" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis</text>
+
+        <!-- Safe Bottom Padding Callout (So Download Card is NEVER Covered) -->
+        <rect x="0" y="388" width="354" height="136" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+        <text x="16" y="418" class="f-mono" font-size="10" font-weight="700" fill="#15803D">SAFE BOTTOM PADDING (96px + safe-area)</text>
+        <text x="16" y="446" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">Kartu Direct Download Aman</text>
+        <text x="16" y="468" class="f-body" font-size="12" fill="#475569">Konten paling bawah tidak pernah ketutupan</text>
+        <text x="16" y="488" class="f-body" font-size="12" fill="#475569">oleh Floating Bottom Pill di bawah ini.</text>
+      </g>
+
+      <!-- ===== LIVE ANIMATED BOTTOM FLOATING PILL BAR (5 MENU + GOOEY LIQUID DROPLET!) ===== -->
+      <g transform="translate(14, 754)" filter="url(#pillFloatShadow)">
+        <!-- GOOEY LIQUID METABALL LAYER -->
+        <g filter="url(#liquidGoo)">
+          <rect x="0" y="0" width="362" height="72" rx="36" fill="#E0F2FE" fill-opacity="0.78"/>
+          <!-- Live Launching Upward Gooey Droplet Circle -->
+          <circle class="goo-mob-drop" cx="111" cy="36" r="24" fill="#E0F2FE" fill-opacity="0.92"/>
+        </g>
+
+        <!-- Specular 1px Glass Rim -->
+        <rect x="0" y="0" width="362" height="72" rx="36" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+        <rect x="0" y="0" width="362" height="72" rx="36" fill="none" stroke="#2563EB" stroke-opacity="0.26" stroke-width="1"/>
+
+        <!-- 5 Menu Icons & Labels (Evenly Spaced: x = 41, 111, 181, 251, 321) -->
+        <!-- 1. Beranda -->
+        <path d="M 33 28 L 41 21 L 49 28 V 37 H 33 Z" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+        <text x="41" y="54" text-anchor="middle" class="f-body" font-size="10" font-weight="600" fill="#334155">Beranda</text>
+
+        <!-- 2. Matkul -->
+        <rect x="103" y="21" width="16" height="16" rx="3" fill="none" stroke="#1D4ED8" stroke-width="1.8"/>
+        <line x1="107" y1="27" x2="115" y2="27" stroke="#1D4ED8" stroke-width="1.6"/>
+        <text x="111" y="54" text-anchor="middle" class="f-body" font-size="10" font-weight="700" fill="#1D4ED8">Matkul</text>
+
+        <!-- 3. Kuis -->
+        <circle cx="181" cy="29" r="8.5" fill="none" stroke="#0F172A" stroke-width="1.8"/>
+        <line x1="181" y1="25" x2="181" y2="33" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="177" y1="29" x2="185" y2="29" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="181" y="54" text-anchor="middle" class="f-body" font-size="10" font-weight="600" fill="#334155">Kuis</text>
+
+        <!-- 4. Unduhan -->
+        <line x1="251" y1="21" x2="251" y2="34" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+        <polyline points="246,30 251,35 256,30" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="244" y1="38" x2="258" y2="38" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round"/>
+        <text x="251" y="54" text-anchor="middle" class="f-body" font-size="10" font-weight="600" fill="#334155">Unduhan</text>
+
+        <!-- 5. Progres -->
+        <polyline points="313,35 318,29 322,32 329,23" fill="none" stroke="#0F172A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="321" y="54" text-anchor="middle" class="f-body" font-size="10" font-weight="600" fill="#334155">Progres</text>
+
+        <!-- Sliding Active Dot Underneath -->
+        <circle class="goo-mob-dot" cx="41" cy="64" r="3" fill="#2563EB"/>
+
+        <!-- Crisp Icon Riding Inside Launching Upward Droplet -->
+        <g class="goo-mob-icon">
+          <circle cx="111" cy="36" r="22" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+          <rect x="103" y="28" width="16" height="16" rx="3" fill="none" stroke="#1D4ED8" stroke-width="2"/>
+          <line x1="107" y1="34" x2="115" y2="34" stroke="#1D4ED8" stroke-width="1.8"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Settings Sheet Preview Below Mobile Frame (Tema 15 + Bahasa 100 in 1 clean sheet!) -->
+    <g transform="translate(0, 896)">
+      <text x="0" y="16" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">PANEL PENGATURAN (1 TOMBOL ATAS -&gt; TEMA &amp; BAHASA)</text>
+      <rect x="0" y="28" width="390" height="516" rx="28" fill="#FFFFFF" fill-opacity="0.92" stroke="#2563EB" stroke-opacity="0.28" stroke-width="1.4"/>
+      <rect x="167" y="42" width="56" height="5" rx="2.5" fill="#CBD5E1"/>
+      <text x="22" y="76" class="f-disp" font-size="17" font-weight="800" fill="#0F172A">Pengaturan Portal</text>
+      <text x="22" y="96" class="f-body" font-size="12" fill="#475569">Satu tempat bersih untuk 15 Tema &amp; 100 Bahasa.</text>
+
+      <!-- Section 1: 15 Themes -->
+      <text x="22" y="128" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">1. TEMA WARNA (15 TEMA + TOGGLE CEPAT)</text>
+      <rect x="22" y="140" width="346" height="40" rx="12" fill="#F1F5F9"/>
+      <rect x="26" y="144" width="168" height="32" rx="9" fill="#FFFFFF"/><text x="110" y="165" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#0F172A">Terang (10)</text>
+      <text x="278" y="165" text-anchor="middle" class="f-body" font-size="12" fill="#475569">Gelap (5)</text>
+
+      <!-- Compact Swatch Row Preview -->
+      <rect x="22" y="192" width="168" height="50" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4"/>
+      <circle cx="38" cy="217" r="5" fill="#FFFFFF" stroke="#CBD5E1"/><circle cx="51" cy="217" r="5" fill="#2563EB"/><circle cx="64" cy="217" r="5" fill="#111827"/>
+      <text x="78" y="221" class="f-body" font-size="12" font-weight="700" fill="#1D4ED8">Glacier Light</text>
+
+      <rect x="200" y="192" width="168" height="50" rx="12" fill="#0F172A"/>
+      <circle cx="216" cy="217" r="5" fill="#0F172A" stroke="#64748B"/><circle cx="229" cy="217" r="5" fill="#60A5FA"/><circle cx="242" cy="217" r="5" fill="#38BDF8"/>
+      <text x="256" y="221" class="f-body" font-size="12" font-weight="600" fill="#F8FAFC">Midnight</text>
+
+      <rect x="22" y="252" width="168" height="50" rx="12" fill="#F7F7F8" stroke="#D4D4D8"/>
+      <circle cx="38" cy="277" r="5" fill="#FFFFFF" stroke="#A1A1AA"/><circle cx="51" cy="277" r="5" fill="#52525B"/><circle cx="64" cy="277" r="5" fill="#111113"/>
+      <text x="78" y="281" class="f-body" font-size="12" fill="#111113">Alabaster</text>
+
+      <rect x="200" y="252" width="168" height="50" rx="12" fill="#141417"/>
+      <circle cx="216" cy="277" r="5" fill="#09090B"/><circle cx="229" cy="277" r="5" fill="#A1A1AA"/><circle cx="242" cy="277" r="5" fill="#FAFAFA"/>
+      <text x="256" y="281" class="f-body" font-size="12" fill="#FAFAFA">Obsidian</text>
+
+      <text x="22" y="324" class="f-mono" font-size="10" fill="#64748B">+11 tema lainnya (scroll horizontal/grid)</text>
+
+      <!-- Section 2: Top 100 Languages -->
+      <line x1="22" y1="342" x2="368" y2="342" stroke="#E2E8F0"/>
+      <text x="22" y="370" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">2. BAHASA PORTAL (TOP 100 + AUTO RTL)</text>
+      <rect x="22" y="384" width="346" height="44" rx="12" fill="#F8FAFC" stroke="#64748B"/>
+      <text x="38" y="411" class="f-body" font-size="12" fill="#475569">Cari dari 100 bahasa (Indonesia, English, العربية)...</text>
+
+      <rect x="22" y="440" width="110" height="40" rx="10" fill="#EFF6FF" stroke="#2563EB"/><text x="77" y="465" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#1D4ED8">ID (Aktif)</text>
+      <rect x="140" y="440" width="110" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/><text x="195" y="465" text-anchor="middle" class="f-body" font-size="12" fill="#334155">English</text>
+      <rect x="258" y="440" width="110" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/><text x="313" y="465" text-anchor="middle" class="f-body" font-size="12" fill="#334155">العربية (RTL)</text>
+
+      <text x="22" y="514" class="f-mono" font-size="10" fill="#15803D">Nol duplikasi tombol di header maupun menu!</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+{
+  "name": "portal-semester-monorepo",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Fullstack monorepo Portal Materi dan Kuis (Node.js Fastify + PostgreSQL 17 pgvector + React Vite Liquid Glass 24 tema).",
+  "author": "Christian Steven Manurung <stevenman727@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StevenMan27/StudyHub.git"
+  },
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "npm run build -w @s3/shared && concurrently -n api,web -c cyan,magenta \"npm run dev -w @s3/api\" \"npm run dev -w @s3/web\"",
+    "dev:web": "npm run dev -w @s3/web",
+    "dev:api": "npm run dev -w @s3/api",
+    "build": "npm run build -w @s3/shared && npm run build -w @s3/api && npm run build -w @s3/web",
+    "build:shared": "npm run build -w @s3/shared",
+    "build:api": "npm run build -w @s3/api",
+    "build:web": "npm run build -w @s3/web",
+    "build:gh-pages": "npm run build -w @s3/shared && npm run build:gh-pages -w @s3/web",
+    "build:azure": "npm run build -w @s3/shared && npm run build:azure -w @s3/web",
+    "start": "npm run start -w @s3/api",
+    "db:migrate": "npm run db:migrate -w @s3/api",
+    "db:seed": "npm run db:seed -w @s3/api",
+    "ingest": "node scripts/ingest-materials.mjs",
+    "build:search": "node scripts/build-search-index.mjs",
+    "typecheck": "npm run typecheck -w @s3/shared && npm run typecheck -w @s3/api && npm run typecheck -w @s3/web",
+    "test:e2e": "npm run test:e2e -w @s3/web",
+    "verify:solo": "node scripts/verify-solo-git.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

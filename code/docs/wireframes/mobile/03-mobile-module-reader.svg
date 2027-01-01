@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 960" width="1320" height="960" role="img" aria-label="Wireframe Mobile 03: Pembaca Modul Teori, Direct Download, dan Arahan Praktikum">
+  <title>Mobile 03 (390px): Pembaca Modul Teori, Direct Download Liquid Glass, dan Praktikum</title>
+  <defs>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-body { font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+    </style>
+    <filter id="mobDlGlass" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#2563EB" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1320" height="960" fill="#EDF2F7"/>
+  <rect x="0" y="0" width="1320" height="52" fill="#0F172A"/>
+  <text x="28" y="32" class="f-disp" font-size="15" font-weight="700" fill="#FFFFFF">MOBILE 03 / 04 (390px) : PEMBACA MODUL TEORI, DIRECT DOWNLOAD &amp; ARAHAN PRAKTIKUM</text>
+
+  <!-- SCREEN A: MOBILE TEORI READER -->
+  <g transform="translate(36, 76)">
+    <text x="0" y="-8" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">A. MODE TEORI + TOC AKORDEON + SHIKI + KATEX</text>
+    <rect width="390" height="844" rx="30" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="390" height="58" rx="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="34" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">&lt; ALSTRUDAT W12</text>
+    <rect x="312" y="7" width="64" height="44" rx="12" fill="#111827"/><text x="344" y="33" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Menu</text>
+
+    <g transform="translate(16, 72)">
+      <!-- Tab Switch -->
+      <rect x="0" y="0" width="358" height="44" rx="22" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <rect x="4" y="4" width="174" height="36" rx="18" fill="#2563EB"/><text x="91" y="27" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Teori</text>
+      <text x="268" y="27" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Praktikum</text>
+
+      <!-- Collapsible TOC Accordion -->
+      <rect x="0" y="56" width="358" height="44" rx="12" fill="#FFFFFF" stroke="#64748B"/>
+      <text x="16" y="83" class="f-body" font-size="13" font-weight="600" fill="#0F172A">Daftar Isi Modul (5 Bagian) v</text>
+
+      <!-- Title & Analogy + KaTeX -->
+      <text x="0" y="132" class="f-disp" font-size="20" font-weight="800" fill="#0F172A">Divide &amp; Conquer: Quicksort</text>
+      <rect x="0" y="148" width="358" height="74" rx="12" fill="#EFF6FF"/>
+      <text x="14" y="172" class="f-body" font-size="12" font-weight="700" fill="#1D4ED8">Rumus Kompleksitas (KaTeX):</text>
+      <text x="14" y="200" class="f-mono" font-size="13" font-weight="700" fill="#0F172A">T(n) = 2T(n/2) + O(n) = O(n log n)</text>
+
+      <!-- Shiki Contained Horizontal Scroll -->
+      <rect x="0" y="236" width="358" height="162" rx="12" fill="#0F172A"/>
+      <text x="14" y="260" class="f-mono" font-size="10" fill="#38BDF8">quicksort.py  [Salin]</text>
+      <text x="14" y="286" class="f-mono" font-size="11" fill="#CBD5E1">01 def quick_sort(arr, low, high):</text>
+      <text x="14" y="308" class="f-mono" font-size="11" fill="#CBD5E1">02   if low &lt; high:</text>
+      <text x="14" y="330" class="f-mono" font-size="11" fill="#CBD5E1">03     p = partition(arr, low, high)</text>
+      <text x="14" y="352" class="f-mono" font-size="11" fill="#CBD5E1">04     quick_sort(arr, low, p - 1)</text>
+      <text x="14" y="374" class="f-mono" font-size="11" fill="#CBD5E1">05     quick_sort(arr, p + 1, high)</text>
+
+      <!-- Worked Examples Section -->
+      <rect x="0" y="414" width="358" height="236" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="14" y="430" width="224" height="24" rx="12" fill="#111827"/>
+      <text x="126" y="446" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#FFFFFF">PENGERJAAN SOAL &amp; PEMBAHASAN</text>
+      <text x="14" y="478" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Soal 1: Partisi [7, 2, 5, 1, 8, 3]</text>
+      <text x="14" y="502" class="f-body" font-size="12" fill="#334155">1. Pivot akhir = 3.</text>
+      <text x="14" y="522" class="f-body" font-size="12" fill="#334155">2. Elemen &lt;= 3 pindah kiri: [2, 1].</text>
+      <text x="14" y="542" class="f-body" font-size="12" fill="#334155">3. Tukar pivot ke indeks 2.</text>
+      <rect x="14" y="562" width="330" height="68" rx="10" fill="#F0FDF4"/>
+      <text x="26" y="586" class="f-body" font-size="12" font-weight="700" fill="#15803D">Hasil Akhir: [2, 1, 3, 7, 8, 5]</text>
+      <text x="26" y="610" class="f-body" font-size="11" fill="#0F172A">Kiri [2,1] dan kanan [7,8,5] siap rekursif.</text>
+
+      <!-- Mark Complete -->
+      <rect x="0" y="668" width="358" height="48" rx="12" fill="#F0FDF4" stroke="#15803D"/>
+      <text x="179" y="697" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#15803D">Tandai Modul Sudah Dipelajari</text>
+    </g>
+  </g>
+
+  <!-- SCREEN B: MOBILE TEORI BOTTOM DIRECT DOWNLOAD ZONE -->
+  <g transform="translate(465, 76)">
+    <text x="0" y="-8" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">B. ZONA BAWAH: NAVIGASI &amp; DIRECT DOWNLOAD</text>
+    <rect width="390" height="844" rx="30" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="390" height="58" rx="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="34" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Bagian Bawah Modul</text>
+
+    <g transform="translate(16, 82)">
+      <!-- Prev/Next Week + Module Quiz -->
+      <rect x="0" y="0" width="174" height="46" rx="12" fill="#FFFFFF" stroke="#64748B"/><text x="87" y="28" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#0F172A">&lt; Week 11</text>
+      <rect x="184" y="0" width="174" height="46" rx="12" fill="#FFFFFF" stroke="#64748B"/><text x="271" y="28" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#0F172A">Week 13 &gt;</text>
+
+      <rect x="0" y="60" width="358" height="50" rx="12" fill="#2563EB"/><text x="179" y="90" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Kerjakan Kuis Modul Ini</text>
+
+      <!-- ZONA PALING BAWAH: LIQUID GLASS DIRECT DOWNLOAD -->
+      <g filter="url(#mobDlGlass)" transform="translate(0, 134)">
+        <rect width="358" height="248" rx="22" fill="#FFFFFF" fill-opacity="0.86" stroke="#2563EB" stroke-opacity="0.3" stroke-width="1.5"/>
+        <text x="18" y="34" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">ZONA PALING BAWAH: DIRECT DOWNLOAD</text>
+        <text x="18" y="64" class="f-disp" font-size="17" font-weight="800" fill="#0F172A">Unduh Modul Asli Week 12</text>
+        <text x="18" y="88" class="f-body" font-size="12" fill="#475569">Menggunakan Fetch-Blob agar langsung terunduh ke perangkat Anda.</text>
+
+        <rect x="18" y="106" width="322" height="54" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+        <text x="32" y="129" class="f-mono" font-size="12" font-weight="700" fill="#0F172A">Teori_ALSTRUDAT_Week12.pdf</text>
+        <text x="32" y="148" class="f-mono" font-size="11" fill="#475569">Format: PDF | 1,42 MB</text>
+
+        <rect x="18" y="176" width="322" height="50" rx="12" fill="#111827"/>
+        <text x="179" y="206" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Unduh Modul Asli (PDF)</text>
+      </g>
+
+      <!-- Downloading State Indicator -->
+      <rect x="0" y="408" width="358" height="92" rx="16" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.3"/>
+      <text x="18" y="438" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">STATE SAAT MENGUNDUH:</text>
+      <text x="18" y="464" class="f-body" font-size="12" fill="#0F172A">Cincin progress SVG berputar + teks "Mengunduh..."</text>
+      <text x="18" y="484" class="f-body" font-size="12" fill="#475569">Jika berkas tidak ditemukan -&gt; tampil Error 403/Missing.</text>
+    </g>
+  </g>
+
+  <!-- SCREEN C: MOBILE PRAKTIKUM + SUB-TAB SESI + CHECKLIST -->
+  <g transform="translate(894, 76)">
+    <text x="0" y="-8" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">C. MODE PRAKTIKUM: SUB-TAB SESI &amp; CHECKLIST</text>
+    <rect width="390" height="844" rx="30" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="390" height="58" rx="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="34" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">&lt; PAP Week 02</text>
+    <rect x="312" y="7" width="64" height="44" rx="12" fill="#111827"/><text x="344" y="33" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Menu</text>
+
+    <g transform="translate(16, 72)">
+      <!-- Sub-tab Sesi 2 / Sesi 3 -->
+      <rect x="0" y="0" width="174" height="44" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/><text x="87" y="27" text-anchor="middle" class="f-body" font-size="13" fill="#475569">Sesi 2</text>
+      <rect x="184" y="0" width="174" height="44" rx="12" fill="#2563EB"/><text x="271" y="27" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Sesi 3 (Aktif)</text>
+
+      <!-- Ordered Lab Instructions -->
+      <rect x="0" y="58" width="358" height="276" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="16" y="88" class="f-disp" font-size="16" font-weight="800" fill="#0F172A">Arahan Langkah Praktikum</text>
+      <text x="16" y="114" class="f-mono" font-size="11" font-weight="700" fill="#2563EB">01. Pasang Generasi Sehat APK</text>
+      <text x="16" y="134" class="f-body" font-size="12" fill="#475569">Catat impresi awal &amp; waktu temu menu utama.</text>
+      <text x="16" y="166" class="f-mono" font-size="11" font-weight="700" fill="#2563EB">02. Uji 3 skenario tugas Learnability</text>
+      <text x="16" y="186" class="f-body" font-size="12" fill="#475569">Dokumentasikan hambatan label &amp; form.</text>
+      <text x="16" y="218" class="f-mono" font-size="11" font-weight="700" fill="#2563EB">03. Susun tabel severity (0-4)</text>
+      <text x="16" y="238" class="f-body" font-size="12" fill="#475569">Lampirkan bukti tangkapan layar.</text>
+      <rect x="16" y="256" width="326" height="60" rx="10" fill="#F0FDF4"/>
+      <text x="28" y="280" class="f-mono" font-size="10" font-weight="700" fill="#15803D">EKSPEKTASI OUTPUT:</text>
+      <text x="28" y="300" class="f-body" font-size="12" fill="#0F172A">Laporan &gt;= 5 temuan nyata + rekomendasi.</text>
+
+      <!-- Touch-friendly Checklist -->
+      <rect x="0" y="350" width="358" height="202" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="16" y="378" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">Checklist Interaktif (2/4)</text>
+      <rect x="16" y="392" width="326" height="44" rx="10" fill="#F0FDF4" stroke="#15803D"/><text x="30" y="419" class="f-body" font-size="12" font-weight="600" fill="#0F172A">[v] Unduh &amp; pasang APK</text>
+      <rect x="16" y="444" width="326" height="44" rx="10" fill="#F0FDF4" stroke="#15803D"/><text x="30" y="471" class="f-body" font-size="12" font-weight="600" fill="#0F172A">[v] Uji 3 skenario tugas</text>
+      <rect x="16" y="496" width="326" height="44" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="30" y="523" class="f-body" font-size="12" fill="#334155">[ ] Susun tabel temuan severity</text>
+
+      <!-- Bottom Download: Local PPTX + Drive APK -->
+      <rect x="0" y="568" width="358" height="162" rx="20" fill="#FFFFFF" stroke="#2563EB" stroke-opacity="0.3" stroke-width="1.5"/>
+      <text x="16" y="594" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">UNDUHAN PRAKTIKUM</text>
+      <rect x="16" y="608" width="326" height="48" rx="10" fill="#111827"/><text x="179" y="637" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Unduh PAP_W02S03.pptx (25,1 MB)</text>
+      <rect x="16" y="666" width="326" height="48" rx="10" fill="#2563EB"/><text x="179" y="695" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Unduh generasi-sehat.apk (Drive)</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1760" width="1920" height="1760" role="img" aria-label="Wireframe 02: Katalog Mata Kuliah dan Detail Peta Week 1-16">
+  <title>Wireframe 02: Katalog Mata Kuliah (/courses) dan Peta Week 1-16 (/courses/:courseSlug)</title>
+  <defs>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-body { font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .label-spec { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #1D4ED8; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1920" height="1760" fill="#EDF2F7"/>
+
+  <!-- Top Bar -->
+  <rect x="0" y="0" width="1920" height="54" fill="#0F172A"/>
+  <text x="32" y="33" class="f-disp" font-size="16" font-weight="700" fill="#FFFFFF">WIREFRAME 02 / 05 : KATALOG MATA KULIAH (/courses) &amp; PETA WEEK 1-16 (/courses/:courseSlug)</text>
+  <text x="1508" y="33" class="f-mono" font-size="12" fill="#CBD5E1">MOBILE REFLOW (390px)</text>
+
+  <!-- ==================== DESKTOP COLUMN (1440px) ==================== -->
+  <!-- PAGE 2: KATALOG MATA KULIAH -->
+  <g transform="translate(24, 76)">
+    <rect width="1440" height="632" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Global Sticky Shell Strip -->
+    <rect x="0" y="0" width="1440" height="58" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="32" y="35" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Portal Semester 3  |  Beranda  /  Mata Kuliah (Aktif)</text>
+    <text x="1120" y="35" class="f-mono" font-size="11" fill="#475569">[CSS Search Bar]  [ID - 100 Bahasa v]</text>
+
+    <g transform="translate(48, 82)">
+      <text x="0" y="28" class="f-disp" font-size="30" font-weight="800" fill="#0F172A">Katalog Mata Kuliah Semester 3</text>
+      <text x="0" y="54" class="f-body" font-size="15" fill="#475569">Pilih mata kuliah untuk melihat peta Week 1-16, modul Teori, arahan Praktikum, atau mulai kuis.</text>
+
+      <!-- Filter Chip Transition + Sort Dropdown -->
+      <g transform="translate(0, 74)">
+        <rect x="0" y="0" width="94" height="38" rx="19" fill="#2563EB"/><text x="47" y="24" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Semua (8)</text>
+        <rect x="104" y="0" width="102" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/><text x="155" y="24" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Coding (5)</text>
+        <rect x="216" y="0" width="130" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/><text x="281" y="24" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Non-Coding (3)</text>
+        <rect x="356" y="0" width="150" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/><text x="431" y="24" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Sedang Dipelajari</text>
+        <rect x="516" y="0" width="90" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1"/><text x="561" y="24" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Selesai</text>
+
+        <!-- Sort Control (border #64748B passes 4.76:1) -->
+        <rect x="1124" y="0" width="220" height="38" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.2"/>
+        <text x="1142" y="24" class="f-body" font-size="13" fill="#0F172A">Urutkan: Nama A-Z v</text>
+      </g>
+
+      <!-- 4-Column Catalog Preview Grid (Row 1 + Row 2) -->
+      <g transform="translate(0, 134)">
+        <rect x="0" y="0" width="320" height="176" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="20" y="18" width="76" height="24" rx="12" fill="#EFF6FF"/><text x="58" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">4142103</text>
+        <rect x="104" y="18" width="64" height="24" rx="12" fill="#E0F2FE"/><text x="136" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">Coding</text>
+        <text x="20" y="70" class="f-disp" font-size="17" font-weight="700" fill="#0F172A">Sistem Basis Data (SBD)</text>
+        <text x="20" y="92" class="f-body" font-size="12" fill="#475569">14 Week aktif | PostgreSQL 18, MVCC, RLS</text>
+        <text x="20" y="114" class="f-mono" font-size="11" fill="#15803D">Progres lokal: 4 / 14 Week</text>
+        <rect x="20" y="128" width="134" height="34" rx="10" fill="#111827"/><text x="87" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="166" y="128" width="134" height="34" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="233" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <rect x="342" y="0" width="320" height="176" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="362" y="18" width="76" height="24" rx="12" fill="#EFF6FF"/><text x="400" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">4142104</text>
+        <rect x="446" y="18" width="64" height="24" rx="12" fill="#E0F2FE"/><text x="478" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">Coding</text>
+        <text x="362" y="70" class="f-disp" font-size="17" font-weight="700" fill="#0F172A">Pemrograman Berorientasi Objek</text>
+        <text x="362" y="92" class="f-body" font-size="12" fill="#475569">13 Week aktif | Java OOP, JUnit 5, Spring</text>
+        <text x="362" y="114" class="f-mono" font-size="11" fill="#475569">Progres lokal: 0 / 13 Week</text>
+        <rect x="362" y="128" width="134" height="34" rx="10" fill="#111827"/><text x="429" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="508" y="128" width="134" height="34" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="575" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <rect x="684" y="0" width="320" height="176" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="704" y="18" width="76" height="24" rx="12" fill="#F1F5F9"/><text x="742" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#475569">1032101</text>
+        <rect x="788" y="18" width="90" height="24" rx="12" fill="#F1F5F9"/><text x="833" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#475569">Non-Coding</text>
+        <text x="704" y="70" class="f-disp" font-size="17" font-weight="700" fill="#0F172A">Jaringan Komputer (JARKOM)</text>
+        <text x="704" y="92" class="f-body" font-size="12" fill="#475569">14 Week aktif | IPv4/IPv6, VLSM, PKA</text>
+        <text x="704" y="114" class="f-mono" font-size="11" fill="#475569">Progres lokal: 0 / 14 Week</text>
+        <rect x="704" y="128" width="134" height="34" rx="10" fill="#111827"/><text x="771" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="850" y="128" width="134" height="34" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="917" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <rect x="1026" y="0" width="318" height="176" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="1046" y="18" width="66" height="24" rx="12" fill="#E0F2FE"/><text x="1079" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">LOGIN</text>
+        <rect x="1120" y="18" width="106" height="24" rx="12" fill="#E0F2FE"/><text x="1173" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">Coding Ringan</text>
+        <text x="1046" y="70" class="f-disp" font-size="17" font-weight="700" fill="#0F172A">Logika Informatika</text>
+        <text x="1046" y="92" class="f-body" font-size="12" fill="#475569">9 Week aktif | Proposisi, Kuantor, Python</text>
+        <text x="1046" y="114" class="f-mono" font-size="11" fill="#475569">Progres lokal: 0 / 9 Week</text>
+        <rect x="1046" y="128" width="132" height="34" rx="10" fill="#111827"/><text x="1112" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="1190" y="128" width="132" height="34" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="1256" y="150" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+      </g>
+
+      <!-- Row 2 Compact Representation (4 remaining courses) -->
+      <rect x="0" y="330" width="1344" height="58" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-dasharray="6 4"/>
+      <text x="24" y="364" class="f-body" font-size="13" font-weight="600" fill="#475569">Baris 2 Grid Katalog (4 kartu setara):  ALSTRUDAT (Coding)  |  CERTAN 4142106 (Coding)  |  PAP (Non-Coding)  |  ING II (Non-Coding)</text>
+      <text x="0" y="410" class="label-spec">[SPOTLIGHT CARD + 3D TILT BADGE + FILTER CHIP layoutId + SORT REAL-TIME]</text>
+    </g>
+  </g>
+
+  <!-- PAGE 3: DETAIL MATA KULIAH & PETA WEEK 1-16 -->
+  <g transform="translate(24, 736)">
+    <rect width="1440" height="992" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- Course Banner -->
+    <rect x="0" y="0" width="1440" height="218" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="48" y="38" class="f-body" font-size="13" fill="#475569">Beranda  /  Mata Kuliah  /  <tspan font-weight="700" fill="#0F172A">SBD (4142103)</tspan></text>
+    <rect x="48" y="56" width="84" height="26" rx="13" fill="#EFF6FF"/><text x="90" y="73" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">4142103</text>
+    <rect x="142" y="56" width="130" height="26" rx="13" fill="#E0F2FE"/><text x="207" y="73" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">Coding: PostgreSQL</text>
+    <text x="48" y="122" class="f-disp" font-size="32" font-weight="800" fill="#0F172A">Sistem Basis Data (SBD)</text>
+    <text x="48" y="150" class="f-body" font-size="15" fill="#334155">SQL Lanjut, Window Function, Index &amp; EXPLAIN, Transaksi MVCC, PL/pgSQL, Security/RLS, dan JSONB.</text>
+
+    <!-- Course Animated KPI Counter + CTA -->
+    <rect x="860" y="42" width="150" height="86" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="880" y="78" class="f-disp" font-size="24" font-weight="800" fill="#0F172A">14 / 16</text>
+    <text x="880" y="104" class="f-body" font-size="12" fill="#475569">Minggu Tersedia</text>
+
+    <rect x="1026" y="42" width="144" height="86" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="1046" y="78" class="f-disp" font-size="24" font-weight="800" fill="#15803D">28%</text>
+    <text x="1046" y="104" class="f-body" font-size="12" fill="#475569">Progres Lokal</text>
+
+    <rect x="1186" y="58" width="206" height="52" rx="12" fill="#111827"/>
+    <text x="1289" y="89" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Kuis Mata Kuliah Ini</text>
+
+    <!-- Quick Week 1-16 Jump Strip -->
+    <g transform="translate(48, 174)">
+      <text x="0" y="20" class="f-mono" font-size="11" font-weight="700" fill="#475569">LOMPAT WEEK:</text>
+      <!-- W1..W16 Pills (W8 UTS and W16 UAS visually marked neutral/empty) -->
+      <rect x="108" y="2" width="44" height="28" rx="8" fill="#15803D"/><text x="130" y="20" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#FFFFFF">W1</text>
+      <rect x="160" y="2" width="44" height="28" rx="8" fill="#15803D"/><text x="182" y="20" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#FFFFFF">W2</text>
+      <rect x="212" y="2" width="44" height="28" rx="8" fill="#2563EB"/><text x="234" y="20" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#FFFFFF">W3</text>
+      <rect x="264" y="2" width="44" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="286" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W4</text>
+      <rect x="316" y="2" width="44" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="338" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W5</text>
+      <rect x="368" y="2" width="44" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="390" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W6</text>
+      <rect x="420" y="2" width="44" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="442" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W7</text>
+      <rect x="472" y="2" width="64" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="3 2"/><text x="504" y="20" text-anchor="middle" class="f-mono" font-size="10" fill="#64748B">W8 UTS</text>
+      <rect x="544" y="2" width="44" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="566" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W9</text>
+      <rect x="596" y="2" width="48" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="620" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W10</text>
+      <rect x="652" y="2" width="48" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="676" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W11</text>
+      <rect x="708" y="2" width="48" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="732" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W12</text>
+      <rect x="764" y="2" width="48" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="788" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W13</text>
+      <rect x="820" y="2" width="48" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="844" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W14</text>
+      <rect x="876" y="2" width="48" height="28" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="900" y="20" text-anchor="middle" class="f-mono" font-size="11" fill="#334155">W15</text>
+      <rect x="932" y="2" width="66" height="28" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="3 2"/><text x="965" y="20" text-anchor="middle" class="f-mono" font-size="10" fill="#64748B">W16 UAS</text>
+    </g>
+
+    <!-- Week Filter Chips -->
+    <g transform="translate(48, 240)">
+      <rect x="0" y="0" width="114" height="36" rx="18" fill="#2563EB"/><text x="57" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Semua Week</text>
+      <rect x="124" y="0" width="96" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/><text x="172" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#475569">Ada Teori</text>
+      <rect x="230" y="0" width="122" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/><text x="291" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#475569">Ada Praktikum</text>
+      <rect x="362" y="0" width="84" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/><text x="404" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#475569">Selesai</text>
+      <rect x="456" y="0" width="118" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/><text x="515" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#475569">Belum Dibaca</text>
+    </g>
+
+    <!-- WEEK CARD 1: COMPLETE WEEK (TEORI + PRAKTIKUM SUB-SESI + KUIS WEEK) -->
+    <g transform="translate(48, 298)">
+      <rect width="1344" height="218" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="24" y="20" width="78" height="28" rx="14" fill="#EFF6FF"/><text x="63" y="38" text-anchor="middle" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">WEEK 03</text>
+      <text x="116" y="39" class="f-disp" font-size="18" font-weight="700" fill="#0F172A">Subquery, CTE, Window Function &amp; View</text>
+      <rect x="1174" y="18" width="146" height="34" rx="10" fill="#111827"/><text x="1247" y="40" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Kuis Week 03</text>
+
+      <!-- Split Teori vs Praktikum Panels inside Week Card -->
+      <rect x="24" y="66" width="636" height="130" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="40" y="82" width="64" height="22" rx="11" fill="#EFF6FF"/><text x="72" y="97" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">TEORI</text>
+      <rect x="114" y="82" width="212" height="22" rx="11" fill="#F0FDF4"/><text x="220" y="97" text-anchor="middle" class="f-body" font-size="10" font-weight="700" fill="#15803D">Termasuk Pengerjaan Soal &amp; Pembahasan</text>
+      <text x="40" y="126" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">Query Analitik &amp; CTE PostgreSQL 18</text>
+      <text x="40" y="148" class="f-body" font-size="12" fill="#475569">3 berkas sumber asli (PDF/PPTX) tersedia untuk direct download.</text>
+      <rect x="40" y="158" width="132" height="28" rx="8" fill="#2563EB"/><text x="106" y="176" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Baca Modul Teori</text>
+
+      <rect x="684" y="66" width="636" height="130" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <rect x="700" y="82" width="88" height="22" rx="11" fill="#E0F2FE"/><text x="744" y="97" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#0369A1">PRAKTIKUM</text>
+      <rect x="798" y="82" width="64" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1"/><text x="830" y="97" text-anchor="middle" class="f-mono" font-size="10" fill="#334155">Sesi 2</text>
+      <rect x="870" y="82" width="64" height="22" rx="11" fill="#FFFFFF" stroke="#CBD5E1"/><text x="902" y="97" text-anchor="middle" class="f-mono" font-size="10" fill="#334155">Sesi 3</text>
+      <text x="700" y="126" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">Arahan Lab CTE, Window &amp; Checklist Kerja</text>
+      <text x="700" y="148" class="f-body" font-size="12" fill="#475569">4 berkas panduan praktikum + checklist tersimpan di localStorage.</text>
+      <rect x="700" y="158" width="154" height="28" rx="8" fill="#0F172A"/><text x="777" y="176" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Arahan Praktikum</text>
+    </g>
+
+    <!-- WEEK CARD 2: PARTIAL WEEK (e.g. JARKOM W1 Teori Only, Praktikum Empty State) -->
+    <g transform="translate(48, 536)">
+      <rect width="1344" height="196" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="24" y="20" width="78" height="28" rx="14" fill="#EFF6FF"/><text x="63" y="38" text-anchor="middle" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">WEEK 07</text>
+      <text x="116" y="39" class="f-disp" font-size="18" font-weight="700" fill="#0F172A">Contoh Minggu Parsial (Hanya Teori Tersedia)</text>
+      <rect x="1174" y="18" width="146" height="34" rx="10" fill="#111827"/><text x="1247" y="40" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Kuis Week 07</text>
+
+      <rect x="24" y="64" width="636" height="112" rx="14" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="40" y="92" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">Teori Tersedia (Lengkap + Pembahasan Soal)</text>
+      <text x="40" y="114" class="f-body" font-size="12" fill="#475569">Langsung terbuka dengan blok kode/rumus &amp; direct download.</text>
+      <rect x="40" y="132" width="132" height="30" rx="8" fill="#2563EB"/><text x="106" y="151" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Baca Modul Teori</text>
+
+      <rect x="684" y="64" width="636" height="112" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-dasharray="6 4"/>
+      <text x="704" y="96" class="f-disp" font-size="14" font-weight="700" fill="#475569">Praktikum belum tersedia untuk minggu ini</text>
+      <text x="704" y="118" class="f-body" font-size="12" fill="#64748B">Tidak ada berkas praktikum pada folder lokal minggu ini. Lanjutkan membaca Teori atau kerjakan kuis.</text>
+      <text x="704" y="152" class="f-mono" font-size="11" fill="#1D4ED8">[EMPTY STATE JUJUR - R-27 &amp; R-38]</text>
+    </g>
+
+    <!-- WEEK CARD 3: HONEST EMPTY STATE FOR WEEK 8 (UTS) / WEEK 16 (UAS) -->
+    <g transform="translate(48, 752)">
+      <rect width="1344" height="202" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-dasharray="8 6"/>
+      <rect x="24" y="22" width="114" height="28" rx="14" fill="#FFFBEB"/><text x="81" y="40" text-anchor="middle" class="f-mono" font-size="12" font-weight="700" fill="#B45309">WEEK 08 / UTS</text>
+      <text x="24" y="84" class="f-disp" font-size="18" font-weight="700" fill="#0F172A">Belum Ada Modul Materi di Week 08 (Pekan Ujian Tengah Semester)</text>
+      <text x="24" y="110" class="f-body" font-size="14" fill="#475569">Folder lokal Week 08 tidak berisi berkas kuliah. Gunakan pekan ini untuk mengulang Week 01-07 atau mencoba Kuis Gabungan.</text>
+      <rect x="24" y="136" width="236" height="42" rx="10" fill="#111827"/><text x="142" y="162" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Latihan Kuis Persiapan UTS</text>
+      <rect x="276" y="136" width="186" height="42" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="369" y="162" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#0F172A">Lompat ke Week 09</text>
+    </g>
+  </g>
+
+  <!-- ==================== MOBILE REFLOW (390px) ==================== -->
+  <g transform="translate(1500, 76)">
+    <rect width="390" height="1652" rx="28" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="390" height="56" rx="28" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="20" y="34" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">&lt; Katalog / SBD</text>
+    <rect x="310" y="6" width="64" height="44" rx="10" fill="#111827"/>
+    <text x="342" y="32" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Menu</text>
+
+    <g transform="translate(16, 76)">
+      <rect x="0" y="0" width="84" height="24" rx="12" fill="#EFF6FF"/><text x="42" y="16" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">4142103</text>
+      <text x="0" y="54" class="f-disp" font-size="22" font-weight="800" fill="#0F172A">Sistem Basis Data</text>
+      <text x="0" y="78" class="f-body" font-size="13" fill="#475569">14/16 Week aktif | Progres: 28%</text>
+      <rect x="0" y="96" width="358" height="46" rx="12" fill="#111827"/>
+      <text x="179" y="124" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Kuis Mata Kuliah Ini</text>
+
+      <!-- Horizontal Scrollable Week Picker -->
+      <text x="0" y="172" class="f-mono" font-size="11" font-weight="700" fill="#475569">LOMPAT WEEK (SWIPE):</text>
+      <rect x="0" y="184" width="52" height="44" rx="10" fill="#15803D"/><text x="26" y="211" text-anchor="middle" class="f-mono" font-size="12" font-weight="700" fill="#FFFFFF">W1</text>
+      <rect x="60" y="184" width="52" height="44" rx="10" fill="#15803D"/><text x="86" y="211" text-anchor="middle" class="f-mono" font-size="12" font-weight="700" fill="#FFFFFF">W2</text>
+      <rect x="120" y="184" width="52" height="44" rx="10" fill="#2563EB"/><text x="146" y="211" text-anchor="middle" class="f-mono" font-size="12" font-weight="700" fill="#FFFFFF">W3</text>
+      <rect x="180" y="184" width="52" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/><text x="206" y="211" text-anchor="middle" class="f-mono" font-size="12" fill="#334155">W4</text>
+      <rect x="240" y="184" width="52" height="44" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/><text x="266" y="211" text-anchor="middle" class="f-mono" font-size="12" fill="#334155">W5</text>
+      <rect x="300" y="184" width="58" height="44" rx="10" fill="#F1F5F9" stroke="#CBD5E1"/><text x="329" y="211" text-anchor="middle" class="f-mono" font-size="11" fill="#64748B">W8</text>
+
+      <!-- Stacked Mobile Week Card -->
+      <rect x="0" y="250" width="358" height="332" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="16" y="266" width="76" height="24" rx="12" fill="#EFF6FF"/><text x="54" y="282" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">WEEK 03</text>
+      <text x="16" y="314" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Subquery, CTE &amp; Window</text>
+
+      <rect x="16" y="330" width="326" height="86" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="28" y="354" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">TEORI + SOAL &amp; PEMBAHASAN</text>
+      <rect x="28" y="366" width="302" height="38" rx="8" fill="#2563EB"/><text x="179" y="390" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Baca Modul Teori</text>
+
+      <rect x="16" y="426" width="326" height="86" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="28" y="450" class="f-mono" font-size="10" font-weight="700" fill="#0369A1">PRAKTIKUM (SESI 2 &amp; SESI 3)</text>
+      <rect x="28" y="462" width="302" height="38" rx="8" fill="#0F172A"/><text x="179" y="486" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Buka Arahan Praktikum</text>
+
+      <rect x="16" y="524" width="326" height="44" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="179" y="551" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#0F172A">Kuis Week 03</text>
+
+      <!-- Mobile Week 8 Empty State -->
+      <rect x="0" y="604" width="358" height="174" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-dasharray="6 4"/>
+      <rect x="16" y="620" width="108" height="24" rx="12" fill="#FFFBEB"/><text x="70" y="636" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#B45309">WEEK 08 / UTS</text>
+      <text x="16" y="668" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">Belum ada modul di Week 08</text>
+      <text x="16" y="692" class="f-body" font-size="12" fill="#475569">Pekan UTS. Latihan lewat kuis Week 1-7.</text>
+      <rect x="16" y="716" width="326" height="44" rx="10" fill="#111827"/><text x="179" y="743" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Latihan Kuis Persiapan UTS</text>
+    </g>
+  </g>
+</svg>

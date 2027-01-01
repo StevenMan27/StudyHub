@@ -1,0 +1,415 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 760" width="1160" height="760" role="img" aria-labelledby="title desc">
+  <title id="title">Preview Detail Toggle Tema 3 Keadaan (Siang, Senja, Malam)</title>
+  <desc id="desc">Mockup SVG berdetail tinggi yang meniru gradasi track, bevel kaca cekung, rim cahaya, sinar matahari, refleksi ombak cakrawala senja, bulan sabit dengan bintang 4-sudut, dan animasi transisi otomatis.</desc>
+  <defs>
+    <!-- Track Gradients (exact mood palette from video) -->
+    <linearGradient id="trk-day" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECEEF8"/>
+      <stop offset="48%" stop-color="#E2DEFD"/>
+      <stop offset="100%" stop-color="#C8BCFB"/>
+    </linearGradient>
+    <linearGradient id="trk-sunset" x1="0" y1="0.2" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#534974"/>
+      <stop offset="34%" stop-color="#875C7D"/>
+      <stop offset="68%" stop-color="#CD7D6D"/>
+      <stop offset="100%" stop-color="#EEAA7A"/>
+    </linearGradient>
+    <linearGradient id="trk-night" x1="0" y1="0.1" x2="1" y2="0.9">
+      <stop offset="0%" stop-color="#282834"/>
+      <stop offset="52%" stop-color="#3B3357"/>
+      <stop offset="100%" stop-color="#694EA2"/>
+    </linearGradient>
+
+    <!-- Delicate 1.5px Track Rim Gradients -->
+    <linearGradient id="rim-day" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C8CEE8"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A59BE8"/>
+    </linearGradient>
+    <linearGradient id="rim-sunset" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#A79EC7"/>
+      <stop offset="48%" stop-color="#E2B2A2"/>
+      <stop offset="100%" stop-color="#FDE3C8"/>
+    </linearGradient>
+    <linearGradient id="rim-night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5E5D75"/>
+      <stop offset="50%" stop-color="#4A4266"/>
+      <stop offset="100%" stop-color="#9A82CC"/>
+    </linearGradient>
+
+    <!-- Channel Inner Vignette for recessed depth -->
+    <linearGradient id="inner-shade-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.16"/>
+      <stop offset="35%" stop-color="#0F172A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <!-- Knob Fills -->
+    <radialGradient id="knob-day" cx="35%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#F8FAFF"/>
+      <stop offset="100%" stop-color="#E9ECF6"/>
+    </radialGradient>
+    <radialGradient id="knob-sunset" cx="50%" cy="62%" r="70%">
+      <stop offset="0%" stop-color="#6B3734"/>
+      <stop offset="46%" stop-color="#352030"/>
+      <stop offset="100%" stop-color="#191627"/>
+    </radialGradient>
+    <radialGradient id="knob-night" cx="36%" cy="28%" r="76%">
+      <stop offset="0%" stop-color="#221E33"/>
+      <stop offset="55%" stop-color="#14131E"/>
+      <stop offset="100%" stop-color="#0D0C14"/>
+    </radialGradient>
+
+    <!-- Knob Rims -->
+    <linearGradient id="knob-rim-sunset" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE3C8" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#E2A485" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FDBA74" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="knob-rim-night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A5B4FC" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <!-- Sun, Sunset & Moon Cores & Glows -->
+    <radialGradient id="sun-core" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="58%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#EA8A1A"/>
+    </radialGradient>
+    <radialGradient id="sun-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE047" stop-opacity="0.62"/>
+      <stop offset="48%" stop-color="#F59E0B" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunset-dome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF3CE"/>
+      <stop offset="48%" stop-color="#FDBA74"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <radialGradient id="sunset-halo" cx="50%" cy="62%" r="50%">
+      <stop offset="0%" stop-color="#FDBA74" stop-opacity="0.78"/>
+      <stop offset="42%" stop-color="#EA580C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunset-water-glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#FDBA74" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#EA580C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E0E7FF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="knob-drop-day" x="-35%" y="-35%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#64748B" flood-opacity="0.24"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <filter id="knob-drop-dark" x="-35%" y="-35%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#090714" flood-opacity="0.58"/>
+    </filter>
+    <filter id="track-shadow" x="-12%" y="-25%" width="124%" height="165%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#1E1B4B" flood-opacity="0.20"/>
+    </filter>
+    <filter id="card-shadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+
+    <style>
+      /* Live looping 3-mood transition (9s cycle: Siang -> Senja -> Malam -> Senja -> Siang) */
+      @keyframes live-knob-x {
+        0%, 24% { transform: translateX(0px); }
+        32%, 52% { transform: translateX(108px); }
+        60%, 82% { transform: translateX(216px); }
+        90%, 100% { transform: translateX(0px); }
+      }
+      @keyframes live-day-op {
+        0%, 24% { opacity: 1; }
+        32%, 86% { opacity: 0; }
+        93%, 100% { opacity: 1; }
+      }
+      @keyframes live-sunset-op {
+        0%, 24% { opacity: 0; }
+        32%, 52% { opacity: 1; }
+        60%, 100% { opacity: 0; }
+      }
+      @keyframes live-night-op {
+        0%, 52% { opacity: 0; }
+        60%, 82% { opacity: 1; }
+        90%, 100% { opacity: 0; }
+      }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.38; transform: scale(0.92); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @keyframes ray-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes ripple-breathe {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 0.92; }
+      }
+
+      .live-knob { animation: live-knob-x 9s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .live-day { animation: live-day-op 9s ease-in-out infinite; }
+      .live-sunset { animation: live-sunset-op 9s ease-in-out infinite; }
+      .live-night { animation: live-night-op 9s ease-in-out infinite; }
+
+      .sun-rays-slow { transform-origin: 0 0; animation: ray-spin 22s linear infinite; }
+      .star-twinkle-1 { transform-box: fill-box; transform-origin: center; animation: twinkle 2.3s ease-in-out infinite; }
+      .star-twinkle-2 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.1s ease-in-out 0.9s infinite; }
+      .ripple-pulse { animation: ripple-breathe 2.6s ease-in-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .live-knob, .live-day, .live-sunset, .live-night,
+        .sun-rays-slow, .star-twinkle-1, .star-twinkle-2, .ripple-pulse {
+          animation: none;
+        }
+        .live-sunset, .live-night { opacity: 0; }
+      }
+    </style>
+
+    <!-- Reusable Inactive Monoline Icons -->
+    <g id="icon-sun-inactive" fill="none" stroke-width="1.8" stroke-linecap="round">
+      <circle r="5.2"/>
+      <line y1="-10.8" y2="-8.2"/>
+      <line y1="8.2" y2="10.8"/>
+      <line x1="-10.8" x2="-8.2"/>
+      <line x1="8.2" x2="10.8"/>
+      <line x1="-7.7" y1="-7.7" x2="-5.8" y2="-5.8"/>
+      <line x1="5.8" y1="5.8" x2="7.7" y2="7.7"/>
+      <line x1="7.7" y1="-7.7" x2="5.8" y2="-5.8"/>
+      <line x1="-5.8" y1="5.8" x2="-7.7" y2="7.7"/>
+    </g>
+
+    <g id="icon-sunset-inactive" fill="none" stroke-width="1.8" stroke-linecap="round">
+      <path d="M-11.5 2.5h23"/>
+      <path d="M-7.5 6.3h15" stroke-opacity="0.65"/>
+      <path d="M-3.5 9.8h7" stroke-opacity="0.4"/>
+      <path d="M-6.6 2.5a6.6 6.6 0 0 1 13.2 0"/>
+      <line y1="-10.5" y2="-7.6"/>
+      <line x1="-9.8" y1="-4.5" x2="-7.3" y2="-2.8"/>
+      <line x1="9.8" y1="-4.5" x2="7.3" y2="-2.8"/>
+      <line x1="-6.8" y1="-8.5" x2="-5.1" y2="-6.5"/>
+      <line x1="6.8" y1="-8.5" x2="5.1" y2="-6.5"/>
+    </g>
+
+    <g id="icon-moon-inactive" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M2.2 -9.4a9.2 9.2 0 1 0 7.6 14.3A7.2 7.2 0 0 1 2.2 -9.4Z"/>
+    </g>
+
+    <!-- Reusable 4-point Sparkle Star -->
+    <path id="sparkle-star" d="M0 -6.5 C0.6 -1.8 1.8 -0.6 6.5 0 C1.8 0.6 0.6 1.8 0 6.5 C-0.6 1.8 -1.8 0.6 -6.5 0 C-1.8 -0.6 -0.6 -1.8 0 -6.5 Z"/>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1160" height="760" fill="#F8FAFC"/>
+  <text x="40" y="44" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="22" font-weight="800" fill="#0F172A">Preview Detail Toggle Tema 3 Keadaan (Sesuai Video)</text>
+  <text x="40" y="66" font-family="DM Sans, system-ui, sans-serif" font-size="13.5" fill="#475569">Channel kaca cekung, rim cahaya 1.5px, sinar matahari halus, pantulan air cakrawala senja, bulan sabit &amp; bintang 4-sudut berkelip.</text>
+
+  <!-- ==================== HERO LIVE ANIMATED DEMO ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="40" y="88" width="1080" height="218" rx="28" fill="#181823"/>
+  </g>
+  <!-- Background crossfade synced to live toggle -->
+  <rect class="live-day" x="40" y="88" width="1080" height="218" rx="28" fill="#F6F7FB"/>
+  <rect class="live-sunset" x="40" y="88" width="1080" height="218" rx="28" fill="#2A2438"/>
+  <rect class="live-night" x="40" y="88" width="1080" height="218" rx="28" fill="#17171F"/>
+
+  <!-- Subtle Demo Labels -->
+  <g font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">
+    <text class="live-day" x="72" y="122" fill="#2563EB">LIVE DEMO · SIANG (GLACIER LIGHT)</text>
+    <text class="live-sunset" x="72" y="122" fill="#FDBA74">LIVE DEMO · SENJA (AMBER SUNLIGHT)</text>
+    <text class="live-night" x="72" y="122" fill="#C4B5FD">LIVE DEMO · MALAM (MIDNIGHT AZURE)</text>
+  </g>
+  <g font-family="DM Sans, sans-serif" font-size="12">
+    <text class="live-day" x="1088" y="122" text-anchor="end" fill="#475569">Transisi otomatis 9 detik</text>
+    <text class="live-sunset" x="1088" y="122" text-anchor="end" fill="#E2E8F0">Transisi otomatis 9 detik</text>
+    <text class="live-night" x="1088" y="122" text-anchor="end" fill="#94A3B8">Transisi otomatis 9 detik</text>
+  </g>
+
+  <!-- Large Live Toggle Track (348 x 118, pill rx=59) -->
+  <g transform="translate(406, 138)">
+    <!-- Track backgrounds crossfading -->
+    <g filter="url(#track-shadow)">
+      <rect class="live-day" width="348" height="118" rx="59" fill="url(#trk-day)" stroke="url(#rim-day)" stroke-width="1.8"/>
+      <rect class="live-sunset" width="348" height="118" rx="59" fill="url(#trk-sunset)" stroke="url(#rim-sunset)" stroke-width="1.8"/>
+      <rect class="live-night" width="348" height="118" rx="59" fill="url(#trk-night)" stroke="url(#rim-night)" stroke-width="1.8"/>
+    </g>
+    <!-- Soft inner recessed shade -->
+    <rect width="348" height="118" rx="59" fill="url(#inner-shade-top)" pointer-events="none"/>
+
+    <!-- Inactive Icon Slots -->
+    <g class="live-day">
+      <use href="#icon-sunset-inactive" transform="translate(174, 59)" stroke="#636685" stroke-opacity="0.72"/>
+      <use href="#icon-moon-inactive" transform="translate(282, 59)" stroke="#636685" stroke-opacity="0.72"/>
+    </g>
+    <g class="live-sunset">
+      <use href="#icon-sun-inactive" transform="translate(66, 59)" stroke="#FDF0D8" stroke-opacity="0.88"/>
+      <use href="#icon-moon-inactive" transform="translate(282, 59)" stroke="#FFF5E6" stroke-opacity="0.88"/>
+    </g>
+    <g class="live-night">
+      <use href="#icon-sun-inactive" transform="translate(66, 59)" stroke="#C4C7DA" stroke-opacity="0.68"/>
+      <use href="#icon-sunset-inactive" transform="translate(174, 59)" stroke="#C4C7DA" stroke-opacity="0.68"/>
+    </g>
+
+    <!-- Moving Celestial Knob (starts left at x=66, y=59, moves +108/+216) -->
+    <g class="live-knob">
+      <!-- Day Knob -->
+      <g class="live-day" transform="translate(66, 59)">
+        <g filter="url(#knob-drop-day)">
+          <circle r="49" fill="url(#knob-day)"/>
+        </g>
+        <circle r="38" fill="url(#sun-halo)"/>
+        <g class="sun-rays-slow" stroke="#E89423" stroke-width="3.6" stroke-linecap="round">
+          <line y1="-30" y2="-23.5"/>
+          <line y1="23.5" y2="30"/>
+          <line x1="-30" x2="-23.5"/>
+          <line x1="23.5" x2="30"/>
+          <line x1="-21.2" y1="-21.2" x2="-16.6" y2="-16.6"/>
+          <line x1="16.6" y1="16.6" x2="21.2" y2="21.2"/>
+          <line x1="21.2" y1="-21.2" x2="16.6" y2="-16.6"/>
+          <line x1="-16.6" y1="16.6" x2="-21.2" y2="21.2"/>
+        </g>
+        <circle r="16.5" fill="url(#sun-core)"/>
+      </g>
+
+      <!-- Sunset Knob -->
+      <g class="live-sunset" transform="translate(66, 59)">
+        <g filter="url(#knob-drop-dark)">
+          <circle r="49" fill="url(#knob-sunset)" stroke="url(#knob-rim-sunset)" stroke-width="1.5"/>
+        </g>
+        <circle cy="8" r="38" fill="url(#sunset-halo)"/>
+        <!-- Rising/setting half sun -->
+        <path d="M-21 4a21 21 0 0 1 42 0Z" fill="url(#sunset-dome)"/>
+        <!-- Water glow -->
+        <ellipse cy="16" rx="26" ry="12" fill="url(#sunset-water-glow)"/>
+        <!-- Bright Horizon Bar + Water Reflections -->
+        <line x1="-31" y1="5.5" x2="31" y2="5.5" stroke="#FFEDD5" stroke-width="2.8" stroke-linecap="round"/>
+        <line class="ripple-pulse" x1="-22" y1="12.5" x2="22" y2="12.5" stroke="#FDBA74" stroke-opacity="0.82" stroke-width="2.2" stroke-linecap="round"/>
+        <line class="ripple-pulse" x1="-13" y1="19" x2="13" y2="19" stroke="#FB923C" stroke-opacity="0.58" stroke-width="2" stroke-linecap="round"/>
+        <line x1="-6" y1="25" x2="6" y2="25" stroke="#EA580C" stroke-opacity="0.4" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+
+      <!-- Night Knob -->
+      <g class="live-night" transform="translate(66, 59)">
+        <g filter="url(#knob-drop-dark)">
+          <circle r="49" fill="url(#knob-night)" stroke="url(#knob-rim-night)" stroke-width="1.5"/>
+        </g>
+        <circle r="34" fill="url(#moon-halo)"/>
+        <!-- Crisp White Tilted Crescent -->
+        <path d="M-2 -20 A21 21 0 1 0 16 14 A15.6 15.6 0 0 1 -2 -20 Z" transform="translate(1,1)" fill="#F8FAFC"/>
+        <!-- 4-point sparkle star + 2 pinpoint stars -->
+        <use href="#sparkle-star" transform="translate(18, -14) scale(1.05)" fill="#F8FAFC" class="star-twinkle-1"/>
+        <circle cx="24" cy="-3" r="1.8" fill="#E2E8F0" class="star-twinkle-2"/>
+        <circle cx="5" cy="1" r="1.4" fill="#CBD5E1" class="star-twinkle-2"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ==================== STATIC CLOSE-UP OF ALL 3 STATES ==================== -->
+  <!-- Card 1: Day -->
+  <g filter="url(#card-shadow)">
+    <rect x="40" y="330" width="344" height="222" rx="24" fill="#F8FAFC" stroke="#CBD5E1"/>
+  </g>
+  <text x="64" y="362" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#2563EB">STATE 1 · SIANG</text>
+  <g transform="translate(76, 384) scale(0.78)">
+    <g filter="url(#track-shadow)">
+      <rect width="348" height="118" rx="59" fill="url(#trk-day)" stroke="url(#rim-day)" stroke-width="1.8"/>
+    </g>
+    <rect width="348" height="118" rx="59" fill="url(#inner-shade-top)"/>
+    <use href="#icon-sunset-inactive" transform="translate(174, 59)" stroke="#636685" stroke-opacity="0.72"/>
+    <use href="#icon-moon-inactive" transform="translate(282, 59)" stroke="#636685" stroke-opacity="0.72"/>
+    <g transform="translate(66, 59)">
+      <g filter="url(#knob-drop-day)"><circle r="49" fill="url(#knob-day)"/></g>
+      <circle r="38" fill="url(#sun-halo)"/>
+      <g stroke="#E89423" stroke-width="3.6" stroke-linecap="round">
+        <line y1="-30" y2="-23.5"/><line y1="23.5" y2="30"/><line x1="-30" x2="-23.5"/><line x1="23.5" x2="30"/>
+        <line x1="-21.2" y1="-21.2" x2="-16.6" y2="-16.6"/><line x1="16.6" y1="16.6" x2="21.2" y2="21.2"/>
+        <line x1="21.2" y1="-21.2" x2="16.6" y2="-16.6"/><line x1="-16.6" y1="16.6" x2="-21.2" y2="21.2"/>
+      </g>
+      <circle r="16.5" fill="url(#sun-core)"/>
+    </g>
+  </g>
+  <text x="212" y="504" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="600" fill="#475569">Track lavender-es · Knob putih · 8 sinar hangat</text>
+  <text x="212" y="524" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#64748B">Glacier Light / tema terang terakhir</text>
+
+  <!-- Card 2: Sunset -->
+  <g filter="url(#card-shadow)">
+    <rect x="408" y="330" width="344" height="222" rx="24" fill="#2A2438" stroke="#4D4261"/>
+  </g>
+  <text x="432" y="362" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#FDBA74">STATE 2 · SENJA</text>
+  <g transform="translate(444, 384) scale(0.78)">
+    <g filter="url(#track-shadow)">
+      <rect width="348" height="118" rx="59" fill="url(#trk-sunset)" stroke="url(#rim-sunset)" stroke-width="1.8"/>
+    </g>
+    <rect width="348" height="118" rx="59" fill="url(#inner-shade-top)"/>
+    <use href="#icon-sun-inactive" transform="translate(66, 59)" stroke="#FDF0D8" stroke-opacity="0.88"/>
+    <use href="#icon-moon-inactive" transform="translate(282, 59)" stroke="#FFF5E6" stroke-opacity="0.88"/>
+    <g transform="translate(174, 59)">
+      <g filter="url(#knob-drop-dark)"><circle r="49" fill="url(#knob-sunset)" stroke="url(#knob-rim-sunset)" stroke-width="1.5"/></g>
+      <circle cy="8" r="38" fill="url(#sunset-halo)"/>
+      <path d="M-21 4a21 21 0 0 1 42 0Z" fill="url(#sunset-dome)"/>
+      <ellipse cy="16" rx="26" ry="12" fill="url(#sunset-water-glow)"/>
+      <line x1="-31" y1="5.5" x2="31" y2="5.5" stroke="#FFEDD5" stroke-width="2.8" stroke-linecap="round"/>
+      <line x1="-22" y1="12.5" x2="22" y2="12.5" stroke="#FDBA74" stroke-opacity="0.82" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="-13" y1="19" x2="13" y2="19" stroke="#FB923C" stroke-opacity="0.58" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-6" y1="25" x2="6" y2="25" stroke="#EA580C" stroke-opacity="0.4" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="580" y="504" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="600" fill="#FDE68A">Gradasi ungu-koral · Cakrawala + 3 pantulan air</text>
+  <text x="580" y="524" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#CBD5E1">Amber Sunlight (hangat sore)</text>
+
+  <!-- Card 3: Night -->
+  <g filter="url(#card-shadow)">
+    <rect x="776" y="330" width="344" height="222" rx="24" fill="#14141D" stroke="#2D2B3E"/>
+  </g>
+  <text x="800" y="362" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#C4B5FD">STATE 3 · MALAM</text>
+  <g transform="translate(812, 384) scale(0.78)">
+    <g filter="url(#track-shadow)">
+      <rect width="348" height="118" rx="59" fill="url(#trk-night)" stroke="url(#rim-night)" stroke-width="1.8"/>
+    </g>
+    <rect width="348" height="118" rx="59" fill="url(#inner-shade-top)"/>
+    <use href="#icon-sun-inactive" transform="translate(66, 59)" stroke="#C4C7DA" stroke-opacity="0.68"/>
+    <use href="#icon-sunset-inactive" transform="translate(174, 59)" stroke="#C4C7DA" stroke-opacity="0.68"/>
+    <g transform="translate(282, 59)">
+      <g filter="url(#knob-drop-dark)"><circle r="49" fill="url(#knob-night)" stroke="url(#knob-rim-night)" stroke-width="1.5"/></g>
+      <circle r="34" fill="url(#moon-halo)"/>
+      <path d="M-2 -20 A21 21 0 1 0 16 14 A15.6 15.6 0 0 1 -2 -20 Z" transform="translate(1,1)" fill="#F8FAFC"/>
+      <use href="#sparkle-star" transform="translate(18, -14) scale(1.05)" fill="#F8FAFC"/>
+      <circle cx="24" cy="-3" r="1.8" fill="#E2E8F0"/>
+      <circle cx="5" cy="1" r="1.4" fill="#CBD5E1"/>
+    </g>
+  </g>
+  <text x="948" y="504" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="11.5" font-weight="600" fill="#E2E8F0">Indigo malam · Bulan miring + bintang 4-sudut</text>
+  <text x="948" y="524" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="#94A3B8">Midnight Azure / tema gelap terakhir</text>
+
+  <!-- ==================== IN-CONTEXT MODAL HEADER PREVIEW ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="40" y="576" width="1080" height="154" rx="24" fill="#FFFFFF" stroke="#E2E8F0"/>
+  </g>
+  <text x="68" y="610" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="15" font-weight="800" fill="#0F172A">Integrasi Nyata di Header Kolom Tema (Modal Centered 2 Kolom)</text>
+  <text x="68" y="630" font-family="DM Sans, sans-serif" font-size="12.5" fill="#64748B">Ukuran compact 144px x 48px di kanan judul &quot;Tema Warna (15 Tema)&quot;. Mendukung klik, ArrowLeft/Right, Home, dan End.</text>
+
+  <rect x="68" y="646" width="490" height="62" rx="16" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="92" y="683" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Tema Warna (15 Tema)</text>
+  <!-- Placed mini toggle (sunset active sample) -->
+  <g transform="translate(394, 653) scale(0.41)">
+    <rect width="348" height="118" rx="59" fill="url(#trk-sunset)" stroke="url(#rim-sunset)" stroke-width="2.4"/>
+    <use href="#icon-sun-inactive" transform="translate(66, 59)" stroke="#FDF0D8" stroke-opacity="0.9"/>
+    <use href="#icon-moon-inactive" transform="translate(282, 59)" stroke="#FFF5E6" stroke-opacity="0.9"/>
+    <g transform="translate(174, 59)">
+      <circle r="49" fill="url(#knob-sunset)" stroke="url(#knob-rim-sunset)" stroke-width="2.4"/>
+      <path d="M-21 4a21 21 0 0 1 42 0Z" fill="url(#sunset-dome)"/>
+      <line x1="-31" y1="5.5" x2="31" y2="5.5" stroke="#FFEDD5" stroke-width="3.2" stroke-linecap="round"/>
+      <line x1="-22" y1="12.5" x2="22" y2="12.5" stroke="#FDBA74" stroke-opacity="0.82" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="-13" y1="19" x2="13" y2="19" stroke="#FB923C" stroke-opacity="0.58" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <rect x="582" y="646" width="510" height="62" rx="16" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="606" y="672" font-family="DM Sans, sans-serif" font-size="12" font-weight="700" fill="#1E3A8A">Interaksi Web Asli (React + Motion):</text>
+  <text x="606" y="692" font-family="DM Sans, sans-serif" font-size="11.5" fill="#1E40AF">Knob spring slide, glow &amp; rim adaptif, klik/panah langsung mengubah data-theme &amp; Shiki.</text>
+</svg>

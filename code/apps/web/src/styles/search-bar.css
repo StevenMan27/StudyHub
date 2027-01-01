@@ -1,0 +1,154 @@
+/* Pure CSS :focus-within expandable search bar:
+   Clicking the search icon focuses the input, expanding smoothly to 100% width in 0.3s.
+   Clicking anywhere outside removes focus and collapses automatically without JS click-outside listeners. */
+
+.css-search-slot {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 44px;
+  flex: 1 1 44px;
+  max-width: 340px;
+}
+
+.css-search-slot--wide {
+  max-width: 560px;
+  width: 100%;
+  justify-content: center;
+}
+
+.css-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 44px;
+  max-width: 100%;
+  height: 44px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-control);
+  background: var(--bg-surface);
+  transition:
+    width 0.3s var(--ease-out),
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.css-search--expanded-default {
+  width: 100%;
+}
+
+.css-search:focus-within {
+  width: 100%;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--glass-ring);
+}
+
+.css-search__trigger {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.css-search:focus-within .css-search__trigger {
+  color: var(--accent);
+}
+
+.css-search__input {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  padding-inline-start: 42px;
+  padding-inline-end: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  opacity: 0;
+  cursor: pointer;
+  transition:
+    opacity 0.2s ease,
+    padding-inline-end 0.3s var(--ease-out);
+}
+
+.css-search--expanded-default .css-search__input,
+.css-search:focus-within .css-search__input {
+  opacity: 1;
+  padding-inline-end: 16px;
+  cursor: text;
+}
+
+.css-search__input::placeholder {
+  color: var(--text-secondary);
+}
+
+.css-search__input:focus {
+  outline: none;
+}
+
+.css-search__results {
+  position: absolute;
+  top: calc(100% + 10px);
+  inset-inline-end: 0;
+  width: min(92vw, 440px);
+  max-height: 62vh;
+  overflow-y: auto;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-card);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-elevated);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-6px);
+  transition:
+    opacity 0.2s var(--ease-out),
+    transform 0.2s var(--ease-out),
+    visibility 0.2s;
+  z-index: 80;
+}
+
+.css-search-slot--wide .css-search__results {
+  inset-inline-start: 0;
+  inset-inline-end: 0;
+  width: 100%;
+}
+
+.css-search:focus-within .css-search__results {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+@media (max-width: 767px) {
+  .css-search-slot {
+    max-width: 100%;
+  }
+
+  .css-search__results {
+    position: fixed;
+    top: 76px;
+    inset-inline-start: 14px;
+    inset-inline-end: 14px;
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .css-search,
+  .css-search__input,
+  .css-search__results {
+    transition-duration: 0.01ms;
+  }
+}

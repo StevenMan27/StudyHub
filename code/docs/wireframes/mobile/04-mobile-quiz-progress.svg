@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 960" width="1320" height="960" role="img" aria-label="Wireframe Mobile 04: Arena Kuis 2-Input Keyboard-Safe, Review Akhir, dan Progres">
+  <title>Mobile 04 (390px): Arena Kuis Keyboard-Safe, Review Akhir, dan Progres</title>
+  <defs>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-body { font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1320" height="960" fill="#EDF2F7"/>
+  <rect x="0" y="0" width="1320" height="52" fill="#0F172A"/>
+  <text x="28" y="32" class="f-disp" font-size="15" font-weight="700" fill="#FFFFFF">MOBILE 04 / 04 (390px) : ARENA KUIS 2-INPUT KEYBOARD-SAFE, REVIEW AKHIR &amp; PROGRES/UNDUHAN</text>
+
+  <!-- SCREEN A: MOBILE QUIZ ARENA (KEYBOARD-SAFE) -->
+  <g transform="translate(36, 76)">
+    <text x="0" y="-8" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">A. ARENA KUIS MOBILE (2-INPUT ERROR + SAFE FOOTER)</text>
+    <rect width="390" height="844" rx="30" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="390" height="58" rx="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="34" class="f-disp" font-size="14" font-weight="800" fill="#0F172A">Kuis PBO W12 (4/10)</text>
+    <rect x="290" y="13" width="84" height="32" rx="16" fill="#EFF6FF"/><text x="332" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">SUSAH</text>
+
+    <g transform="translate(16, 70)">
+      <rect x="0" y="0" width="358" height="8" rx="4" fill="#E2E8F0"/><rect x="0" y="0" width="144" height="8" rx="4" fill="#2563EB"/>
+      <text x="0" y="26" class="f-mono" font-size="10" fill="#15803D">Auto-save localStorage + sessionStorage aktif</text>
+
+      <!-- Code Error Card -->
+      <rect x="0" y="38" width="358" height="492" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="16" y="54" width="212" height="24" rx="12" fill="#FEF2F2"/><text x="122" y="70" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#B91C1C">TEBAK CODE ERROR (2 INPUT)</text>
+      <rect x="16" y="90" width="326" height="140" rx="12" fill="#0F172A"/>
+      <text x="28" y="116" class="f-mono" font-size="10" fill="#CBD5E1">1 public List findByEmail(...) {</text>
+      <text x="28" y="138" class="f-mono" font-size="10" fill="#CBD5E1">2  sql = "...='" + email + "'";</text>
+      <text x="28" y="160" class="f-mono" font-size="10" fill="#CBD5E1">3  stmt = conn.createStatement();</text>
+      <text x="28" y="182" class="f-mono" font-size="10" fill="#CBD5E1">4  rs = stmt.executeQuery(sql);</text>
+      <text x="28" y="216" class="f-mono" font-size="10" fill="#64748B">&lt;- scroll horizontal kode terkendali -&gt;</text>
+
+      <!-- 2 Separate Inputs (>=46px height, scroll-margin-bottom for mobile keyboard) -->
+      <text x="16" y="256" class="f-body" font-size="12" font-weight="700" fill="#0F172A">Input 1: Baris ke-berapa error terjadi?</text>
+      <rect x="16" y="266" width="326" height="46" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+      <text x="30" y="294" class="f-mono" font-size="14" font-weight="700" fill="#0F172A">2</text>
+
+      <text x="16" y="338" class="f-body" font-size="12" font-weight="700" fill="#0F172A">Input 2: Apa yang salah? (strict anti-typo)</text>
+      <rect x="16" y="348" width="326" height="46" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+      <text x="30" y="376" class="f-mono" font-size="13" fill="#0F172A">SQL INJECTION</text>
+      <text x="16" y="416" class="f-mono" font-size="10" fill="#475569">Normalisasi: trim().toLowerCase() | 1 typo = SALAH</text>
+
+      <!-- Keyboard-safe scroll note -->
+      <rect x="16" y="438" width="326" height="74" rx="12" fill="#EFF6FF"/>
+      <text x="28" y="462" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">ERGONOMI KEYBOARD MOBILE (R-03):</text>
+      <text x="28" y="482" class="f-body" font-size="11" fill="#0F172A">Input otomatis scroll-into-view di atas keyboard</text>
+      <text x="28" y="498" class="f-body" font-size="11" fill="#0F172A">layar dengan padding bawah aman.</text>
+    </g>
+
+    <!-- Sticky Bottom Action Bar (Safe Area) -->
+    <rect x="0" y="758" width="390" height="86" rx="28" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="16" y="772" width="110" height="46" rx="12" fill="#FFFFFF" stroke="#64748B"/><text x="71" y="800" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">&lt; Kembali</text>
+    <rect x="136" y="772" width="116" height="46" rx="12" fill="#2563EB"/><text x="194" y="800" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Lanjut &gt;</text>
+    <rect x="262" y="772" width="112" height="46" rx="12" fill="#111827"/><text x="318" y="800" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Submit</text>
+  </g>
+
+  <!-- SCREEN B: MOBILE FULL REVIEW -->
+  <g transform="translate(465, 76)">
+    <text x="0" y="-8" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">B. EVALUASI &amp; PEMBAHASAN AKHIR (/quiz/review)</text>
+    <rect width="390" height="844" rx="30" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="390" height="58" rx="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="34" class="f-disp" font-size="14" font-weight="800" fill="#0F172A">Pembahasan Lengkap</text>
+    <rect x="296" y="13" width="78" height="32" rx="16" fill="#F0FDF4"/><text x="335" y="34" text-anchor="middle" class="f-mono" font-size="12" font-weight="800" fill="#15803D">80%</text>
+
+    <g transform="translate(16, 72)">
+      <!-- Filter Chips -->
+      <rect x="0" y="0" width="84" height="36" rx="18" fill="#2563EB"/><text x="42" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Semua</text>
+      <rect x="92" y="0" width="82" height="36" rx="18" fill="#FEF2F2" stroke="#B91C1C"/><text x="133" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#B91C1C">Salah (2)</text>
+      <rect x="182" y="0" width="88" height="36" rx="18" fill="#F0FDF4" stroke="#15803D"/><text x="226" y="23" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#15803D">Benar (8)</text>
+
+      <!-- Stacked Review Item -->
+      <rect x="0" y="52" width="358" height="632" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="16" y="68" width="128" height="24" rx="12" fill="#FEF2F2"/><text x="80" y="84" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#B91C1C">SOAL #04 : SALAH</text>
+      <rect x="16" y="102" width="326" height="86" rx="10" fill="#0F172A"/>
+      <text x="26" y="128" class="f-mono" font-size="10" fill="#FCA5A5">-2| ...WHERE email = '" + email + "'";</text>
+      <text x="26" y="158" class="f-mono" font-size="10" fill="#86EFAC">+2| ...WHERE email = ?";</text>
+
+      <rect x="16" y="202" width="326" height="92" rx="12" fill="#FEF2F2"/>
+      <text x="28" y="224" class="f-mono" font-size="10" font-weight="700" fill="#B91C1C">JAWABAN ASLI PENGGUNA:</text>
+      <text x="28" y="248" class="f-mono" font-size="12" fill="#0F172A">Baris: 2 [COCOK]</text>
+      <text x="28" y="272" class="f-mono" font-size="12" fill="#B91C1C">Alasan: sql injecton [TYPO]</text>
+
+      <rect x="16" y="306" width="326" height="86" rx="12" fill="#F0FDF4"/>
+      <text x="28" y="328" class="f-mono" font-size="10" font-weight="700" fill="#15803D">KUNCI JAWABAN BAKU:</text>
+      <text x="28" y="352" class="f-mono" font-size="12" fill="#0F172A">Baris: 2</text>
+      <text x="28" y="374" class="f-mono" font-size="12" fill="#15803D">Alasan: sql injection</text>
+
+      <rect x="16" y="406" width="326" height="114" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="28" y="428" class="f-body" font-size="12" font-weight="700" fill="#15803D">Mengapa Kunci Benar:</text>
+      <text x="28" y="448" class="f-body" font-size="11" fill="#334155">Concatenation langsung membuka celah SQL</text>
+      <text x="28" y="464" class="f-body" font-size="11" fill="#334155">Injection; PreparedStatement memisahkan</text>
+      <text x="28" y="480" class="f-body" font-size="11" fill="#334155">query dari data parameter.</text>
+
+      <rect x="16" y="532" width="326" height="130" rx="12" fill="#FEF2F2"/>
+      <text x="28" y="554" class="f-body" font-size="12" font-weight="700" fill="#B91C1C">Mengapa Jawaban Salah:</text>
+      <text x="28" y="574" class="f-body" font-size="11" fill="#0F172A">Ketikan "sql injecton" kurang huruf 'i'.</text>
+      <text x="28" y="592" class="f-body" font-size="11" fill="#0F172A">Validasi strict spelling tanpa toleransi</text>
+      <text x="28" y="610" class="f-body" font-size="11" fill="#0F172A">typo menilai ejaan meleset sebagai salah.</text>
+    </g>
+  </g>
+
+  <!-- SCREEN C: MOBILE PROGRESS & DOWNLOADS -->
+  <g transform="translate(894, 76)">
+    <text x="0" y="-8" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">C. PROGRES, BACKUP JSON &amp; PUSAT UNDUHAN</text>
+    <rect width="390" height="844" rx="30" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="0" width="390" height="58" rx="30" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="18" y="34" class="f-disp" font-size="14" font-weight="800" fill="#0F172A">Progres &amp; Unduhan</text>
+    <rect x="312" y="7" width="64" height="44" rx="12" fill="#111827"/><text x="344" y="33" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Menu</text>
+
+    <g transform="translate(16, 74)">
+      <!-- Backup Actions -->
+      <rect x="0" y="0" width="174" height="46" rx="12" fill="#111827"/><text x="87" y="28" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Export (.json)</text>
+      <rect x="184" y="0" width="174" height="46" rx="12" fill="#FFFFFF" stroke="#64748B"/><text x="271" y="28" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#0F172A">Import (.json)</text>
+
+      <!-- History Card Reflow (no horizontal cramped table) -->
+      <text x="0" y="76" class="f-disp" font-size="16" font-weight="800" fill="#0F172A">Riwayat Sesi Kuis</text>
+      <rect x="0" y="90" width="358" height="136" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="16" y="118" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">PBO Week 12 (Susah)</text>
+      <text x="16" y="142" class="f-disp" font-size="18" font-weight="800" fill="#15803D">80% (8/10 Benar)</text>
+      <rect x="16" y="164" width="326" height="44" rx="10" fill="#2563EB"/><text x="179" y="191" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Buka Pembahasan Lagi</text>
+
+      <!-- Mobile Downloads Section -->
+      <text x="0" y="264" class="f-disp" font-size="16" font-weight="800" fill="#0F172A">Pusat Unduhan Modul</text>
+      <rect x="0" y="278" width="358" height="44" rx="10" fill="#FFFFFF" stroke="#64748B"/><text x="14" y="305" class="f-body" font-size="12" fill="#64748B">Filter file (.pdf, .pka, .ipynb)...</text>
+
+      <rect x="0" y="336" width="358" height="128" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="16" y="362" class="f-mono" font-size="10" font-weight="700" fill="#B91C1C">PDF | SBD Week 09 | 2,14 MB</text>
+      <text x="16" y="388" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Teori_SBD_Week09_MVCC.pdf</text>
+      <rect x="16" y="404" width="326" height="44" rx="10" fill="#111827"/><text x="179" y="431" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Unduh Langsung</text>
+
+      <rect x="0" y="478" width="358" height="128" rx="16" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.3"/>
+      <text x="16" y="504" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">APK | PAP Week 2-4 | 61,81 MB</text>
+      <text x="16" y="530" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">generasi-sehat.apk (Google Drive)</text>
+      <rect x="16" y="546" width="326" height="44" rx="10" fill="#2563EB"/><text x="179" y="573" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Buka Link Google Drive</text>
+    </g>
+  </g>
+</svg>

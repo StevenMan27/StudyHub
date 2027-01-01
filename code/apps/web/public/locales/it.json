@@ -1,0 +1,133 @@
+{
+  "brand": {
+    "name": "StudyHub",
+    "short": "StudyHub",
+    "tagline": "Materiali e Quiz"
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "Corsi",
+    "coursesShort": "Corsi",
+    "quiz": "Quiz",
+    "downloads": "Download",
+    "progress": "Progressi",
+    "settings": "Impostazioni",
+    "settingsTitle": "Tema e Lingua",
+    "skipToContent": "Skip to main content",
+    "backToTop": "Back to top"
+  },
+  "search": {
+    "label": "Search courses, weeks, or topics",
+    "placeholder": "Search courses, weeks, or topics...",
+    "empty": "No matching results found for that query.",
+    "loading": "Loading search index...",
+    "hint": "Click outside to close automatically."
+  },
+  "settings": {
+    "subtitle": "One panel for 24 Liquid Glass color themes (10 Light, 4 Sunset, 10 Dark) and the Top 100 world languages.",
+    "themesHeading": "Color Themes (24 Themes)",
+    "lightMode": "Light (10)",
+    "darkMode": "Dark (10)",
+    "quickToggle": "Toggle Light / Sunset / Dark Mode",
+    "languageHeading": "Portal Language (Top 100)",
+    "languageSearchPlaceholder": "Search language name or ISO code...",
+    "noLanguageMatch": "Language not found.",
+    "sunsetMode": "Sunset (4)"
+  },
+  "hero": {
+    "titleLine": "Semester 3 Study & Quiz Portal",
+    "description": "Structured access to 8 Semester 3 courses (105 active weeks), clear separation between Theory and Practice guides, one-click original module downloads, strict 5-level quizzes, and 24 Liquid Glass themes.",
+    "ctaCourses": "Browse 8 Courses",
+    "ctaQuiz": "Start Quiz Now",
+    "panelTitle": "Semester 3 Archive Summary",
+    "panelSubtitle": "Verified data from local course folders (100% static)"
+  },
+  "kpi": {
+    "totalCourses": "Total Courses",
+    "modulesDone": "Modules Completed",
+    "quizzesDone": "Quizzes Finished",
+    "avgScore": "Average Quiz Score",
+    "sparklineTitle": "Quiz Score Trend per Session",
+    "sparklineEmpty": "No quiz history saved yet. Finish a quiz session to view your trend."
+  },
+  "filters": {
+    "all": "All",
+    "coding": "Coding",
+    "codingLight": "Light Coding",
+    "nonCoding": "Non-Coding",
+    "incomplete": "Incomplete",
+    "inProgress": "In Progress",
+    "done": "Completed",
+    "allWeeks": "All Weeks",
+    "hasTheory": "Has Theory",
+    "hasPractice": "Has Practice",
+    "unread": "Unread",
+    "correct": "Correct",
+    "wrong": "Wrong"
+  },
+  "actions": {
+    "openMaterial": "Open Material",
+    "courseQuiz": "Course Quiz",
+    "weekQuiz": "Week Quiz",
+    "moduleQuiz": "Module Quiz",
+    "readTheory": "Read Theory",
+    "openPractice": "Open Lab Guide",
+    "markComplete": "Mark as Completed",
+    "completed": "Completed",
+    "downloadModule": "Download Original",
+    "openDriveLink": "Download via Google Drive",
+    "startQuiz": "Start Quiz Now",
+    "resumeQuiz": "Resume Session",
+    "openReview": "Open Full Review",
+    "retakeQuiz": "Retake Quiz",
+    "prevWeek": "Previous Week",
+    "nextWeek": "Next Week",
+    "backHome": "Back to Home",
+    "openCatalog": "Open Course Catalog",
+    "openDownloads": "Open Downloads Hub",
+    "exportJson": "Export Backup (.json)",
+    "importJson": "Import Backup (.json)",
+    "resetData": "Reset Data",
+    "copyCode": "Copy",
+    "copied": "Copied"
+  },
+  "reader": {
+    "theoryTab": "Theory",
+    "practiceTab": "Practice",
+    "workedExamples": "Worked Examples & Explanations",
+    "objectives": "Learning Objectives",
+    "analogy": "Real-World Analogy",
+    "prerequisites": "Prerequisites & Tools",
+    "labSteps": "Ordered Lab Instructions",
+    "expectedOutput": "Expected Output",
+    "checklist": "Interactive Checklist",
+    "downloadZoneTitle": "Direct Original Module Download",
+    "downloadZoneSubtitle": "Original files download directly to your device via Fetch-Blob.",
+    "toc": "Table of Contents"
+  },
+  "quiz": {
+    "hubTitle": "Semester 3 Quiz Hub",
+    "hubSubtitle": "Choose scope, target course or week, and 5 difficulty tiers.",
+    "stepScope": "Step 1: Choose Scope",
+    "stepTarget": "Step 2: Choose Target",
+    "stepLevel": "Step 3: Choose 5 Difficulty Tiers",
+    "scopeModule": "Per Module",
+    "scopeWeek": "Per Week",
+    "scopeSemester": "Per Semester",
+    "strictRule": "Typed answers are case-insensitive with zero typo tolerance (1 wrong character is graded incorrect). Keys and explanations unlock only after final submission.",
+    "savedLocal": "Answers auto-saved to localStorage and sessionStorage",
+    "lineInputLabel": "Input 1: Which line contains the error?",
+    "reasonInputLabel": "Input 2: What is wrong on that line?",
+    "fillBlankLabel": "Type the exact code snippet for the blank line:",
+    "reviewTitle": "Evaluation & Full Explanations",
+    "userAnswer": "Your Original Answer",
+    "answerKey": "Canonical Answer Key",
+    "whyCorrect": "Why the Answer Key is Correct",
+    "whyWrong": "Why Your Answer is Incorrect"
+  },
+  "footer": {
+    "copyright": "© 2026 Christian Steven Manurung (StevenMan27). All rights reserved.",
+    "quickNav": "Courses",
+    "quizModes": "Quiz Modes"
+  }
+}

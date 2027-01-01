@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <title>StudyHub | Portal Materi &amp; Kuis</title>
+    <script>
+      (function () {
+        var pathSegmentsToKeep =
+          window.location.pathname.indexOf('/StudyHub') === 0 ||
+          window.location.pathname.indexOf('/Semester_3') === 0
+            ? 1
+            : 0;
+        var l = window.location;
+        var kept = l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/');
+        var rest = l.pathname.slice(1).split('/').slice(pathSegmentsToKeep).join('/').replace(/&/g, '~and~');
+        var query = l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '';
+        l.replace(l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') + kept + '/?/' + rest + query + l.hash);
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>

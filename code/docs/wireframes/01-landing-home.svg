@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 2260" width="1920" height="2260" role="img" aria-label="Wireframe 01: Beranda / Landing Page (Desktop 1440px dan Mobile 390px)">
+  <title>Wireframe 01: Beranda Portal Materi dan Kuis Semester 3</title>
+  <defs>
+    <style>
+      .f-disp { font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-body { font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', Consolas, monospace; }
+      .label-spec { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #1D4ED8; font-weight: 600; }
+    </style>
+    <linearGradient id="heroSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E0F2FE" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="sparkArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="spotlightGrad" cx="72%" cy="28%" r="60%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glassShadow" x="-8%" y="-8%" width="116%" height="122%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2563EB" flood-opacity="0.12"/>
+    </filter>
+    <filter id="cardElev" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1920" height="2260" fill="#EDF2F7"/>
+
+  <!-- Top Wireframe Spec Header -->
+  <rect x="0" y="0" width="1920" height="54" fill="#0F172A"/>
+  <text x="32" y="33" class="f-disp" font-size="16" font-weight="700" fill="#FFFFFF">WIREFRAME 01 / 05 : BERANDA &amp; LANDING PAGE (ROUTE: /)</text>
+  <text x="640" y="33" class="f-mono" font-size="12" fill="#38BDF8">DESIGN READ: ENERGY 2 / RHYTHM 3 / MOTION 3 | THEME: HIGH-KEY LIGHT | 100 BAHASA LTR/RTL</text>
+  <text x="1508" y="33" class="f-mono" font-size="12" fill="#CBD5E1">MOBILE REFLOW (390px)</text>
+
+  <!-- ==================== DESKTOP VIEWPORT (1440px) ==================== -->
+  <g transform="translate(24, 76)">
+    <rect width="1440" height="2152" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+
+    <!-- 1. STICKY LIQUID GLASS HEADER (68px) -->
+    <g>
+      <rect x="0" y="0" width="1440" height="68" rx="18" fill="#FFFFFF" fill-opacity="0.86" stroke="#E2E8F0" stroke-width="1"/>
+      <!-- Brand Monogram (custom geometric mark, no sparkle) -->
+      <rect x="32" y="16" width="36" height="36" rx="10" fill="#111827"/>
+      <text x="50" y="39" text-anchor="middle" class="f-disp" font-size="15" font-weight="800" fill="#38BDF8">S3</text>
+      <text x="80" y="33" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Portal Semester 3</text>
+      <text x="80" y="49" class="f-body" font-size="11" fill="#475569">Materi Kuliah &amp; Kuis Statis</text>
+
+      <!-- Main Navigation + Dropdown Indicators -->
+      <text x="296" y="39" class="f-body" font-size="14" font-weight="700" fill="#2563EB">Beranda</text>
+      <rect x="296" y="47" width="56" height="2" rx="1" fill="#2563EB"/>
+      <text x="382" y="39" class="f-body" font-size="14" font-weight="500" fill="#334155">Mata Kuliah v</text>
+      <text x="502" y="39" class="f-body" font-size="14" font-weight="500" fill="#334155">Mode Kuis v</text>
+      <text x="614" y="39" class="f-body" font-size="14" font-weight="500" fill="#334155">Unduhan</text>
+      <text x="704" y="39" class="f-body" font-size="14" font-weight="500" fill="#334155">Progres</text>
+
+      <!-- Pure CSS :focus-within Search Bar (Expanded State Shown) -->
+      <rect x="816" y="12" width="356" height="44" rx="22" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+      <circle cx="840" cy="34" r="7" fill="none" stroke="#475569" stroke-width="1.8"/>
+      <line x1="845" y1="39" x2="850" y2="44" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+      <text x="860" y="38" class="f-body" font-size="13" fill="#475569">Cari matkul, week, atau topik...</text>
+      <rect x="1056" y="22" width="104" height="24" rx="12" fill="#EFF6FF"/>
+      <text x="1108" y="38" text-anchor="middle" class="f-mono" font-size="10" fill="#1D4ED8">:focus-within 0.3s</text>
+
+      <!-- Top 100 Languages Searchable Dropdown -->
+      <rect x="1192" y="12" width="216" height="44" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="1.2"/>
+      <rect x="1204" y="22" width="28" height="24" rx="6" fill="#E0F2FE"/>
+      <text x="1218" y="38" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">ID</text>
+      <text x="1242" y="38" class="f-body" font-size="13" font-weight="600" fill="#0F172A">Indonesia (100) v</text>
+    </g>
+
+    <!-- 2. HERO SECTION (PARALLAX + TEXT REVEAL + LIQUID GLASS HIGHLIGHT PANEL) -->
+    <g transform="translate(0, 68)">
+      <rect width="1440" height="432" fill="url(#heroSky)"/>
+      <!-- Subtle Parallax Geometric Planes (no generic grid or neon blob) -->
+      <rect x="940" y="26" width="440" height="360" rx="28" fill="#E0F2FE" fill-opacity="0.45"/>
+      <rect x="1040" y="72" width="360" height="296" rx="24" fill="#FFFFFF" fill-opacity="0.5"/>
+      <text x="48" y="34" class="label-spec">[EFF 1: PARALLAX 0.35x] [EFF 2: TEXT REVEAL WORD-BY-WORD] [EFF 3: LIQUID GLASS DOSE 2/4]</text>
+
+      <!-- Asymmetric Left Column: Editorial Headline + CTAs -->
+      <text x="48" y="108" class="f-disp" font-size="48" font-weight="800" fill="#0F172A">Portal Materi &amp; Kuis</text>
+      <text x="48" y="164" class="f-disp" font-size="48" font-weight="800" fill="#2563EB">Semester 3 Lengkap</text>
+      <text x="48" y="210" class="f-body" font-size="17" fill="#334155">Akses terstruktur 8 mata kuliah Semester 3 dengan pemisahan tegas Teori dan</text>
+      <text x="48" y="236" class="f-body" font-size="17" fill="#334155">Praktikum, unduhan file modul asli satu klik, kuis 5 level tanpa toleransi typo,</text>
+      <text x="48" y="262" class="f-body" font-size="17" fill="#334155">serta terjemahan penuh Top 100 bahasa dunia secara statis di browser.</text>
+
+      <!-- Magnetic CTA Buttons -->
+      <rect x="48" y="298" width="244" height="52" rx="12" fill="#111827"/>
+      <text x="170" y="329" text-anchor="middle" class="f-disp" font-size="15" font-weight="700" fill="#FFFFFF">Jelajahi 8 Mata Kuliah</text>
+      <rect x="308" y="298" width="214" height="52" rx="12" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+      <text x="415" y="329" text-anchor="middle" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">Mulai Kuis Sekarang</text>
+      <text x="48" y="374" class="label-spec">[EFF 7: MAGNETIC BUTTON +/-6px + :active scale(0.97)]</text>
+
+      <!-- Asymmetric Right Column: Liquid Glass Highlight Panel -->
+      <g filter="url(#glassShadow)">
+        <rect x="836" y="54" width="556" height="328" rx="26" fill="#FFFFFF" fill-opacity="0.78" stroke="#FFFFFF" stroke-width="2"/>
+        <rect x="836" y="54" width="556" height="328" rx="26" fill="none" stroke="#2563EB" stroke-opacity="0.18" stroke-width="1"/>
+      </g>
+      <text x="868" y="96" class="f-disp" font-size="18" font-weight="700" fill="#0F172A">Ringkasan Arsip Semester 3</text>
+      <text x="868" y="118" class="f-body" font-size="13" fill="#475569">Data terverifikasi dari repositori lokal (100% statis)</text>
+
+      <!-- 2x2 Real Verified Highlight Tiles inside Glass Panel -->
+      <rect x="868" y="140" width="236" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="888" y="176" class="f-disp" font-size="28" font-weight="800" fill="#0F172A">8</text>
+      <text x="888" y="200" class="f-body" font-size="13" font-weight="600" fill="#334155">Mata Kuliah Semester 3</text>
+      <text x="888" y="220" class="f-body" font-size="11" fill="#64748B">4 Coding, 1 Coding Ringan, 3 Non-Coding</text>
+
+      <rect x="1124" y="140" width="236" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="1144" y="176" class="f-disp" font-size="28" font-weight="800" fill="#2563EB">105</text>
+      <text x="1144" y="200" class="f-body" font-size="13" font-weight="600" fill="#334155">Minggu Materi Aktif</text>
+      <text x="1144" y="220" class="f-body" font-size="11" fill="#64748B">Terpisah Teori, Sesi Praktikum &amp; Unduhan</text>
+
+      <rect x="868" y="254" width="236" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="888" y="290" class="f-disp" font-size="28" font-weight="800" fill="#0F172A">5 Level</text>
+      <text x="888" y="314" class="f-body" font-size="13" font-weight="600" fill="#334155">Kuis Ketik Anti-Typo</text>
+      <text x="888" y="334" class="f-body" font-size="11" fill="#64748B">Per Modul, Per Week, Per Semester</text>
+
+      <rect x="1124" y="254" width="236" height="96" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="1144" y="290" class="f-disp" font-size="28" font-weight="800" fill="#0369A1">100</text>
+      <text x="1144" y="314" class="f-body" font-size="13" font-weight="600" fill="#334155">Bahasa Dunia (LTR/RTL)</text>
+      <text x="1144" y="334" class="f-body" font-size="11" fill="#64748B">Lazy-load penuh UI &amp; konten materi</text>
+    </g>
+
+    <!-- 3. KPI COUNTER + INTERACTIVE SPARKLINE STRIP -->
+    <g transform="translate(48, 528)">
+      <text x="0" y="16" class="label-spec">[EFF 14: ANIMATED KPI COUNTER] [EFF 15: RECHARTS INTERACTIVE SPARKLINE TOOLTIP]</text>
+      <!-- 4 KPI Cards -->
+      <rect x="0" y="28" width="214" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="20" y="60" class="f-body" font-size="12" font-weight="600" fill="#475569">Total Mata Kuliah</text>
+      <text x="20" y="96" class="f-disp" font-size="30" font-weight="800" fill="#0F172A">8</text>
+      <text x="20" y="120" class="f-body" font-size="12" fill="#64748B">Semester 3 aktif</text>
+
+      <rect x="230" y="28" width="214" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="250" y="60" class="f-body" font-size="12" font-weight="600" fill="#475569">Modul Dipelajari</text>
+      <text x="250" y="96" class="f-disp" font-size="30" font-weight="800" fill="#2563EB">0 / 105</text>
+      <text x="250" y="120" class="f-body" font-size="12" fill="#64748B">Tersimpan di localStorage</text>
+
+      <rect x="460" y="28" width="214" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="480" y="60" class="f-body" font-size="12" font-weight="600" fill="#475569">Kuis Diselesaikan</text>
+      <text x="480" y="96" class="f-disp" font-size="30" font-weight="800" fill="#0F172A">0</text>
+      <text x="480" y="120" class="f-body" font-size="12" fill="#64748B">Belum ada sesi tersimpan</text>
+
+      <rect x="690" y="28" width="214" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="710" y="60" class="f-body" font-size="12" font-weight="600" fill="#475569">Rata-rata Skor Kuis</text>
+      <text x="710" y="96" class="f-disp" font-size="30" font-weight="800" fill="#15803D">-- %</text>
+      <text x="710" y="120" class="f-body" font-size="12" fill="#64748B">Diperbarui setelah submit</text>
+
+      <!-- Sparkline Tooltip Card -->
+      <rect x="920" y="28" width="424" height="110" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="942" y="54" class="f-body" font-size="13" font-weight="700" fill="#0F172A">Tren Skor Kuis per Sesi (Recharts)</text>
+      <path d="M 944 114 L 1004 102 L 1064 108 L 1124 88 L 1184 94 L 1244 74 L 1318 68 L 1318 122 L 944 122 Z" fill="url(#sparkArea)"/>
+      <polyline points="944,114 1004,102 1064,108 1124,88 1184,94 1244,74 1318,68" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="1244" cy="74" r="5" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+      <rect x="1152" y="38" width="112" height="28" rx="8" fill="#0F172A"/>
+      <text x="1208" y="56" text-anchor="middle" class="f-mono" font-size="10" fill="#FFFFFF">Sesi #6: 86%</text>
+    </g>
+
+    <!-- 4. SEAMLESS MARQUEE (2 OPPOSING ROWS + PAUSE CONTROL) -->
+    <g transform="translate(0, 692)">
+      <rect width="1440" height="116" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="48" y="24" class="label-spec">[EFF 17: SEAMLESS MARQUEE 2 BARIS BERLAWANAN + PAUSE ON HOVER + TOMBOL JEDA AKSESIBEL]</text>
+      <rect x="1282" y="8" width="110" height="26" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1"/>
+      <text x="1337" y="25" text-anchor="middle" class="f-body" font-size="11" font-weight="600" fill="#0F172A">Jeda Marquee</text>
+
+      <!-- Row 1 -->
+      <g transform="translate(32, 38)">
+        <rect x="0" y="0" width="170" height="30" rx="15" fill="#EFF6FF"/><text x="85" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#1D4ED8">ALSTRUDAT: Pointer &amp; ADT</text>
+        <rect x="184" y="0" width="184" height="30" rx="15" fill="#E0F2FE"/><text x="276" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0369A1">SBD: PostgreSQL &amp; MVCC</text>
+        <rect x="382" y="0" width="184" height="30" rx="15" fill="#F1F5F9"/><text x="474" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#334155">PBO: Java OOP &amp; Spring Boot</text>
+        <rect x="580" y="0" width="186" height="30" rx="15" fill="#EFF6FF"/><text x="673" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#1D4ED8">CERTAN: Search &amp; Backprop</text>
+        <rect x="780" y="0" width="180" height="30" rx="15" fill="#F1F5F9"/><text x="870" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#334155">JARKOM: IPv4/IPv6 &amp; VLSM</text>
+        <rect x="974" y="0" width="182" height="30" rx="15" fill="#E0F2FE"/><text x="1065" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0369A1">PAP: Heuristic &amp; Prototipe</text>
+        <rect x="1170" y="0" width="210" height="30" rx="15" fill="#F1F5F9"/><text x="1275" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#334155">LOGIN: Proposisi &amp; Inferensi</text>
+      </g>
+      <!-- Row 2 -->
+      <g transform="translate(64, 76)">
+        <rect x="0" y="0" width="176" height="30" rx="15" fill="#F1F5F9"/><text x="88" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#334155">ING II: Academic IMRaD</text>
+        <rect x="190" y="0" width="178" height="30" rx="15" fill="#EFF6FF"/><text x="279" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#1D4ED8">JDBC, DAO &amp; JUnit 5</text>
+        <rect x="382" y="0" width="178" height="30" rx="15" fill="#E0F2FE"/><text x="471" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0369A1">Index B-Tree &amp; JSONB</text>
+        <rect x="574" y="0" width="186" height="30" rx="15" fill="#F1F5F9"/><text x="667" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#334155">Graph BFS/DFS &amp; Quicksort</text>
+        <rect x="774" y="0" width="180" height="30" rx="15" fill="#EFF6FF"/><text x="864" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#1D4ED8">Perceptron &amp; FOL</text>
+        <rect x="968" y="0" width="176" height="30" rx="15" fill="#E0F2FE"/><text x="1056" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0369A1">Cisco Packet Tracer</text>
+        <rect x="1158" y="0" width="180" height="30" rx="15" fill="#F1F5F9"/><text x="1248" y="20" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#334155">Gerbang Logika &amp; Kuantor</text>
+      </g>
+    </g>
+
+    <!-- 5. KATALOG CEPAT MATA KULIAH (FILTER CHIPS layoutId + SPOTLIGHT & 3D TILT CARDS) -->
+    <g transform="translate(48, 836)">
+      <text x="0" y="26" class="f-disp" font-size="26" font-weight="800" fill="#0F172A">Katalog Cepat Mata Kuliah Semester 3</text>
+      <text x="0" y="48" class="label-spec">[EFF 16: FILTER CHIP layoutId] [EFF 8: SPOTLIGHT CARD] [EFF 9: 3D TILT BADGE] [EFF 10: SCROLL REVEAL]</text>
+
+      <!-- Filter Chips -->
+      <g transform="translate(888, 6)">
+        <rect x="0" y="0" width="88" height="36" rx="18" fill="#2563EB"/>
+        <text x="44" y="23" text-anchor="middle" class="f-body" font-size="13" font-weight="700" fill="#FFFFFF">Semua (8)</text>
+        <rect x="98" y="0" width="96" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="146" y="23" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Coding (5)</text>
+        <rect x="204" y="0" width="122" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="265" y="23" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Non-Coding (3)</text>
+        <rect x="336" y="0" width="120" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <text x="396" y="23" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#475569">Belum Selesai</text>
+      </g>
+
+      <!-- 4x2 Course Spotlight Cards -->
+      <!-- Row 1 -->
+      <g transform="translate(0, 68)">
+        <!-- ALSTRUDAT -->
+        <rect x="0" y="0" width="320" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="0" y="0" width="320" height="172" rx="18" fill="url(#spotlightGrad)"/>
+        <rect x="20" y="18" width="66" height="24" rx="12" fill="#EFF6FF"/><text x="53" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">Coding</text>
+        <text x="298" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">ALSTRUDAT</text>
+        <text x="20" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Algoritma &amp; Struktur Data</text>
+        <text x="20" y="90" class="f-body" font-size="12" fill="#475569">C (W1-6) &amp; Python (W9-15) | 13/16 Week</text>
+        <rect x="20" y="108" width="280" height="6" rx="3" fill="#F1F5F9"/><rect x="20" y="108" width="40" height="6" rx="3" fill="#2563EB"/>
+        <rect x="20" y="126" width="134" height="32" rx="10" fill="#111827"/><text x="87" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="166" y="126" width="134" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="233" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <!-- CERTAN -->
+        <rect x="342" y="0" width="320" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="362" y="18" width="66" height="24" rx="12" fill="#EFF6FF"/><text x="395" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">Coding</text>
+        <text x="640" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">4142106</text>
+        <text x="362" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Pengenalan Kecerdasan Buatan</text>
+        <text x="362" y="90" class="f-body" font-size="12" fill="#475569">Python AI/ML, Perceptron | 14/16 Week</text>
+        <rect x="362" y="108" width="280" height="6" rx="3" fill="#F1F5F9"/>
+        <rect x="362" y="126" width="134" height="32" rx="10" fill="#111827"/><text x="429" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="508" y="126" width="134" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="575" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <!-- PBO -->
+        <rect x="684" y="0" width="320" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="704" y="18" width="66" height="24" rx="12" fill="#EFF6FF"/><text x="737" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">Coding</text>
+        <text x="982" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">4142104</text>
+        <text x="704" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Pemrograman Berorientasi Objek</text>
+        <text x="704" y="90" class="f-body" font-size="12" fill="#475569">Java OOP, JDBC, Spring Boot | 13/16 Week</text>
+        <rect x="704" y="108" width="280" height="6" rx="3" fill="#F1F5F9"/>
+        <rect x="704" y="126" width="134" height="32" rx="10" fill="#111827"/><text x="771" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="850" y="126" width="134" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="917" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <!-- SBD -->
+        <rect x="1026" y="0" width="318" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="1046" y="18" width="66" height="24" rx="12" fill="#EFF6FF"/><text x="1079" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">Coding</text>
+        <text x="1322" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">4142103</text>
+        <text x="1046" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Sistem Basis Data</text>
+        <text x="1046" y="90" class="f-body" font-size="12" fill="#475569">PostgreSQL, MVCC, RLS, JSONB | 14/16 Week</text>
+        <rect x="1046" y="108" width="276" height="6" rx="3" fill="#F1F5F9"/>
+        <rect x="1046" y="126" width="132" height="32" rx="10" fill="#111827"/><text x="1112" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="1190" y="126" width="132" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="1256" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+      </g>
+
+      <!-- Row 2 -->
+      <g transform="translate(0, 260)">
+        <!-- LOGIN -->
+        <rect x="0" y="0" width="320" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="20" y="18" width="106" height="24" rx="12" fill="#E0F2FE"/><text x="73" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">Coding Ringan</text>
+        <text x="298" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">LOGIN</text>
+        <text x="20" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Logika Informatika</text>
+        <text x="20" y="90" class="f-body" font-size="12" fill="#475569">Proposisi, Kuantor + Python | 9/16 Week</text>
+        <rect x="20" y="108" width="280" height="6" rx="3" fill="#F1F5F9"/>
+        <rect x="20" y="126" width="134" height="32" rx="10" fill="#111827"/><text x="87" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="166" y="126" width="134" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="233" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <!-- JARKOM -->
+        <rect x="342" y="0" width="320" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="362" y="18" width="94" height="24" rx="12" fill="#F1F5F9"/><text x="409" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#475569">Non-Coding</text>
+        <text x="640" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">1032101</text>
+        <text x="362" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Jaringan Komputer</text>
+        <text x="362" y="90" class="f-body" font-size="12" fill="#475569">OSI, TCP/IP, VLSM, Packet Tracer | 14/16</text>
+        <rect x="362" y="108" width="280" height="6" rx="3" fill="#F1F5F9"/>
+        <rect x="362" y="126" width="134" height="32" rx="10" fill="#111827"/><text x="429" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="508" y="126" width="134" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="575" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <!-- PAP -->
+        <rect x="684" y="0" width="320" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="704" y="18" width="94" height="24" rx="12" fill="#F1F5F9"/><text x="751" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#475569">Non-Coding</text>
+        <text x="982" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">PAP</text>
+        <text x="704" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Perancangan Antarmuka</text>
+        <text x="704" y="90" class="f-body" font-size="12" fill="#475569">UI/UX, Heuristic Eval, Prototipe | 14/16</text>
+        <rect x="704" y="108" width="280" height="6" rx="3" fill="#F1F5F9"/>
+        <rect x="704" y="126" width="134" height="32" rx="10" fill="#111827"/><text x="771" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="850" y="126" width="134" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="917" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+
+        <!-- ING II -->
+        <rect x="1026" y="0" width="318" height="172" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+        <rect x="1046" y="18" width="94" height="24" rx="12" fill="#F1F5F9"/><text x="1093" y="34" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#475569">Non-Coding</text>
+        <text x="1322" y="34" text-anchor="end" class="f-mono" font-size="11" fill="#475569">ING II</text>
+        <text x="1046" y="68" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Bahasa Inggris II</text>
+        <text x="1046" y="90" class="f-body" font-size="12" fill="#475569">Academic Writing, IMRaD, Survey | 14/16</text>
+        <rect x="1046" y="108" width="276" height="6" rx="3" fill="#F1F5F9"/>
+        <rect x="1046" y="126" width="132" height="32" rx="10" fill="#111827"/><text x="1112" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+        <rect x="1190" y="126" width="132" height="32" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="1256" y="146" text-anchor="middle" class="f-body" font-size="12" font-weight="600" fill="#0F172A">Kuis Matkul</text>
+      </g>
+    </g>
+
+    <!-- 6. STICKY STACK SECTION (4 PILAR PORTAL) -->
+    <g transform="translate(48, 1304)">
+      <text x="0" y="24" class="f-disp" font-size="24" font-weight="800" fill="#0F172A">4 Pilar Portal Belajar (Sticky Stack)</text>
+      <text x="0" y="44" class="label-spec">[EFF 18: STICKY STACK CARD PROGRESSION - DESKTOP PINNED STACK / MOBILE CLEAN LIST]</text>
+      <!-- Stacked cards illusion (left editorial intro + right sticky stacked cards) -->
+      <text x="0" y="92" class="f-body" font-size="15" fill="#334155">Setiap bagian dirancang untuk</text>
+      <text x="0" y="114" class="f-body" font-size="15" fill="#334155">alur belajar nyata: baca konsep,</text>
+      <text x="0" y="136" class="f-body" font-size="15" fill="#334155">kerjakan praktikum, uji diri</text>
+      <text x="0" y="158" class="f-body" font-size="15" fill="#334155">dengan kuis ketat, dan unduh</text>
+      <text x="0" y="180" class="f-body" font-size="15" fill="#334155">dokumen sumber asli langsung.</text>
+
+      <!-- Stack Layers 01..04 -->
+      <rect x="380" y="48" width="916" height="44" rx="16" fill="#F1F5F9" stroke="#CBD5E1"/>
+      <text x="404" y="74" class="f-mono" font-size="12" font-weight="700" fill="#475569">01 / TEORI MENDALAM + PENGERJAAN SOAL &amp; PEMBAHASAN</text>
+      <rect x="364" y="80" width="948" height="46" rx="16" fill="#F8FAFC" stroke="#CBD5E1"/>
+      <text x="388" y="106" class="f-mono" font-size="12" font-weight="700" fill="#475569">02 / ARAHAN PRAKTIKUM TERURUT + SUB-TAB SESI + CHECKLIST</text>
+      <rect x="348" y="114" width="980" height="48" rx="16" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.35"/>
+      <text x="372" y="142" class="f-mono" font-size="12" font-weight="700" fill="#1D4ED8">03 / KUIS 5 LEVEL ANTI-TYPO + 2-INPUT ERROR CODING + REVIEW AKHIR</text>
+      <g filter="url(#cardElev)">
+        <rect x="332" y="148" width="1012" height="92" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      </g>
+      <text x="360" y="182" class="f-mono" font-size="12" font-weight="700" fill="#2563EB">04 / DIRECT DOWNLOAD MODUL STATIS</text>
+      <text x="360" y="208" class="f-disp" font-size="18" font-weight="700" fill="#0F172A">Unduh PDF, DOCX, PPTX, IPYNB, ZIP &amp; PKA langsung dari proyek statis</text>
+      <text x="360" y="228" class="f-body" font-size="13" fill="#475569">Menggunakan Fetch-Blob + ObjectURL (kompatibel GitHub Pages &amp; Azure Static Web Apps).</text>
+    </g>
+
+    <!-- 7. HORIZONTAL SCROLL SHOWCASE -->
+    <g transform="translate(48, 1580)">
+      <text x="0" y="24" class="f-disp" font-size="24" font-weight="800" fill="#0F172A">Sorotan Modul Unggulan Semester 3</text>
+      <text x="0" y="44" class="label-spec">[EFF 19: HORIZONTAL SCROLL SECTION (GSAP PIN DESKTOP / SWIPE SNAP MOBILE)]</text>
+
+      <!-- 3 Visible Horizontal Track Cards -->
+      <rect x="0" y="62" width="428" height="156" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="20" y="80" width="108" height="24" rx="12" fill="#EFF6FF"/><text x="74" y="96" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">SBD Week 9</text>
+      <text x="20" y="128" class="f-disp" font-size="17" font-weight="700" fill="#0F172A">Transaksi, MVCC, Locking &amp; Deadlock</text>
+      <text x="20" y="152" class="f-body" font-size="13" fill="#475569">Simulasi isolation level PostgreSQL 18 + latihan soal.</text>
+      <text x="20" y="192" class="f-body" font-size="13" font-weight="700" fill="#2563EB">Buka Modul Teori</text>
+
+      <rect x="452" y="62" width="428" height="156" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="472" y="80" width="116" height="24" rx="12" fill="#E0F2FE"/><text x="530" y="96" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">PBO Week 14</text>
+      <text x="472" y="128" class="f-disp" font-size="17" font-weight="700" fill="#0F172A">Spring Boot MVC &amp; REST Arsitektur</text>
+      <text x="472" y="152" class="f-body" font-size="13" fill="#475569">Arahan praktikum Sesi 2-3 + kode Java Shiki.</text>
+      <text x="472" y="192" class="f-body" font-size="13" font-weight="700" fill="#2563EB">Buka Arahan Praktikum</text>
+
+      <rect x="904" y="62" width="440" height="156" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="924" y="80" width="136" height="24" rx="12" fill="#EFF6FF"/><text x="992" y="96" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">CERTAN Week 14</text>
+      <text x="924" y="128" class="f-disp" font-size="17" font-weight="700" fill="#0F172A">Jaringan Saraf &amp; Backpropagation</text>
+      <text x="924" y="152" class="f-body" font-size="13" fill="#475569">Rumus KaTeX gradien + notebook Python interaktif.</text>
+      <text x="924" y="192" class="f-body" font-size="13" font-weight="700" fill="#2563EB">Buka Modul Teori</text>
+
+      <!-- Scroll Track Indicator -->
+      <rect x="0" y="232" width="1344" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="0" y="232" width="420" height="5" rx="2.5" fill="#2563EB"/>
+    </g>
+
+    <!-- 8. QUICK QUIZ BANNER + CLEAN FOOTER + BACK TO TOP -->
+    <g transform="translate(48, 1848)">
+      <rect x="0" y="0" width="1344" height="114" rx="22" fill="#111827"/>
+      <text x="40" y="48" class="f-disp" font-size="22" font-weight="800" fill="#FFFFFF">Siap Menguji Seluruh Materi Semester 3?</text>
+      <text x="40" y="78" class="f-body" font-size="14" fill="#CBD5E1">Pilih mode Ujian Gabungan Per Semester dari level Mudah hingga Super Susah dengan pembahasan lengkap.</text>
+      <rect x="1064" y="31" width="240" height="52" rx="12" fill="#38BDF8"/>
+      <text x="1184" y="62" text-anchor="middle" class="f-disp" font-size="15" font-weight="800" fill="#0F172A">Mulai Ujian Semester</text>
+    </g>
+
+    <!-- Clean Footer (No AI Credit) -->
+    <g transform="translate(0, 1988)">
+      <rect width="1440" height="164" rx="18" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="48" y="42" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">Portal Materi &amp; Kuis Semester 3</text>
+      <text x="48" y="66" class="f-body" font-size="13" fill="#475569">Navigasi cepat: ALSTRUDAT | CERTAN | ING II | JARKOM | LOGIN | PAP | PBO | SBD</text>
+      <text x="48" y="92" class="f-body" font-size="13" fill="#475569">Mode Kuis: Per Modul | Per Week | Per Semester  |  Pusat Unduhan  |  Dashboard Progres</text>
+      <line x1="48" y1="114" x2="1392" y2="114" stroke="#E2E8F0"/>
+      <text x="48" y="142" class="f-body" font-size="12" fill="#64748B">© 2026 Christian Steven Manurung (StevenMan27). Seluruh hak cipta dilindungi.</text>
+      <text x="1160" y="142" class="f-mono" font-size="12" fill="#475569">Bahasa: Indonesia (ID) [Ubah]</text>
+    </g>
+
+    <!-- Floating Back to Top with SVG Scroll Progress Ring -->
+    <g transform="translate(1364, 1922)">
+      <circle cx="24" cy="24" r="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2" filter="url(#cardElev)"/>
+      <circle cx="24" cy="24" r="21" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="92 40" stroke-linecap="round"/>
+      <text x="24" y="29" text-anchor="middle" class="f-disp" font-size="16" font-weight="800" fill="#0F172A">^</text>
+    </g>
+  </g>
+
+  <!-- ==================== MOBILE REFLOW (390px) ==================== -->
+  <g transform="translate(1500, 76)">
+    <rect width="390" height="2152" rx="28" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Compact Mobile Sticky Header (56px, labeled Menu button) -->
+    <rect x="0" y="0" width="390" height="56" rx="28" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="16" y="12" width="32" height="32" rx="8" fill="#111827"/>
+    <text x="32" y="33" text-anchor="middle" class="f-disp" font-size="13" font-weight="800" fill="#38BDF8">S3</text>
+    <text x="58" y="33" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Semester 3</text>
+    <!-- Search 44x44 tap target + ID + Menu button -->
+    <rect x="206" y="6" width="44" height="44" rx="22" fill="#F8FAFC" stroke="#64748B"/>
+    <circle cx="226" cy="26" r="6" fill="none" stroke="#334155" stroke-width="1.6"/>
+    <line x1="231" y1="31" x2="235" y2="35" stroke="#334155" stroke-width="1.6"/>
+    <rect x="258" y="6" width="44" height="44" rx="10" fill="#E0F2FE"/>
+    <text x="280" y="32" text-anchor="middle" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">ID</text>
+    <rect x="310" y="6" width="64" height="44" rx="10" fill="#111827"/>
+    <text x="342" y="32" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Menu</text>
+
+    <!-- Mobile Hero Stacked -->
+    <g transform="translate(16, 76)">
+      <text x="0" y="28" class="f-disp" font-size="28" font-weight="800" fill="#0F172A">Portal Materi &amp; Kuis</text>
+      <text x="0" y="60" class="f-disp" font-size="28" font-weight="800" fill="#2563EB">Semester 3</text>
+      <text x="0" y="92" class="f-body" font-size="14" fill="#334155">8 mata kuliah, Teori &amp; Praktikum terpisah,</text>
+      <text x="0" y="112" class="f-body" font-size="14" fill="#334155">kuis 5 level anti-typo, dan 100 bahasa.</text>
+      <!-- Full-width 48px tap buttons -->
+      <rect x="0" y="132" width="358" height="48" rx="12" fill="#111827"/>
+      <text x="179" y="161" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#FFFFFF">Jelajahi 8 Mata Kuliah</text>
+      <rect x="0" y="190" width="358" height="48" rx="12" fill="#FFFFFF" stroke="#111827" stroke-width="1.5"/>
+      <text x="179" y="219" text-anchor="middle" class="f-disp" font-size="14" font-weight="700" fill="#0F172A">Mulai Kuis Sekarang</text>
+
+      <!-- Mobile 2x2 KPI Strip -->
+      <rect x="0" y="260" width="173" height="84" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="14" y="294" class="f-disp" font-size="22" font-weight="800" fill="#0F172A">8</text>
+      <text x="14" y="320" class="f-body" font-size="12" fill="#475569">Mata Kuliah</text>
+
+      <rect x="185" y="260" width="173" height="84" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="199" y="294" class="f-disp" font-size="22" font-weight="800" fill="#2563EB">105</text>
+      <text x="199" y="320" class="f-body" font-size="12" fill="#475569">Minggu Aktif</text>
+
+      <rect x="0" y="356" width="358" height="92" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="14" y="382" class="f-body" font-size="12" font-weight="700" fill="#0F172A">Sparkline Skor Kuis Lokal</text>
+      <polyline points="16,432 82,422 148,426 214,404 280,410 342,390" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+
+      <!-- Mobile Filter Chips Scrollable -->
+      <text x="0" y="486" class="f-disp" font-size="18" font-weight="800" fill="#0F172A">Mata Kuliah</text>
+      <rect x="0" y="502" width="84" height="36" rx="18" fill="#2563EB"/><text x="42" y="524" text-anchor="middle" class="f-body" font-size="12" font-weight="700" fill="#FFFFFF">Semua</text>
+      <rect x="92" y="502" width="90" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/><text x="137" y="524" text-anchor="middle" class="f-body" font-size="12" fill="#475569">Coding</text>
+      <rect x="190" y="502" width="112" height="36" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/><text x="246" y="524" text-anchor="middle" class="f-body" font-size="12" fill="#475569">Non-Coding</text>
+
+      <!-- Single-Column Stacked Course Cards -->
+      <rect x="0" y="554" width="358" height="148" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="16" y="570" width="64" height="22" rx="11" fill="#EFF6FF"/><text x="48" y="585" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">Coding</text>
+      <text x="16" y="616" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">ALSTRUDAT (13/16 Week)</text>
+      <rect x="16" y="644" width="158" height="44" rx="10" fill="#111827"/><text x="95" y="671" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+      <rect x="184" y="644" width="158" height="44" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="263" y="671" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#0F172A">Kuis</text>
+
+      <rect x="0" y="718" width="358" height="148" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <rect x="16" y="734" width="64" height="22" rx="11" fill="#EFF6FF"/><text x="48" y="749" text-anchor="middle" class="f-mono" font-size="10" font-weight="700" fill="#1D4ED8">Coding</text>
+      <text x="16" y="780" class="f-disp" font-size="16" font-weight="700" fill="#0F172A">SBD 4142103 (14/16 Week)</text>
+      <rect x="16" y="808" width="158" height="44" rx="10" fill="#111827"/><text x="95" y="835" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#FFFFFF">Buka Materi</text>
+      <rect x="184" y="808" width="158" height="44" rx="10" fill="#F8FAFC" stroke="#64748B"/><text x="263" y="835" text-anchor="middle" class="f-body" font-size="13" font-weight="600" fill="#0F172A">Kuis</text>
+
+      <!-- Mobile Sticky Stack becomes Clean Vertical Cards -->
+      <text x="0" y="906" class="f-disp" font-size="18" font-weight="800" fill="#0F172A">4 Pilar Portal</text>
+      <rect x="0" y="922" width="358" height="68" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="16" y="950" class="f-mono" font-size="11" font-weight="700" fill="#2563EB">01 / TEORI + PEMBAHASAN SOAL</text>
+      <text x="16" y="972" class="f-body" font-size="12" fill="#475569">Konsep mendalam, KaTeX, dan Shiki</text>
+
+      <rect x="0" y="1002" width="358" height="68" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+      <text x="16" y="1030" class="f-mono" font-size="11" font-weight="700" fill="#0369A1">02 / ARAHAN PRAKTIKUM + CHECKLIST</text>
+      <text x="16" y="1052" class="f-body" font-size="12" fill="#475569">Langkah terurut per Sesi, auto-save</text>
+
+      <!-- Mobile Horizontal Snap Showcase -->
+      <text x="0" y="1112" class="f-disp" font-size="18" font-weight="800" fill="#0F172A">Sorotan Modul (Swipe)</text>
+      <rect x="0" y="1128" width="300" height="126" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="16" y="1162" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">SBD Week 9</text>
+      <text x="16" y="1190" class="f-disp" font-size="15" font-weight="700" fill="#0F172A">MVCC, Locking &amp; Deadlock</text>
+      <text x="16" y="1224" class="f-body" font-size="12" font-weight="700" fill="#2563EB">Buka Modul</text>
+      <rect x="312" y="1128" width="46" height="126" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+
+      <!-- Mobile Quick Quiz Banner -->
+      <rect x="0" y="1282" width="358" height="136" rx="18" fill="#111827"/>
+      <text x="18" y="1318" class="f-disp" font-size="17" font-weight="700" fill="#FFFFFF">Ujian Gabungan Semester 3</text>
+      <text x="18" y="1342" class="f-body" font-size="12" fill="#CBD5E1">5 level kesulitan + pembahasan lengkap</text>
+      <rect x="18" y="1358" width="322" height="44" rx="10" fill="#38BDF8"/>
+      <text x="179" y="1385" text-anchor="middle" class="f-disp" font-size="14" font-weight="800" fill="#0F172A">Mulai Ujian Semester</text>
+
+      <!-- Mobile Verification Checklist Box -->
+      <rect x="0" y="1446" width="358" height="196" rx="16" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="16" y="1476" class="f-mono" font-size="11" font-weight="700" fill="#1D4ED8">MOBILE REFLOW CHECKS (R-03)</text>
+      <text x="16" y="1504" class="f-body" font-size="12" fill="#334155">- 0px horizontal overflow di 390px</text>
+      <text x="16" y="1528" class="f-body" font-size="12" fill="#334155">- Semua tombol &gt;= 44x44px (gap &gt;= 8px)</text>
+      <text x="16" y="1552" class="f-body" font-size="12" fill="#334155">- Header 56px + tombol berlabel "Menu"</text>
+      <text x="16" y="1576" class="f-body" font-size="12" fill="#334155">- Horizontal showcase: swipe snap alami</text>
+      <text x="16" y="1600" class="f-body" font-size="12" fill="#334155">- Hover effect terkunci di pointer: fine</text>
+      <text x="16" y="1624" class="f-body" font-size="12" fill="#334155">- RTL auto-mirroring via logical CSS</text>
+    </g>
+  </g>
+</svg>

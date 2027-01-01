@@ -1,0 +1,49 @@
+{
+  "name": "@s3/web",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Frontend React Vite Liquid Glass Portal Materi dan Kuis (24 tema, 100 bahasa, dashboard admin).",
+  "author": "Christian Steven Manurung <stevenman727@gmail.com>",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:search": "node ../../scripts/build-search-index.mjs",
+    "build": "node ../../scripts/build-search-index.mjs && tsc -b && vite build",
+    "build:gh-pages": "node ../../scripts/build-search-index.mjs && tsc -b && vite build",
+    "build:azure": "node ../../scripts/build-search-index.mjs && tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@s3/shared": "*",
+    "@shikijs/langs": "^3.12.0",
+    "@shikijs/themes": "^3.12.0",
+    "fuse.js": "^7.1.0",
+    "gsap": "^3.13.0",
+    "i18next": "^25.3.0",
+    "katex": "^0.16.22",
+    "lenis": "^1.3.4",
+    "lucide-react": "^0.525.0",
+    "motion": "^12.23.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-i18next": "^15.6.0",
+    "react-router-dom": "^7.6.3",
+    "recharts": "^3.0.2",
+    "shiki": "^3.12.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.54.0",
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/katex": "^0.16.7",
+    "@types/node": "^22.15.30",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.0"
+  }
+}
