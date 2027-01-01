@@ -1,0 +1,6 @@
+﻿Instruksi Kerja
+- Pada Sesi 2 mahasiswa melakukan persiapan user testing: menentukan fitur, membuat janji temu dengan user, mempersiapkan langkah-langkah testing. Gunakan setiap template user testing untuk persiapan hingga pelaporan yang sudah diupload pada modul teori User Testing.
+- Mahasiswa dapat memilih waktu pelaksanaan user testing menyesuaikan dengan waktu yang dimiliki user, tetapi sangat direkomendasikan untuk melakukan user testing pada Sesi 3 minggu ini.
+- Setelah pelaksanaan User Testing, laporkan pada template Laporan User Testing terlampir. Termasuk dokumentasi foto.
+- Tugas yang wajib dilaporkan pada Sesi 3 adalah pelaksanaan testing, rangkuman temuan. Disubmit pada hari Minggu hingga jam 21:30 WIB.
+- Nama file: PAP_W012S03_UserTesting_2DigitNoKel.pdf. Ukuran file maksimal 20 MB.

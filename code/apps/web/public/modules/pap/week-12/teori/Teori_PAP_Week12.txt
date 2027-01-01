@@ -1,0 +1,4 @@
+﻿Outline:
+- Pentingnya UI Standards
+- Komponen Utama Front-end Style Guide
+- Contoh
