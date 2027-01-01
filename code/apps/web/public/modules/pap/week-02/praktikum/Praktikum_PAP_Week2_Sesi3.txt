@@ -1,0 +1,19 @@
+﻿INSTRUKSI
+- Obyek kaji adalah: aplikasi mobile Generasi Sehat pada fitur Imunisasi. Link aplikasi: https://drive.google.com/drive/folders/1WnDBbWCEMN...
+- Mahasiswa bekerja perorangan, tidak berdiskusi.
+PRAKTIKUM
+Setiap mahasiswa diwajibkan untuk membaca materi mengenai Learnability 2 yang dapat diakses melalui CIS dan link website yang diberikan pada sesi teori. Setelah itu, lakukanlah tugas berikut:
+- Lakukan evaluasi terhadap aplikasi mobile app Generasi Sehat berdasarkan aspek learnability mencakup consistency, affordance, feedback yang sudah dipelajari. Cara evaluasi berdasarkan contoh yang sudah dijelaskan pada awal sesi teori tentang Learnability.
+- Temukan masalah learnability, masing-masing 3 masing untuk consistency, affordance, feedback) pada halaman-halaman website/ mobile app yang dievaluasi, yang menurut Anda merupakan masalah paling serius. Jadi, jika Anda menemukan 10 masalah, cukup jelaskan 3 masing-masing yang paling serius.
+- Tuliskan hasil evaluasi mengenai learnability:- Sebutkan nama halaman aplikasi.
+- Jelaskan isi halaman aplikasi.
+- Jelaskan setiap komponen aplikasi yang dievaluasi berdasarkan aspek learnability.
+- Evaluasi difokuskan pada komponen pada halaman-halaman aplikasi yang dianggap memiliki masalah (cenderung membuat learnability aplikasi menjadi rendah) learnability.
+- Sertakan screenshot halaman aplikasi, beri tanda yang dinilai memiliki masalah, lalu tambahkan screenshot bagian yang Anda komentari di halaman aplikasi.
+- Tuliskan rekomendasi perbaikan untuk meningkatkan learnability aplikasi mobile Generasi Sehat.
+PENGUMPULAN HASIL PRAKTIKUM
+- Tuliskan NIM, Nama, Kelas pada bagian awal laporan.
+- Submit hasil praktikum Anda di ecourse.del.ac.id.
+- Laporan dituliskan pada file yang sama dengan praktikum sesi 02, dilanjutkan pada halaman setelah laporan praktikum sesi 02.
+- Laporan dituliskan di Microsoft PowerPoint atau aplikasi sejenis untuk membuat slide presentasi, lalu disubmit dalam file .pdf.
+- Format nama file: PAP_W02S03_NIM_NamaDepanNamaBelakang.pdf, ukuran file maksimal 10 MB.

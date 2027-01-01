@@ -1,0 +1,7 @@
+﻿Outline:
+- Intro to User Interface Design course
+- Pengantar
+- Definisi Usability
+- Mengapa Usability Penting
+- Cara Meningkatkan Usability
+- Kapan Bekerja pada Usability

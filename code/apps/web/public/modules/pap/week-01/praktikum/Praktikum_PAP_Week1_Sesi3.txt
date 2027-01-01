@@ -1,0 +1,9 @@
+﻿- Publikasi Website- Publish-lah website PA1 kelompok Anda dengan hosting & domain gratis atau berbayar (biaya murah), untuk durasi 1 bulan.
+- Buatlah 1 googlesheet untuk kedua kelas, isi satu tabel dengan kolom Nomor Kelompok, Nama Kelompok, Judul PA1, Deskripsi Singkat, Link Website.
+- Kirimkan link googlesheet ke email tim pengajar di akhir sesi praktikum.
+- Instalasi Tools- Draw.io (sudah versi online, registrasi akun)
+- Figma (versi desktop dan web, registrasi akun)
+- Miro (registrasi akun)
+- Lakukan penelusuran terhadap salah satu website di bawah ini. Temukan 10 masalah yang menurut Anda memberi kesulitan bagi user saat menggunakan website tersebut. Sebutkan dan jelaskan kesulitan yang Anda temukan, berikan screenshot.
+- Setiap mahasiswa memilih 1 website, sesuai dengan angka terakhir NIM (tidak boleh kelompok sendiri).
+- Laporan dituliskan dalam 1 file .pptx, dengan nama file: 01_PAP_NIM_Nama.pptx
