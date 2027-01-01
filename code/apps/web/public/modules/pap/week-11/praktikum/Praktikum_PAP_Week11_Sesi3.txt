@@ -1,0 +1,16 @@
+﻿Instruksi Kerja
+- Mahasiswa membuat User Interface Style Guide (UI Style Guide) untuk menentukan komponen-komponen yang akan dirancang dalam setiap halaman interface aplikasi Generasi Sehat versi web dan mobile.
+- Mahasiswa dapat menggunakan template dari Figma dll yang tersedia lalu memodifikasi sesuai dengan kebutuhan untuk UI Style Guide yang disusun.
+- Item yang harus termuat di UI Style Guide adalah:- Overview/ mission statement
+- Layout
+- Typography
+- Color
+- Media treatment
+- Branding
+- Navigation
+- Iconography
+- Naming convention & file directories
+- UI pattern
+- Writitng guidelines
+- Code snippets
+- Nama file: PAP_W011S03_UIStyleGuide_NIM_Nama.pdf. Ukuran file maksimal 20 MB.
