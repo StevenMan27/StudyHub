@@ -1,0 +1,22 @@
+﻿INSTRUKSI
+- Obyek kaji adalah: aplikasi mobile Generasi Sehat pada fitur Imunisasi. Link aplikasi: https://drive.google.com/drive/folders/1WnDBbWCEMN...
+- Mahasiswa bekerja perorangan, tidak berdiskusi.
+PRAKTIKUM
+Setiap mahasiswa diwajibkan untuk membaca materi mengenai Efficiency yang dapat diakses melalui CIS yang diberikan pada sesi teori. Setelah itu, lakukanlah tugas berikut:
+- Berilah minimum 8 contoh efficiency yang terdapat pada UI dari berbagai aplikasi web dan mobile (berupa contoh penggunaan teknik chunking, Keyboard Commands, Menu Accelerators, Default & Pending Delete, History, Autocomplete, Aggregation, Anticipation dengan masing-masing minimum satu contoh). Buatlah jawaban dalam satu tabel dengan kolom:- No
+- Beberapa screenshot efficiency
+- Link halaman website/ mobile
+- Penjelasan tentang efficiency yang dimaksud
+- Lakukan evaluasi terhadap semua fitur aplikasi mobile Generasi Sehat berdasarkan aspek efficiency yang sudah dipelajari.- Temukan 10 masalah efficiency pada halaman-halaman aplikasi mobile yang dievaluasi, yang merupakan masalah paling serius.
+- Tuliskan hasil evaluasi mengenai efficiency:
+- - Sebutkan nama halaman aplikasi mobile.
+- Jelaskan isi halaman aplikasi mobile.
+- Jelaskan setiap komponen aplikasi mobile yang dievaluasi berdasarkan aspek efficiency. Evaluasi difokuskan pada komponen pada halaman-halaman aplikasi mobile yang dianggap memiliki masalah (cenderung membuat efficiency aplikasi mobile menjadi rendah) efficiency.
+- Sertakan screenshot halaman aplikasi mobile, beri tanda yang dinilai memiliki masalah, lalu tambahkan screenshot bagian yang Anda komentari di halaman website atau aplikasi mobile.
+- Tuliskan rekomendasi perbaikan untuk meningkatkan efficiency aplikasi mobile.
+PENGUMPULAN HASIL PRAKTIKUM
+- Tuliskan NIM, Nama, Kelas pada bagian awal laporan.
+- Submit hasil praktikum Anda di ecourse.del.ac.id.
+- Laporan dituliskan di Microsoft PowerPoint atau Canva, tetap disimpan dalam bentuk .pdf
+- Format nama file: PAP_W03S02_Efficiency_NIM_Nama.pdf untuk sesi 2 dan PAP_W03S03_Efficiency_NIM_Nama.pdf untuk sesi 3. Laporan sesi 3 melanjutkan laporan sesi 2 di satu laporan yang sama.
+- kuran file maksimal 10 MB
