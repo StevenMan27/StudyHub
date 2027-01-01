@@ -1,0 +1,10 @@
+﻿Instruksi Kerja
+- Studi kasus aplikasi Generasi Sehat, melanjutkan tugas pada Praktikum Minggu 6.
+- Berdasarkan kebutuhan user group ibu di aplikasi mobile dan bidan desa di aplikasi web Generasi Sehat, kembangkan satu fitur yang merupakan layanan pengelolaan jadwal imunisasi anak berupa pengingat jadwal dan permintaan reschedule jadwal imunisasi.
+- Kebutuhan ini diimplementasikan dalam beberapa halaman rancangan User Interface aplikasi mobile dan web.
+- Laporan melanjutkan slide pada Praktikum Minggu 7 Sesi 2, dalam 1 file.
+- Laporan dituliskan dalam Microsoft PowerPoint dengan isi:- Slide 1 Cover berisi Judul, NIM, Nama, Kelas
+- Slide 2: menjelaskan beberapa kebutuhan dari user bidan desa dalam layanan aplikasi Generasi Sehat
+- Slide 3: menjelaskan fitur layanan yang akan diimplementasikan
+- Slide 4 - dst: menampilkan dan menjelaskan beberapa halaman prototipe User Interface aplikasi web dan mobile. Satu slide berisi 1 gambar halaman prototipe dan penjelasan.
+- Nama file: PAP_W07S03_Persona_NIM_Nama.pdf. Ukuran file maksimal 20 MB.

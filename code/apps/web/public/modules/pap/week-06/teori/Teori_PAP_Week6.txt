@@ -1,0 +1,4 @@
+﻿Outline:
+- Definisi Persona
+- Guideline Membuat Persona
+- Interview for Empathy

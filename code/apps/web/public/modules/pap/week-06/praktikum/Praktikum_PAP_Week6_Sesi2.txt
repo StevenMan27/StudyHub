@@ -1,0 +1,13 @@
+﻿Instruksi Kerja
+- Mahasiswa bekerja sendiri.
+- Berdasarkan hasil evaluasi terhadap aplikasi Generasi Sehat pada praktikum Minggu 2, Minggu 3 dan Minggu 4, maka mahasiswa diminta mengeksplorasi kembali grup user pada aplikasi tersebut dan kebutuhannya.
+- Buatlah 2 persona untuk:- Ibu dari anak balita
+- Bidan desa
+- Gunakan tools seperti CANVA / atau tool lain untuk mempermudah perancangan Persona.
+- Laporan dituliskan dalam 1 file Microsoft PowerPoint dengan rincian isi sebagai berikut.- Slide 1 Cover berisi Judul, NIM, Nama, Kelas
+- Slide 2: menjelaskan hasil eksplorasi terkait kebutuhan masing-masing user group
+- Slide 3: Persona ibu dari anak balita dan penjelasannya
+- Slide 4: menjelaskan hasil eksplorasi terkait kebutuhan grup user bidan desa
+- Slide 5: Persona bida desa dan penjelasannya
+- Pada akhir Sesi 2, mahasiswa telah menyelesaikan 1 persona.
+- Nama file: PAP_W06S02_Persona_NIM_Nama.pdf. Ukuran file maksimal 10 MB.
