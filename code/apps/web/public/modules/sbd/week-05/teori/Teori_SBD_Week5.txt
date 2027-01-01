@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menjelaskan B-tree, selectivity, statistics, sequential scan, index scan, dan dasar pengambilan keputusan query optimizer.

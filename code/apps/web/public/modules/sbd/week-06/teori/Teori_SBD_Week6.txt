@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu mengoptimalkan query menggunakan composite, partial, expression, dan covering index berdasarkan pengukuran before-after.Mahasiswa mampu mengoptimalkan query menggunakan composite, partial, expression, dan covering index berdasarkan pengukuran before-after.

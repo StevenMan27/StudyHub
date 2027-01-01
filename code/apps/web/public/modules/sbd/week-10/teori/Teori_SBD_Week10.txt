@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu merancang function, procedure, trigger, penanganan kesalahan, dan audit trail secara proporsional.

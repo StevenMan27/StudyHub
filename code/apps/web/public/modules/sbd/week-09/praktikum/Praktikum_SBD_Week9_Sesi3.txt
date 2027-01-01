@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu mensimulasikan deadlock, membaca gejalanya, serta menerapkan timeout, urutan operasi, dan retry.

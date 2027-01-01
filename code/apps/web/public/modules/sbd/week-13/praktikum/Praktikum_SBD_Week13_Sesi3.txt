@@ -1,0 +1,1 @@
+﻿Mahasiswa menerapkan optimasi query, transaksi, concurrency control, dan review bukti teknis project.

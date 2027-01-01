@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menggunakan window function untuk pemeringkatan, perbandingan antarbaris, running total, dan moving aggregate.

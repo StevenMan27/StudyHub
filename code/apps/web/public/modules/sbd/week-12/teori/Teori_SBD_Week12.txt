@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menerapkan migration, database testing, JSONB, dan memilih model data modern sesuai kebutuhan.

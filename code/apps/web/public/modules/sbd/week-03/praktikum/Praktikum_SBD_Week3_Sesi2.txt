@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menggunakan OVER, PARTITION BY, ORDER BY, ROW_NUMBER, RANK, dan DENSE_RANK.

@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menggunakan JSONB serta mengevaluasi trade-off relasional, NoSQL, vector, dan hybrid search.

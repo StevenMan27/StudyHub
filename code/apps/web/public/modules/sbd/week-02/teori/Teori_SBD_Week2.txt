@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menggunakan join, subquery, set operation, CTE, dan recursive CTE untuk menyelesaikan kebutuhan pengambilan data yang kompleks.

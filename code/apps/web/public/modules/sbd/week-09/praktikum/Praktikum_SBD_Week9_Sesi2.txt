@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu mengamati locking dan blocking serta membandingkan optimistic dan pessimistic concurrency.

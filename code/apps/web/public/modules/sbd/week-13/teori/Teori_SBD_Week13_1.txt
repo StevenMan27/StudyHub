@@ -1,0 +1,1 @@
+﻿Mahasiswa menyusun rancangan project, skema, seed data, kriteria uji, serta baseline kinerja basis data.

@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu membuat trigger dan audit trail serta menentukan kapan memakai constraint, trigger, atau logika aplikasi.

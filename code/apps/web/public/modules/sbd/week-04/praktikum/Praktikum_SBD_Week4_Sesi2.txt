@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu membuat, menggunakan, menguji, dan menyegarkan view serta materialized view.

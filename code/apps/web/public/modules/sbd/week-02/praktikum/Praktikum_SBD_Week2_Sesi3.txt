@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menggunakan subquery, correlated subquery, EXISTS, UNION, INTERSECT, EXCEPT, CTE, dan recursive CTE.

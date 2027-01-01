@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menggunakan inner, left, right, full, cross, dan self join serta memvalidasi hasil query.

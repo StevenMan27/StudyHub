@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu mencegah SQL injection, menangani secret, menerapkan RLS dasar, dan memeriksa audit akses.

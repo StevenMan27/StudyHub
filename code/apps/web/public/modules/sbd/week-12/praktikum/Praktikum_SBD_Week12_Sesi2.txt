@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu membuat migration, seed, rollback atau roll-forward, expand-contract, dan pengujian basis data.

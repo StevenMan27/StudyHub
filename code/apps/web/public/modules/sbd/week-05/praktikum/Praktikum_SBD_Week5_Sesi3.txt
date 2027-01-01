@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu membaca EXPLAIN dan EXPLAIN ANALYZE, termasuk scan serta join strategy.

@@ -1,0 +1,1 @@
+﻿Mahasiswa memonitor log dan pg_stat, menemukan slow query, menjalankan migration, dan melakukan regression testing.

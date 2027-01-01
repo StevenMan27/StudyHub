@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu mengamati MVCC dan isolation anomaly serta menerapkan retry dan idempotency melalui dua koneksi.

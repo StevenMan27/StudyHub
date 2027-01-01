@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menganalisis locking, blocking, deadlock, timeout, serta strategi retry pada transaksi konkuren.

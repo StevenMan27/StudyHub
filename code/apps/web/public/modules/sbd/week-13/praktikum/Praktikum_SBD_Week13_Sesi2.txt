@@ -1,0 +1,1 @@
+﻿Mahasiswa membangun skema, constraint, seed data, query uji, dan baseline kinerja project.

@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menerapkan transaksi, savepoint, MVCC, isolation level, retry, dan idempotency secara tepat.

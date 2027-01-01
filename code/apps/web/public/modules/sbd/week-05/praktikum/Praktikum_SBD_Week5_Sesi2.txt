@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu membuat dan mengevaluasi indeks B-tree serta membandingkan sequential scan dan index scan.

@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menerapkan role, privilege, least privilege, parameterized query, secret handling, RLS, dan audit akses.

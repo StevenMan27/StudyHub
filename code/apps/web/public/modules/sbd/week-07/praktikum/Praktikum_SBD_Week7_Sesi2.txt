@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu menggunakan BEGIN, COMMIT, ROLLBACK, dan savepoint untuk menjaga konsistensi transaksi.

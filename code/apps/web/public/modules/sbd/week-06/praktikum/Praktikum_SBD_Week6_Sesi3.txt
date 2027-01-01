@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu memperbaiki sargability, menulis ulang query, serta membandingkan kinerja sebelum dan sesudah optimasi.

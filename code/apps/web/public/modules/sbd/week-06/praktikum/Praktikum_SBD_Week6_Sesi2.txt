@@ -1,0 +1,1 @@
+﻿Mahasiswa mampu merancang dan mengevaluasi composite, partial, expression, dan covering index.
